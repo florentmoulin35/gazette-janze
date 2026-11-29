@@ -1,52 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-11-29T00:14+00:00",
+ "maj": "2026-11-29T16:01+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-11-29T00:14+00:00",
+   "le": "2026-11-29T16:01+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-11-29T00:14+00:00",
-   "n": 84
+   "le": "2026-11-29T16:01+00:00",
+   "n": 85
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-11-29T00:14+00:00",
+   "le": "2026-11-29T16:01+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-11-29T00:14+00:00",
+   "le": "2026-11-29T16:01+00:00",
    "n": 46
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-11-29T00:14+00:00",
+   "le": "2026-11-29T16:01+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-11-29T00:14+00:00",
+   "le": "2026-11-29T16:01+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-11-29T00:14+00:00",
+   "le": "2026-11-29T16:01+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-11-29T00:14+00:00",
+   "le": "2026-11-29T16:01+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-b9185eb9ff",
+   "d": "2026-11-29",
+   "cat": "presse",
+   "press": true,
+   "t": "Rando-resto — Rennes, Départ du parcours « Un petit tour à Janzé », Janzé – 10 janvier 2027",
+   "p": "À Janzé, l’événement « Rando-resto — Rennes, Départ du parcours « Un petit tour à Janzé », Janzé » est annoncé le dimanche 10 janvier 2027. Lieu annoncé : Départ du pa…",
+   "src": "Unidivers",
+   "url": "https://unidivers.fr/event/rando-resto-rennes-depart-du-parcours-un-petit-tour-a-janze-janze-2027-01-10t1000000100/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-9db95a63bc",
    "d": "2026-11-28",
