@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-11-29T16:01+00:00",
+ "maj": "2026-11-30T01:08+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-11-29T16:01+00:00",
+   "le": "2026-11-30T01:08+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-11-29T16:01+00:00",
-   "n": 85
+   "le": "2026-11-30T01:08+00:00",
+   "n": 52
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-11-29T16:01+00:00",
+   "le": "2026-11-30T01:08+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-11-29T16:01+00:00",
+   "le": "2026-11-30T01:08+00:00",
    "n": 46
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-11-29T16:01+00:00",
+   "le": "2026-11-30T01:08+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-11-29T16:01+00:00",
+   "le": "2026-11-30T01:08+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-11-29T16:01+00:00",
+   "le": "2026-11-30T01:08+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-11-29T16:01+00:00",
+   "le": "2026-11-30T01:08+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -62,6 +62,34 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "presse-1150ea5cdc",
+   "d": "2026-11-29",
+   "cat": "presse",
+   "press": true,
+   "t": "La hotte solidaire Janzé 2026 : date, horaires, programme, tarifs",
+   "p": "Manifestations, événements et animations, du 30 novembre 2026 au 9 janvier 2027, à Janzé (Ille-et-Vilaine) - horaires, tarifs, renseignements. La Hotte Solidaire débarque aux Ondines : mobilisons-nous pour les fêtes ! À l'approche des fêtes de",
+   "src": "jds.fr",
+   "url": "https://www.jds.fr/rennes/manifestations/la-hotte-solidaire-1864043_A",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-e0f6e32b7b",
+   "d": "2026-11-29",
+   "cat": "presse",
+   "press": true,
+   "t": "« Un hôpital de proximité à taille humaine » : une nouvelle directrice au centre hospitalier de la Roche aux Fées à Janzé",
+   "p": "La Fougeraise Elen Seigneur prend la direction du centre hospitalier janzéen (Ille-et-Vilaine) après huit années en région parisienne et quinze à Périgueux (Dordogne). Elle compte poursuivre les…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/un-hopital-de-proximite-a-taille-humaine-une-nouvelle-directrice-au-centre-hospitalier-de-la-roche-aux-fees-a-janze-b84a0bb4-ea73-11f1-9369-66ef1b7e4135",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
    "id": "presse-9db95a63bc",
    "d": "2026-11-28",
    "cat": "presse",
@@ -70,20 +98,6 @@ window.GAZETTE_AUTO = {
    "p": "Début octobre, le club Handball Janzé (Ille-et-Vilaine) a ouvert une section hand fauteuil et une section hand adapté, pour rendre cette discipline sportive accessible à toutes et tous.",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/le-sport-permet-de-sepanouir-le-handball-janze-est-le-seul-club-dille-et-vilaine-dote-dune-section-hand-fauteuil-379a47a4-e9b5-11f1-b706-1d273d1ab155",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-1150ea5cdc",
-   "d": "2026-11-28",
-   "cat": "presse",
-   "press": true,
-   "t": "La hotte solidaire Janzé 2026 : date, horaires, programme, tarifs",
-   "p": "Manifestations, événements et animations, du 30 novembre 2026 au 9 janvier 2027, à Janzé (Ille-et-Vilaine) - horaires, tarifs, renseignements. La Hotte Solidaire débarque aux Ondines : mobilisons-nous pour les fêtes ! À l'approche des fêtes de",
-   "src": "jds.fr",
-   "url": "https://www.jds.fr/rennes/manifestations/la-hotte-solidaire-1864043_A",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -1549,11 +1563,6 @@ window.GAZETTE_AUTO = {
      "src": "velopressecollection",
      "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
-    },
-    {
-     "src": "velopressecollection",
-     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
-     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
     }
    ]
   },
