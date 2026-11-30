@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-11-30T01:08+00:00",
+ "maj": "2026-11-30T19:58+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-11-30T01:08+00:00",
+   "le": "2026-11-30T19:58+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-11-30T01:08+00:00",
-   "n": 52
+   "le": "2026-11-30T19:58+00:00",
+   "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-11-30T01:08+00:00",
+   "le": "2026-11-30T19:58+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-11-30T01:08+00:00",
+   "le": "2026-11-30T19:58+00:00",
    "n": 46
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-11-30T01:08+00:00",
+   "le": "2026-11-30T19:58+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-11-30T01:08+00:00",
+   "le": "2026-11-30T19:58+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-11-30T01:08+00:00",
+   "le": "2026-11-30T19:58+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-11-30T01:08+00:00",
+   "le": "2026-11-30T19:58+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -1507,6 +1507,17 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "catnat-INTE2623922A",
+   "d": "2026-09-22",
+   "cat": "alerte",
+   "t": "Catastrophe naturelle reconnue : inondations et/ou coulées de boue",
+   "p": "L'État reconnaît l'état de catastrophe naturelle à Janzé pour l'événement du 16 juillet 2026 (inondations et/ou coulées de boue). L'arrêté est paru au Journal officiel le 22 septembre 2026.",
+   "src": "Géorisques",
+   "url": "https://www.georisques.gouv.fr/",
+   "a": "auto",
+   "k": "catnat"
+  },
+  {
    "id": "presse-8c7e7c4b26",
    "d": "2026-09-21",
    "cat": "presse",
@@ -1519,17 +1530,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "catnat-INTE2623922A",
-   "d": "2026-09-21",
-   "cat": "alerte",
-   "t": "Catastrophe naturelle reconnue : inondations et/ou coulées de boue",
-   "p": "L'État reconnaît l'état de catastrophe naturelle à Janzé pour l'événement du 15 juillet 2026 (inondations et/ou coulées de boue). L'arrêté est paru au Journal officiel le 21 septembre 2026.",
-   "src": "Géorisques",
-   "url": "https://www.georisques.gouv.fr/",
-   "a": "auto",
-   "k": "catnat"
   },
   {
    "id": "presse-719297f0b2",
@@ -1563,6 +1563,11 @@ window.GAZETTE_AUTO = {
      "src": "velopressecollection",
      "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
+    },
+    {
+     "src": "velopressecollection",
+     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
+     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
     }
    ]
   },
@@ -1867,7 +1872,8 @@ window.GAZETTE_AUTO = {
    "src": "VigiEau",
    "url": "https://regleau.s3.gra.perf.cloud.ovh.net/arrete-restriction/37724/8fd34139-edfd-472a-8f46-302f671b09ce/AP_secheresse_35_20260814_20261020_prolongation.pdf",
    "a": "auto",
-   "k": "vigieau"
+   "k": "vigieau",
+   "fin": "2026-11-30"
   },
   {
    "id": "presse-b9717825ca",
