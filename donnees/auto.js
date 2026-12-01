@@ -1,52 +1,72 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-11-30T19:58+00:00",
+ "maj": "2026-12-01T11:32+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-11-30T19:58+00:00",
+   "le": "2026-12-01T11:32+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-11-30T19:58+00:00",
-   "n": 89
+   "le": "2026-12-01T11:32+00:00",
+   "n": 90
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-11-30T19:58+00:00",
+   "le": "2026-12-01T11:32+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-11-30T19:58+00:00",
+   "le": "2026-12-01T11:32+00:00",
    "n": 46
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-11-30T19:58+00:00",
+   "le": "2026-12-01T11:32+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-11-30T19:58+00:00",
+   "le": "2026-12-01T11:32+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-11-30T19:58+00:00",
+   "le": "2026-12-01T11:32+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-11-30T19:58+00:00",
+   "le": "2026-12-01T11:32+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "vigieau-38595-alerte_renforcee",
+   "d": "2026-12-01",
+   "cat": "alerte",
+   "t": "Restrictions d'eau : Janzé en alerte renforcée",
+   "p": "Un arrêté préfectoral place Janzé au niveau « alerte renforcée ». Voici ce qui change pour les particuliers.",
+   "li": [
+    "Arrosage des pelouses, espaces verts, massifs floraux ou arbustifs, etc (ressources \"autres\" [eaux usées traitées, eaux de pluies, eau de process]) :…",
+    "Arrosage des pelouses, espaces verts, massifs floraux ou arbustifs, y compris en pot et en cimetière : Interdit, sauf de 20 h à 8 h pour les jeunes…",
+    "Manœuvre des vannes sur des ouvrages hydrauliques : interdit sauf barrages ayant pour vocation le soutien d’étiage et/ou l’alimentation en eau potable.",
+    "Nettoyage de la voirie (chaussées, trottoirs, caniveaux…), Y compris travaux routiers : Interdit sauf si réalisé par une collectivité ou une entreprise de…",
+    "Nettoyage des bateaux (Y compris par dispositifs mobiles) EN aire de carénage professionnelle : Autorisé en aire de carénage pour hivernage à partir du 1er…",
+    "Nettoyage des façades, terrasses, murs, escaliers, et vitres des locaux et bâtiments prof., tombes : Interdit sauf travaux préparatoires à un ravalement de…"
+   ],
+   "src": "VigiEau",
+   "url": "https://regleau.s3.gra.perf.cloud.ovh.net/arrete-restriction/38595/c0641781-c711-41d2-ac65-e399b3a21f82/20261130_AP_secheresse-35_crise-nord_AR-sud.pdf",
+   "a": "auto",
+   "k": "vigieau",
+   "fin": "2027-01-16"
+  },
   {
    "id": "presse-b9185eb9ff",
    "d": "2026-11-29",
@@ -1576,7 +1596,7 @@ window.GAZETTE_AUTO = {
    "d": "2026-09-11",
    "cat": "vie",
    "press": false,
-   "t": "US Janzé 2",
+   "t": "US Janzé 2 - football",
    "p": "",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u14-2-aj1u",
@@ -1854,26 +1874,6 @@ window.GAZETTE_AUTO = {
    "url": "https://www.janze.fr/actualites/alerte-secheresse-des-restrictions-sur-les-usages-de-leau",
    "a": "auto",
    "k": "janze"
-  },
-  {
-   "id": "vigieau-37724-crise",
-   "d": "2026-08-15",
-   "cat": "alerte",
-   "t": "Restrictions d'eau : Janzé en crise",
-   "p": "Un arrêté préfectoral place Janzé au niveau « crise ». Voici ce qui change pour les particuliers.",
-   "li": [
-    "Arrosage des pelouses, espaces verts, massifs floraux ou arbustifs, etc (ressources \"autres\" [eaux usées traitées, eaux de pluies, eau de process]) :…",
-    "Arrosage des pelouses, espaces verts, massifs floraux ou arbustifs, y compris en pot et en cimetière : Interdit.",
-    "Manœuvre des vannes sur des ouvrages hydrauliques : interdit sauf barrages ayant pour vocation le soutien d’étiage et/ou l’alimentation en eau potable.",
-    "Nettoyage de la voirie (chaussées, trottoirs, caniveaux…), Y compris travaux routiers : Interdit, sauf raison sanitaire ou de sécurité routière avec usage de…",
-    "Nettoyage des bateaux (Y compris par dispositifs mobiles) EN aire de carénage professionnelle : Autorisé en aire de carénage pour préparation de mise en…",
-    "Nettoyage des façades, terrasses, murs, escaliers, et vitres des locaux et bâtiments prof., tombes : Interdit sauf travaux préparatoires à ravalement non…"
-   ],
-   "src": "VigiEau",
-   "url": "https://regleau.s3.gra.perf.cloud.ovh.net/arrete-restriction/37724/8fd34139-edfd-472a-8f46-302f671b09ce/AP_secheresse_35_20260814_20261020_prolongation.pdf",
-   "a": "auto",
-   "k": "vigieau",
-   "fin": "2026-11-30"
   },
   {
    "id": "presse-b9717825ca",
