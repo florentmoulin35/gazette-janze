@@ -1,52 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-01T11:32+00:00",
+ "maj": "2026-12-02T12:54+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-01T11:32+00:00",
+   "le": "2026-12-02T12:54+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-01T11:32+00:00",
-   "n": 90
+   "le": "2026-12-02T12:54+00:00",
+   "n": 51
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-01T11:32+00:00",
+   "le": "2026-12-02T12:54+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-01T11:32+00:00",
+   "le": "2026-12-02T12:54+00:00",
    "n": 46
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-01T11:32+00:00",
+   "le": "2026-12-02T12:54+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-01T11:32+00:00",
+   "le": "2026-12-02T12:54+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-01T11:32+00:00",
+   "le": "2026-12-02T12:54+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-01T11:32+00:00",
+   "le": "2026-12-02T12:54+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-a40440f776",
+   "d": "2026-12-02",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Un tournoi caritatif au club de tennis de table",
+   "p": "Dimanche, le club de tennis de table – une section de l’association des Volontaires janzéens – organisait la 2e édition du tournoi caritatif au…",
+   "src": "maville.com",
+   "url": "https://redon.maville.com/actu/actudet_-janze-un-tournoi-caritatif-au-club-de-tennis-de-table_dep-7594303_actu.Htm",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "vigieau-38595-alerte_renforcee",
    "d": "2026-12-01",
