@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-04T09:52+00:00",
+ "maj": "2026-12-04T19:37+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-04T09:52+00:00",
+   "le": "2026-12-04T19:37+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-04T09:52+00:00",
-   "n": 94
+   "le": "2026-12-04T19:37+00:00",
+   "n": 48
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-04T09:52+00:00",
+   "le": "2026-12-04T19:37+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-04T09:52+00:00",
-   "n": 46
+   "le": "2026-12-04T19:37+00:00",
+   "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-04T09:52+00:00",
+   "le": "2026-12-04T19:37+00:00",
    "n": 5
   },
   "eau": {
-   "etat": "ok",
-   "le": "2026-12-04T09:52+00:00",
-   "n": 0,
-   "info": "Dernier prélèvement le 25 août 2026 : conforme"
+   "etat": "erreur",
+   "le": "2026-12-04T19:37+00:00",
+   "msg": "The read operation timed out",
+   "dernier_ok": "2026-12-04T09:52+00:00"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-04T09:52+00:00",
+   "le": "2026-12-04T19:37+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-04T09:52+00:00",
+   "le": "2026-12-04T19:37+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -60,6 +60,31 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
+  },
+  {
+   "id": "presse-f72afae5c2",
+   "d": "2026-12-04",
+   "cat": "presse",
+   "press": true,
+   "t": "Résultats course des poulets de Janzé 2026",
+   "p": "Résultats et classement complet de la course des poulets de Janzé 2026, course sur route disputée le samedi 5 décembre 2026 à Janzé (Ille-et-Vilaine).",
+   "src": "Conseils Course à Pied",
+   "url": "https://www.conseils-courseapied.com/actu/resultats/32496-resultats-course-des-poulets-de-janze-2026.html",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "rafcom-bb31c69fd8",
+   "d": "2026-12-04",
+   "cat": "alerte",
+   "t": "Sécheresse : préservons ensemble notre ressource en eau !",
+   "p": "Par arrêté préfectoral du 30 novembre 2026, le territoire est placé en alerte renforcée sécheresse. Malgré les efforts engagés pour moderniser les infrastructures et améliorer la gestion de l'eau potable, les réserves en eau restent toujours très basses. Dans ce contexte, la…",
+   "src": "Roche aux Fées Communauté",
+   "url": "https://www.rafcom.bzh/actualites/secheresse-preservons-ensemble-notre-ressource-en-eau",
+   "a": "auto",
+   "k": "rafcom"
   },
   {
    "id": "presse-a40440f776",
@@ -1660,11 +1685,6 @@ window.GAZETTE_AUTO = {
      "src": "velopressecollection",
      "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
-    },
-    {
-     "src": "velopressecollection",
-     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
-     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
     }
    ]
   },
