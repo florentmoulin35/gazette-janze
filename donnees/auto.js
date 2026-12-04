@@ -1,52 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-03T17:03+00:00",
+ "maj": "2026-12-04T09:52+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-03T17:03+00:00",
+   "le": "2026-12-04T09:52+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-03T17:03+00:00",
-   "n": 49
+   "le": "2026-12-04T09:52+00:00",
+   "n": 94
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-03T17:03+00:00",
+   "le": "2026-12-04T09:52+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-03T17:03+00:00",
+   "le": "2026-12-04T09:52+00:00",
    "n": 46
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-03T17:03+00:00",
+   "le": "2026-12-04T09:52+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-03T17:03+00:00",
+   "le": "2026-12-04T09:52+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-03T17:03+00:00",
+   "le": "2026-12-04T09:52+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-03T17:03+00:00",
+   "le": "2026-12-04T09:52+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-717d21b017",
+   "d": "2026-12-04",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Vents de cirque en spectacle, dimanche",
+   "p": "L’association Vents de cirque donnera, dimanche, son traditionnel spectacle de Noël intitulé « Winter Circus ». Plus d’une centaine de jeunes, âgés de 10 à 22 ans, de cette association montreront…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-vents-de-cirque-en-spectacle-dimanche-b0e6d40e-ed8b-11f1-a537-0ce2713191ee",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-a40440f776",
    "d": "2026-12-02",
@@ -56,6 +70,20 @@ window.GAZETTE_AUTO = {
    "p": "Dimanche, le club de tennis de table – une section de l’association des Volontaires janzéens – organisait la 2e édition du tournoi caritatif au…",
    "src": "maville.com",
    "url": "https://redon.maville.com/actu/actudet_-janze-un-tournoi-caritatif-au-club-de-tennis-de-table_dep-7594303_actu.Htm",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-49a8cb5ee5",
+   "d": "2026-12-01",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé 3 - BOURGBARRE US",
+   "p": "Suivez le live de ce match de Football entre US Janzé 3 et BOURGBARRE US en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-us-bourgbarre-2-us-janze-3-1sja0?e",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -273,6 +301,34 @@ window.GAZETTE_AUTO = {
    "p": "Géraldine Jouin, habitante de Janzé (Ille-et-Vilaine), sportive depuis son jeune âge, fait partie de l’équipe féminine de France de football en marchant depuis 2023. Au poste d’attaquante, elle a…",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/cette-habitante-de-janze-est-championne-deurope-de-football-en-marchant-6ea77b08-e295-11f1-9549-83e3460b2e87",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-49daf5486d",
+   "d": "2026-11-19",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé 2 - football",
+   "p": "Suivez l'équipe US Janzé 2 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U11 M3 du club USJ ainsi que toutes les autres équipes du club.",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u11-3-4mna",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-b8a9bf3d57",
+   "d": "2026-11-19",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé 4",
+   "p": "Suivez l'équipe US Janzé 4 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U13 M4 du club USJ ainsi que toutes les autres équipes du club.",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u13-4-4lei",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -498,6 +554,20 @@ window.GAZETTE_AUTO = {
    "p": "Mercredi, la ville a eu le plaisir d’accueillir le tournage du film Le Vote, réalisé par Marine Arlen et Reynold de Guenyveau. Pour l’occasion, les équipes du film ont d’abord investi la place de la…",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-la-ville-accueille-le-tournage-du-film-le-vote-810f7cc8-8382-484e-b87f-76eaa2b28f39",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-517e28f5f3",
+   "d": "2026-11-07",
+   "cat": "vie",
+   "press": false,
+   "t": "CHATEAUGIRON COMMUNAUTE HANDBALL CLUB vs HB JANZÉ",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15m-coupe-bzh-territoriale-32908/poule-198787/rencontre-2747602/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -1266,14 +1336,7 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "presse",
    "resolu": true,
-   "ap": 2,
-   "aussi": [
-    {
-     "src": "Foot Amateur Bretagne",
-     "url": "https://footamateur.letelegramme.fr/fil-de-match/coupes/coupe-de-france-messieurs/4e-tour/janze-a-ploermel-a/1817500",
-     "t": "Janzé (A) - Ploërmel (A) - Résultats et calendrier"
-    }
-   ]
+   "ap": 2
   },
   {
    "id": "janze-22d41045be",
@@ -1606,20 +1669,6 @@ window.GAZETTE_AUTO = {
    ]
   },
   {
-   "id": "presse-cce9a963be",
-   "d": "2026-09-11",
-   "cat": "vie",
-   "press": false,
-   "t": "US Janzé 2 - football",
-   "p": "",
-   "src": "Score'n'co",
-   "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u14-2-aj1u",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
    "id": "janze-9f8e64a178",
    "d": "2026-09-10",
    "cat": "vie",
@@ -1679,6 +1728,20 @@ window.GAZETTE_AUTO = {
    "url": "https://www.janze.fr/actualites/des-gilets-retro-reflechissants-gratuits-pour-securiser-les-trajets-scolaires",
    "a": "auto",
    "k": "janze"
+  },
+  {
+   "id": "presse-6fdffbe42c",
+   "d": "2026-09-09",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Samedi, le hand s’ouvre au sport adapté",
+   "p": "",
+   "src": "maville.com",
+   "url": "https://saint-malo.maville.com/actu/actudet_-janze-samedi-le-hand-s-ouvre-au-sport-adapte_dep-7470548_actu.Htm",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
   },
   {
    "id": "janze-26514ab892",
