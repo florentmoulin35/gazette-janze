@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-04T19:37+00:00",
+ "maj": "2026-12-05T04:06+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-04T19:37+00:00",
+   "le": "2026-12-05T04:06+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-04T19:37+00:00",
-   "n": 48
+   "le": "2026-12-05T04:06+00:00",
+   "n": 95
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-04T19:37+00:00",
+   "le": "2026-12-05T04:06+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-04T19:37+00:00",
+   "le": "2026-12-05T04:06+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-04T19:37+00:00",
+   "le": "2026-12-05T04:06+00:00",
    "n": 5
   },
   "eau": {
    "etat": "erreur",
-   "le": "2026-12-04T19:37+00:00",
+   "le": "2026-12-05T04:06+00:00",
    "msg": "The read operation timed out",
    "dernier_ok": "2026-12-04T09:52+00:00"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-04T19:37+00:00",
+   "le": "2026-12-05T04:06+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-04T19:37+00:00",
+   "le": "2026-12-05T04:06+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -1685,6 +1685,11 @@ window.GAZETTE_AUTO = {
      "src": "velopressecollection",
      "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
+    },
+    {
+     "src": "velopressecollection",
+     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
+     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
     }
    ]
   },
@@ -2412,6 +2417,20 @@ window.GAZETTE_AUTO = {
    "p": "La passion et la transmission étaient au cœur de la 12e édition Les Toqués de Janzé, laquelle comportait une épreuve technique sur le thème « Terre & Mer ».",
    "src": "Zepros Restauration",
    "url": "https://resto.zepros.fr/actus-metiers/louis-janvier-yanis-clemens-triomphent-concours-toques-janze-2026",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-ac29a155e9",
+   "d": "2026-04-08",
+   "cat": "presse",
+   "press": true,
+   "t": "Les Toqués de Janzé 2026 : résultats",
+   "p": "La finale de la 12e édition des Toqués de Janzé s’est tenue le 31 mars 2026 au lycée Sainte-Anne à Saint-Nazaire. Ce concours inter-écoles, qui réunit élèves en cuisine et en salle...",
+   "src": "Un oeil en salle",
+   "url": "https://unoeilensalle.fr/concours/les-toques-de-janze-2026-resultats/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
