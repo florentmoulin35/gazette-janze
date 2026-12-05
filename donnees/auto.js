@@ -1,52 +1,80 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-05T04:06+00:00",
+ "maj": "2026-12-05T16:08+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-05T04:06+00:00",
+   "le": "2026-12-05T16:08+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-05T04:06+00:00",
+   "le": "2026-12-05T16:08+00:00",
    "n": 95
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-05T04:06+00:00",
+   "le": "2026-12-05T16:08+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-05T04:06+00:00",
+   "le": "2026-12-05T16:08+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-05T04:06+00:00",
+   "le": "2026-12-05T16:08+00:00",
    "n": 5
   },
   "eau": {
    "etat": "erreur",
-   "le": "2026-12-05T04:06+00:00",
+   "le": "2026-12-05T16:08+00:00",
    "msg": "The read operation timed out",
    "dernier_ok": "2026-12-04T09:52+00:00"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-05T04:06+00:00",
+   "le": "2026-12-05T16:08+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-05T04:06+00:00",
+   "le": "2026-12-05T16:08+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-7b140fa4cb",
+   "d": "2026-12-05",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Pour les fêtes de fin d’année, elle publie un roman",
+   "p": "Isabelle Guyomard publie, pour les fêtes de fin d’année, son deuxième roman d’aventures intitulé « Le trèfle à quatre feuilles et le grand sapin ». Celui-ci est destiné aux jeunes lecteurs âgés de 8…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-pour-les-fetes-de-fin-dannee-elle-publie-un-roman-ebb2a558-1eb7-45a9-aaae-b2e9829483ef",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-5ce7f587bc",
+   "d": "2026-12-05",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Le centre hospitalier ausculté",
+   "p": "En janvier, la directrice, Aurore Grimaud, et l’ensemble du personnel du centre hospitalier de la Roche-aux-Fées avaient reçu la visite de plusieurs enquêteurs, dont des représentants de l’Agence…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-le-centre-hospitalier-ausculte-0cc4daac-ef33-11f1-a537-0ce2713191ee",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-717d21b017",
    "d": "2026-12-04",
@@ -85,6 +113,20 @@ window.GAZETTE_AUTO = {
    "url": "https://www.rafcom.bzh/actualites/secheresse-preservons-ensemble-notre-ressource-en-eau",
    "a": "auto",
    "k": "rafcom"
+  },
+  {
+   "id": "presse-2f35271cda",
+   "d": "2026-12-04",
+   "cat": "vie",
+   "press": false,
+   "t": "HB JANZÉ vs ASC MAURE DE BRETAGNE HANDBALL 1",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-199651/rencontre-2776703/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
   },
   {
    "id": "presse-a40440f776",
@@ -382,20 +424,6 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11m-coupe-bzh-territoriale-32876/poule-198759/rencontre-2747800/",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-d007e27074",
-   "d": "2026-11-14",
-   "cat": "vie",
-   "press": false,
-   "t": "HB JANZÉ vs ASC MAURE DE BRETAGNE HANDBALL 1",
-   "p": "",
-   "src": "Fédération Française de Handball",
-   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-193009/rencontre-2683687/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
