@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-06T00:48+00:00",
+ "maj": "2026-12-06T16:11+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-06T00:48+00:00",
+   "le": "2026-12-06T16:11+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-06T00:48+00:00",
-   "n": 92
+   "le": "2026-12-06T16:11+00:00",
+   "n": 93
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-06T00:48+00:00",
+   "le": "2026-12-06T16:11+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-06T00:48+00:00",
+   "le": "2026-12-06T16:11+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-06T00:48+00:00",
+   "le": "2026-12-06T16:11+00:00",
    "n": 5
   },
   "eau": {
    "etat": "erreur",
-   "le": "2026-12-06T00:48+00:00",
+   "le": "2026-12-06T16:11+00:00",
    "msg": "The read operation timed out",
    "dernier_ok": "2026-12-04T09:52+00:00"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-06T00:48+00:00",
+   "le": "2026-12-06T16:11+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-06T00:48+00:00",
+   "le": "2026-12-06T16:11+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -70,6 +70,20 @@ window.GAZETTE_AUTO = {
    "p": "En janvier, la directrice, Aurore Grimaud, et l’ensemble du personnel du centre hospitalier de la Roche-aux-Fées avaient reçu la visite de plusieurs enquêteurs, dont des représentants de l’Agence…",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-le-centre-hospitalier-ausculte-0cc4daac-ef33-11f1-a537-0ce2713191ee",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-25dee8b66e",
+   "d": "2026-12-05",
+   "cat": "presse",
+   "press": true,
+   "t": "Quito de Janzé : palmarès et performances",
+   "p": "",
+   "src": "ParisTurf",
+   "url": "https://www.paris-turf.com/cheval/quito-de-janze/897687",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -420,7 +434,7 @@ window.GAZETTE_AUTO = {
    "d": "2026-11-14",
    "cat": "vie",
    "press": false,
-   "t": "COBSE HB 1 vs HB JANZÉ",
+   "t": "COBSE HB 1 vs HB Janzé",
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11m-coupe-bzh-territoriale-32876/poule-198759/rencontre-2747800/",
@@ -1626,10 +1640,25 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "Actu.fr",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcEw4aV81SE9HSFlySmVPbTlhbnA2MWRSR0NLMHlBaGwxNldRS0wxN1FKYmh6UG5oSGRlVk1lSk50bm1NWm1ib3pGQU0zVEN0MHJ0dDkxX3NGd1dHWWZjUmJ0NTZqdFJpRXNleDNQZ19XVkhPcjFTWXhMOTNiV29tQXdsT1EwTFpPRXkyX3NTbkpvQUJqVzE3VXlSY0szYjRwc1ZvQ3ltWWttbi1IWGZqV0w3end5UTUxN3RybGVTSmktMGFBT1ZsN08xNkdIdHNYZ3BkbFpSQktVTDJKRkJpbDU2RXZVWXNk?oc=5",
+     "url": "https://actu.fr/bretagne/vitre_35360/a-vitre-et-janze-la-gauche-locale-appelle-a-se-rassembler-pour-le-climat-la-paix-et-la-justice-sociale_64840982.html",
      "t": "À Vitré et Janzé, la gauche locale appelle à se rassembler pour le climat, la paix et la justice sociale"
     }
    ]
+  },
+  {
+   "id": "presse-9ce9965022",
+   "d": "2026-09-25",
+   "cat": "presse",
+   "press": true,
+   "t": "Résultats Élections Janzé (35150) : Élections Municipales 2026",
+   "p": "Retrouvez les résultats à Janzé des élections Municipales 2026 sur TF1 Info.",
+   "src": "TF1 Info",
+   "url": "https://www.tf1info.fr/politique/elections/resultats/bretagne/ille-et-vilaine/janze/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2,
+   "cat2": "conseil"
   },
   {
    "id": "janze-59999748aa",
@@ -1711,12 +1740,12 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "velopressecollection",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNVFpU1VHUnZ3MTZGY1AyNGNYd24tWTEzY1hFclU0ZmtpM3NyYzZOMWxocHRoVGFpWVREbklLR3ZyVDBfamhCamZ5SVJvUUowMW1ubjl0S0pzR1RVcTl3cFZYWFk3QnRfTV9HTHEwMUFPOEZQOUx4V0cwTGJxU19NM21ncUw2QVhXNmxLZlZoRXlkV0VyT0RtMkZIOWt6X3N2MzFVU1NwWUtLWVNrcEdOa1dETFFUa3ZrLTRneE43LXFBU3h3aXB5MlhTNDFVdldDX2dfTmpkRQ?oc=5",
+     "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
     },
     {
      "src": "velopressecollection",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaXJJOUhDRzFQNXg4c0tEelJHZnFROEFNYTN2T2tjQkUtZDhxUFBNOHJkU1NwcDNTLWx1cTFKcTdwY21QWmZWczE3N2R4WWpRX1FkV0cxTkozdDQzUjNzYmdybEk1LUJnWXR0VjU2YXFkSjJaOVpuTzc3d0RJZ3UyNmVWTTdKWHZmMEJVZmtuYWNhS0FwUUljSGpaVnFyNDZVUzBPVDF3MWxYZXgzQ041aXFHckNtNFZOVHJJMjN2LTI1WWtuZkQxZnJhUDZ2QzdkMUNUaEFpZzI0aWlPZlRuYw?oc=5",
+     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
     }
    ]
@@ -2143,7 +2172,7 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "velopressecollection",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaV9zUnFDdU5NSDhMdjVtV3F6MU84cjJFZWllYVpOcHRfamd6aWNMS01xeWMtUzZlNHdpSmRYMGlGSWZJX1U2aS1GaTdOVmIyYjlTTjdVVERDcERlWlJNdk9CSmJnX01TRXFNeHlMMGgyTE44ckdXYUVJSVQyVU9EYzdxSFNWcWRqU2dTVzFVWTdGYzFaajRvNnFpN3pWbEphOHcwNm1CMlBacEZNOElKcWV0MnNGWEd5QkJJZWpYdkhqVm1QVzJpSjFjbEY4Zw?oc=5",
+     "url": "https://velopressecollection.ouest-france.fr/actualites/37515-janze-grand-prix-cycliste-13-juillet-2026-infos-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 13 juillet 2026 infos de course cycliste"
     }
    ]
@@ -2271,7 +2300,7 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "velopressecollection",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbkZVSXNyWC1RTnpFQ29uNVYtWlBRUnAwcFBLcXA2eEZzOHNaOXBKTE9fRXZtYVVSaFd1Z0V4NUU1R1RuRlZvelRzbm02ampBSEFPdGd1VGx2UklDMVFCZzZvMTVKcy1pUDk2SmJubFpub3c0eF9hdlhaNjU3NjEtZzlwM1VCZEwwYkhRUmtJUmZrbzE2U1E3VzhyT01MYUJfTDY3SGRVZHZpcXZoLXVWN1NIbWxhamZtaG8xY3FPZC0ydmd6ZDRYS25FY1REUWxiQUxybHFfa1oyLW9IZlVEUjhR?oc=5",
+     "url": "https://velopressecollection.ouest-france.fr/route/engages/37279-janze-grand-prix-de-la-roche-aux-fees-et-course-d-attente-21-juin-2026-engages.html",
      "t": "Janzé Grand Prix de la Roche aux Fées et course d'attente 21 juin 2026 engagés"
     }
    ]
