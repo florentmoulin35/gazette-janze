@@ -1,52 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-06T16:11+00:00",
+ "maj": "2026-12-07T01:00+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-06T16:11+00:00",
+   "le": "2026-12-07T01:00+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-06T16:11+00:00",
+   "le": "2026-12-07T01:00+00:00",
    "n": 93
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-06T16:11+00:00",
+   "le": "2026-12-07T01:00+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-06T16:11+00:00",
+   "le": "2026-12-07T01:00+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-06T16:11+00:00",
+   "le": "2026-12-07T01:00+00:00",
    "n": 5
   },
   "eau": {
    "etat": "erreur",
-   "le": "2026-12-06T16:11+00:00",
+   "le": "2026-12-07T01:00+00:00",
    "msg": "The read operation timed out",
    "dernier_ok": "2026-12-04T09:52+00:00"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-06T16:11+00:00",
+   "le": "2026-12-07T01:00+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-06T16:11+00:00",
+   "le": "2026-12-07T01:00+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-80adb4acc1",
+   "d": "2026-12-06",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé 3 - BOURGBARRE US",
+   "p": "Suivez le live de ce match de Football entre US Janzé 3 et BOURGBARRE US en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-us-bourgbarre-2-us-janze-3-1sja0",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-7b140fa4cb",
    "d": "2026-12-05",
@@ -151,20 +165,6 @@ window.GAZETTE_AUTO = {
    "p": "Dimanche, le club de tennis de table – une section de l’association des Volontaires janzéens – organisait la 2e édition du tournoi caritatif au…",
    "src": "maville.com",
    "url": "https://redon.maville.com/actu/actudet_-janze-un-tournoi-caritatif-au-club-de-tennis-de-table_dep-7594303_actu.Htm",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-49a8cb5ee5",
-   "d": "2026-12-01",
-   "cat": "vie",
-   "press": false,
-   "t": "US Janzé 3 - BOURGBARRE US",
-   "p": "Suivez le live de ce match de Football entre US Janzé 3 et BOURGBARRE US en direct sur Score'n'co 🔵🟢",
-   "src": "Score'n'co",
-   "url": "https://scorenco.com/football/match-us-bourgbarre-2-us-janze-3-1sja0?e",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -1175,6 +1175,20 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Score'n'co",
    "url": "https://scorenco.com/hand/clubs/handball-janze-2nbc/u15-f1-1wd6",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-0da9b0bc8e",
+   "d": "2026-10-19",
+   "cat": "presse",
+   "press": true,
+   "t": "Circul’Egg ouvre son capital pour grandir à Janzé (35)",
+   "p": "À Janzé, Circul’Egg lance une série A de 2 millions d’euros pour porter au-delà de 5 000 tonnes par an la capacité de son usine de valorisation de coquilles.",
+   "src": "Le Revenu",
+   "url": "https://www.lerevenu.com/regions/bretagne/circul-egg-ouvre-son-capital-pour-developper-son-u/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
