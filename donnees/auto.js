@@ -1,52 +1,80 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-07T01:00+00:00",
+ "maj": "2026-12-07T20:33+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-07T01:00+00:00",
+   "le": "2026-12-07T20:33+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-07T01:00+00:00",
-   "n": 93
+   "le": "2026-12-07T20:33+00:00",
+   "n": 90
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-07T01:00+00:00",
+   "le": "2026-12-07T20:33+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-07T01:00+00:00",
+   "le": "2026-12-07T20:33+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-07T01:00+00:00",
+   "le": "2026-12-07T20:33+00:00",
    "n": 5
   },
   "eau": {
-   "etat": "erreur",
-   "le": "2026-12-07T01:00+00:00",
-   "msg": "The read operation timed out",
-   "dernier_ok": "2026-12-04T09:52+00:00"
+   "etat": "ok",
+   "le": "2026-12-07T20:33+00:00",
+   "n": 0,
+   "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-07T01:00+00:00",
+   "le": "2026-12-07T20:33+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-07T01:00+00:00",
+   "le": "2026-12-07T20:33+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-9ec309d197",
+   "d": "2026-12-07",
+   "cat": "presse",
+   "press": true,
+   "t": "À Janzé, des médaillés et des montées de grade à la Sainte-Barbe",
+   "p": "Les sapeurs-pompiers de Janzé (Ille-et-Vilaine) ont effectué près de 700 interventions en 2026, avec des participations aux interventions sur les incendies du sud de la France et à Saint-Just.",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/a-janze-des-medailles-et-des-montees-de-grade-a-la-sainte-barbe-f1ded6be-f245-11f1-8acf-855600396791",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-c328d1e1bd",
+   "d": "2026-12-07",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Daniel Ginguéné, ancien combattant d’Algérie, médaillé",
+   "p": "Samedi matin, il y avait foule au monument aux morts, avec pour maîtresse de cérémonie, Maryse Veyer, conseillère municipale. Un rendez-vous de commémoration partagée avec les maires et élus des…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-daniel-ginguene-ancien-combattant-dalgerie-medaille-8d5e8a3b-d65b-4735-b17c-3390db831d81",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-80adb4acc1",
    "d": "2026-12-06",
@@ -444,6 +472,20 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "presse-2ef2d0a536",
+   "d": "2026-11-14",
+   "cat": "vie",
+   "press": false,
+   "t": "Handball Club 310 - U13G1 vs HB JANZÉ",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-194052/rencontre-2696398/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
    "id": "presse-ebcf1ed62b",
    "d": "2026-11-13",
    "cat": "vie",
@@ -471,6 +513,20 @@ window.GAZETTE_AUTO = {
    "resolu": true,
    "ap": 2,
    "cat2": "projets"
+  },
+  {
+   "id": "presse-9e0f21cd48",
+   "d": "2026-11-13",
+   "cat": "vie",
+   "press": false,
+   "t": "CESSON RENNES METROPOLE HB 2 vs HB JANZÉ",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-194052/rencontre-2696399/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
   },
   {
    "id": "presse-312c5c69c2",
@@ -2737,45 +2793,6 @@ window.GAZETTE_AUTO = {
    "resolu": true,
    "ap": 2,
    "cat2": "conseil"
-  },
-  {
-   "id": "presse-5d2af06748",
-   "d": "2025-12-24",
-   "cat": "presse",
-   "press": true,
-   "t": "Municipales 2026 à Janzé : Jennifer Maillard est candidate à la mairie",
-   "p": "Jennifer Maillard conduira une liste aux municipales à Janzé (Ille-et-Vilaine). Elle souhaite mettre son engagement, son expérience et son sens du terrain au service de la ville.",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/municipales-2026-a-janze-jennifer-maillard-est-candidate-a-la-mairie_63617192.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-1cb12fc418",
-   "d": "2025-12-11",
-   "cat": "presse",
-   "press": true,
-   "t": "Le centre-ville de Janzé s’anime pour Noël",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/le-centre-ville-de-janze-sanime-pour-noel-ce60f786-cb94-11f0-ba45-4db149beed90",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "rafcom-0a51b32ec3",
-   "d": "2025-12-01",
-   "cat": "vie",
-   "t": "Eau de la Forêt du Theil : information",
-   "p": "Un changement d’identité en 2025 Le Syndicat Intercommunal des Eaux de la Forêt du Theil (SIEFT) a été fondé en 1948 pour créer et développer les infrastructures d’eau potable pour 41 communes membres, dont la vôtre. Fin 2020, suite au départ des communes de Vitré Communauté,…",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/eau-de-la-foret-du-theil-information",
-   "a": "auto",
-   "k": "rafcom"
   }
  ],
  "agenda": []
