@@ -1,53 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-08T08:01+00:00",
+ "maj": "2026-12-08T22:13+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-08T08:01+00:00",
+   "le": "2026-12-08T22:13+00:00",
    "n": 11
   },
   "presse": {
-   "etat": "erreur",
-   "le": "2026-12-08T08:01+00:00",
-   "msg": "HTTP Error 429: Too Many Requests",
-   "dernier_ok": "2026-12-07T20:33+00:00"
+   "etat": "ok",
+   "le": "2026-12-08T22:13+00:00",
+   "n": 92
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-08T08:01+00:00",
+   "le": "2026-12-08T22:13+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-08T08:01+00:00",
+   "le": "2026-12-08T22:13+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-08T08:01+00:00",
+   "le": "2026-12-08T22:13+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-08T08:01+00:00",
+   "le": "2026-12-08T22:13+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-08T08:01+00:00",
+   "le": "2026-12-08T22:13+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-08T08:01+00:00",
+   "le": "2026-12-08T22:13+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-a4d3ea578c",
+   "d": "2026-12-08",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Patrick Mathé présente son film Les Philippines au Stella",
+   "p": "Nicole Chavrignaud, présidente de l’association Aux 4 Coins Du Monde, propose un nouveau film au cinéma Stella. Les films de nos adhérents sont diffusés sous le label Le Cercle des Voyageurs…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-patrick-mathe-presente-son-film-les-philippines-au-stella-a814e41f-4fba-4520-990f-92e277a6f17e",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-9ec309d197",
    "d": "2026-12-07",
@@ -2779,21 +2792,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "presse-3fa999d3d8",
-   "d": "2026-01-12",
-   "cat": "presse",
-   "press": true,
-   "t": "Avant de partir, le maire de Janzé fait le point sur les chantiers en attente",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/avant-de-partir-le-maire-de-janze-fait-le-point-sur-les-chantiers-en-attente-4a604536-eedf-11f0-b9c9-867b213e179a",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2,
-   "cat2": "conseil"
   }
  ],
  "agenda": []
