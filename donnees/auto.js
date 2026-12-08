@@ -1,47 +1,48 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-07T20:33+00:00",
+ "maj": "2026-12-08T08:01+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-07T20:33+00:00",
+   "le": "2026-12-08T08:01+00:00",
    "n": 11
   },
   "presse": {
-   "etat": "ok",
-   "le": "2026-12-07T20:33+00:00",
-   "n": 90
+   "etat": "erreur",
+   "le": "2026-12-08T08:01+00:00",
+   "msg": "HTTP Error 429: Too Many Requests",
+   "dernier_ok": "2026-12-07T20:33+00:00"
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-07T20:33+00:00",
+   "le": "2026-12-08T08:01+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-07T20:33+00:00",
+   "le": "2026-12-08T08:01+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-07T20:33+00:00",
+   "le": "2026-12-08T08:01+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-07T20:33+00:00",
+   "le": "2026-12-08T08:01+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-07T20:33+00:00",
+   "le": "2026-12-08T08:01+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-07T20:33+00:00",
+   "le": "2026-12-08T08:01+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
