@@ -1,52 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-08T22:13+00:00",
+ "maj": "2026-12-09T07:30+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-08T22:13+00:00",
+   "le": "2026-12-09T07:30+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-08T22:13+00:00",
-   "n": 92
+   "le": "2026-12-09T07:30+00:00",
+   "n": 95
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-08T22:13+00:00",
+   "le": "2026-12-09T07:30+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-08T22:13+00:00",
+   "le": "2026-12-09T07:30+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-08T22:13+00:00",
+   "le": "2026-12-09T07:30+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-08T22:13+00:00",
+   "le": "2026-12-09T07:30+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-08T22:13+00:00",
+   "le": "2026-12-09T07:30+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-08T22:13+00:00",
+   "le": "2026-12-09T07:30+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-7b0dd8ef9e",
+   "d": "2026-12-09",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Marie Garnier crée MG Communication",
+   "p": "Trois questions à… Marie Garnier, qui vient de créer son entreprise MG Communication. Quel est votre parcours ? Je suis mariée, janzéenne depuis sept ans et mère de trois enfants. J’ai suivi des…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-marie-garnier-cree-mg-communication-79e8ef3a-f247-11f1-8acf-855600396791",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-a4d3ea578c",
    "d": "2026-12-08",
@@ -2774,20 +2788,6 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/de-nouvelles-tetes-accueillies-a-la-brigade-de-gendarmerie-5409293a-f520-11f0-b9a1-d6112deb75f2",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-1d2d56ce77",
-   "d": "2026-01-17",
-   "cat": "presse",
-   "press": true,
-   "t": "ATTILA : une nouvelle agence ouvre ses portes à Bain-de-Bretagne – Janzé",
-   "p": "Le réseau ATTILA poursuit son développement en Bretagne avec l’ouverture d’une nouvelle agence sur le secteur Bain-de-Bretagne – Janzé.",
-   "src": "Toute la Franchise",
-   "url": "https://www.toute-la-franchise.com/news-attila-nouvelle-agence-bain-de-bretagne-janze",
    "a": "auto",
    "k": "presse",
    "resolu": true,
