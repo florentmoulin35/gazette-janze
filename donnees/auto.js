@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-09T07:30+00:00",
+ "maj": "2026-12-10T01:18+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-09T07:30+00:00",
+   "le": "2026-12-10T01:18+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-09T07:30+00:00",
-   "n": 95
+   "le": "2026-12-10T01:18+00:00",
+   "n": 96
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-09T07:30+00:00",
+   "le": "2026-12-10T01:18+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-09T07:30+00:00",
+   "le": "2026-12-10T01:18+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-09T07:30+00:00",
+   "le": "2026-12-10T01:18+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-09T07:30+00:00",
+   "le": "2026-12-10T01:18+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-09T07:30+00:00",
+   "le": "2026-12-10T01:18+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-09T07:30+00:00",
+   "le": "2026-12-10T01:18+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -410,6 +410,20 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "maville.com",
    "url": "https://redon.maville.com/actu/actudet_-janze-la-soiree-de-lancement-des-illuminations-aura-lieu-vendredi_dep-7582647_actu.Htm",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-9295078919",
+   "d": "2026-11-22",
+   "cat": "presse",
+   "press": true,
+   "t": "Football - Régional 3 poule L : victoire de US JANZE contre AV DU PAYS POURLETH SAINT TUGDUAL",
+   "p": "",
+   "src": "Foot Amateur Bretagne",
+   "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-regional-3-poule-l-victoire-de-us-janze-contre-av-du-pays-pourleth-saint-tugdual-7155534.php",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2774,20 +2788,6 @@ window.GAZETTE_AUTO = {
    "p": "Qui sont les candidats figurant sur la liste « Unis pour Janzé ? » Jonathan Houillot dévoile les noms des membres de son équipe pour les élections municipales.",
    "src": "Actu.fr",
    "url": "https://actu.fr/bretagne/janze_35136/municipales-2026-a-janze-le-candidat-jonathan-houillot-presente-sa-liste_63773623.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-de609ac5ef",
-   "d": "2026-01-20",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. De nouvelles têtes accueillies à la brigade de gendarmerie",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/de-nouvelles-tetes-accueillies-a-la-brigade-de-gendarmerie-5409293a-f520-11f0-b9a1-d6112deb75f2",
    "a": "auto",
    "k": "presse",
    "resolu": true,
