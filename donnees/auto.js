@@ -1,52 +1,63 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-10T01:18+00:00",
+ "maj": "2026-12-10T23:47+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-10T01:18+00:00",
+   "le": "2026-12-10T23:47+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-10T01:18+00:00",
-   "n": 96
+   "le": "2026-12-10T23:47+00:00",
+   "n": 95
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-10T01:18+00:00",
+   "le": "2026-12-10T23:47+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-10T01:18+00:00",
+   "le": "2026-12-10T23:47+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-10T01:18+00:00",
+   "le": "2026-12-10T23:47+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-10T01:18+00:00",
+   "le": "2026-12-10T23:47+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-10T01:18+00:00",
+   "le": "2026-12-10T23:47+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-10T01:18+00:00",
+   "le": "2026-12-10T23:47+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "janze-e89698f64c",
+   "d": "2026-12-10",
+   "cat": "vie",
+   "t": "Qualité de l'alimentation électrique",
+   "p": "Votre lumière clignote parfois ? Certains appareils peinent à démarrer ou doivent être réparés régulièrement ? Ces désagréments peuvent être le signe d'une alimentation électrique qui ne répond pas pleinement aux exigences réglementaires.",
+   "src": "janze.fr",
+   "url": "https://www.janze.fr/actualites/qualite-de-lalimentation-electrique",
+   "a": "auto",
+   "k": "janze"
+  },
   {
    "id": "presse-7b0dd8ef9e",
    "d": "2026-12-09",
@@ -2778,20 +2789,6 @@ window.GAZETTE_AUTO = {
    "url": "https://www.rafcom.bzh/actualites/en-2026-les-elections-comptent-double",
    "a": "auto",
    "k": "rafcom"
-  },
-  {
-   "id": "presse-34a1bcfd6d",
-   "d": "2026-02-02",
-   "cat": "presse",
-   "press": true,
-   "t": "Municipales 2026 à Janzé : le candidat Jonathan Houillot présente sa liste",
-   "p": "Qui sont les candidats figurant sur la liste « Unis pour Janzé ? » Jonathan Houillot dévoile les noms des membres de son équipe pour les élections municipales.",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/municipales-2026-a-janze-le-candidat-jonathan-houillot-presente-sa-liste_63773623.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   }
  ],
  "agenda": []
