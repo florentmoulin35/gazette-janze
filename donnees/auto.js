@@ -1,52 +1,80 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-10T23:47+00:00",
+ "maj": "2026-12-12T00:13+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-10T23:47+00:00",
+   "le": "2026-12-12T00:13+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-10T23:47+00:00",
-   "n": 95
+   "le": "2026-12-12T00:13+00:00",
+   "n": 92
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-10T23:47+00:00",
+   "le": "2026-12-12T00:13+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-10T23:47+00:00",
+   "le": "2026-12-12T00:13+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-10T23:47+00:00",
+   "le": "2026-12-12T00:13+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-10T23:47+00:00",
+   "le": "2026-12-12T00:13+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-10T23:47+00:00",
+   "le": "2026-12-12T00:13+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-10T23:47+00:00",
+   "le": "2026-12-12T00:13+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-4ef9657d7b",
+   "d": "2026-12-11",
+   "cat": "presse",
+   "press": true,
+   "t": "« Une Semaine à Janzé » : votre nouvelle parution numérique",
+   "p": "Chaque vendredi, Ouest-France vous propose « Une Semaine à Janzé », une nouvelle publication 100 % locale, déclinée spécifiquement pour Janzé et ses communes alentours. Un condensé rapide à lire…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/une-semaine-a-janze-votre-nouvelle-parution-numerique-8633c7f0-f478-11f1-af69-3079f260c458",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-5522f6b73f",
+   "d": "2026-12-11",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Un atelier bien-être pour « favoriser les échanges sociaux »",
+   "p": "Le Centre communal d’action sociale (CCAS) Janzéen et le Centre local d’information et de coordination (Clic) de la Roche aux Fées sont soucieux du bien-être des seniors en organisant de nombreuses…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-un-atelier-bien-etre-pour-favoriser-les-echanges-sociaux-70f333de-0614-408d-bdfc-6eb8b3e41c38",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "janze-e89698f64c",
    "d": "2026-12-10",
@@ -262,7 +290,7 @@ window.GAZETTE_AUTO = {
    "d": "2026-11-29",
    "cat": "presse",
    "press": true,
-   "t": "Rando-resto — Rennes, Départ du parcours « Un petit tour à Janzé », Janzé – 10 janvier 2027",
+   "t": "Rando-resto — Rennes, Départ du parcours Un petit tour à Janzé, Janzé – 10 janvier 2027",
    "p": "À Janzé, l’événement « Rando-resto — Rennes, Départ du parcours « Un petit tour à Janzé », Janzé » est annoncé le dimanche 10 janvier 2027. Lieu annoncé : Départ du pa…",
    "src": "Unidivers",
    "url": "https://unidivers.fr/event/rando-resto-rennes-depart-du-parcours-un-petit-tour-a-janze-janze-2027-01-10t1000000100/",
@@ -2527,7 +2555,7 @@ window.GAZETTE_AUTO = {
    "press": true,
    "t": "RD 173 : travaux du 18 au 26 mai entre Janzé et Brie",
    "p": "Le Département d'Ille-et-Vilaine réalise des travaux de renouvellement de la chaussée sur le RD 173 entre les communes de Janzé et Brie.",
-   "src": "Département Ille et Vilaine",
+   "src": "Département d'Ille-et-Vilaine",
    "url": "https://www.ille-et-vilaine.fr/rd-173-travaux-du-18-au-26-mai-entre-janze-et-brie",
    "a": "auto",
    "k": "presse",
@@ -2767,28 +2795,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "rafcom-cbfecc5458",
-   "d": "2026-02-11",
-   "cat": "vie",
-   "t": "Un transport gratuit et régulier ? C'est Mobilifées !",
-   "p": "Depuis le 1er septembre 2025, ce réseau de navettes vient desservir les 16 communes tout en les reliant sur les 3 villes principales du territoire : Janzé, Retiers et Martigné-Ferchaud.",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/un-transport-gratuit-et-regulier-cest-mobilifees",
-   "a": "auto",
-   "k": "rafcom"
-  },
-  {
-   "id": "rafcom-01bb6a9b60",
-   "d": "2026-02-03",
-   "cat": "conseil",
-   "t": "En 2026, les élections comptent double !",
-   "p": "Les 15 et 22 mars, les élections seront municipales ET intercommunales. Pour comprendre le fonctionnement et les enjeux du scrutin et de l'intercommunalité, retrouvez toutes nos vidéos, infographies et documents. Cette campagne a vocation à être relayée au plus grand nombre.",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/en-2026-les-elections-comptent-double",
-   "a": "auto",
-   "k": "rafcom"
   }
  ],
  "agenda": []
