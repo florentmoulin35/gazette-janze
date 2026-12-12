@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-12T00:13+00:00",
+ "maj": "2026-12-12T22:56+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-12T00:13+00:00",
+   "le": "2026-12-12T22:56+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-12T00:13+00:00",
-   "n": 92
+   "le": "2026-12-12T22:56+00:00",
+   "n": 94
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-12T00:13+00:00",
+   "le": "2026-12-12T22:56+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-12T00:13+00:00",
+   "le": "2026-12-12T22:56+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-12T00:13+00:00",
+   "le": "2026-12-12T22:56+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-12T00:13+00:00",
+   "le": "2026-12-12T22:56+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-12T00:13+00:00",
+   "le": "2026-12-12T22:56+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-12T00:13+00:00",
+   "le": "2026-12-12T22:56+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -284,6 +284,20 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "vigieau",
    "fin": "2027-01-16"
+  },
+  {
+   "id": "presse-aa9cb0bc37",
+   "d": "2026-11-30",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé - CPB BREQUIGNY RENNES",
+   "p": "Suivez le live de ce match de Football entre US Janzé et CPB BREQUIGNY RENNES en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-cpb-brequigny-foot-u16-2-us-janze-u16-1-1e2gp",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
   },
   {
    "id": "presse-b9185eb9ff",
@@ -1554,7 +1568,14 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "presse",
    "resolu": true,
-   "ap": 2
+   "ap": 2,
+   "aussi": [
+    {
+     "src": "Foot Amateur Bretagne",
+     "url": "https://footamateur.letelegramme.fr/fil-de-match/coupes/coupe-de-france-messieurs/4e-tour/janze-a-ploermel-a/1817500",
+     "t": "Janzé (A) - Ploërmel (A) - Résultats et calendrier"
+    }
+   ]
   },
   {
    "id": "janze-22d41045be",
@@ -2777,20 +2798,6 @@ window.GAZETTE_AUTO = {
    "p": "Jennifer Maillard mènera la liste aux élections municipales de Janzé (Ille-et-Vilaine) avec des priorités affichées pour l’avenir de la commune.",
    "src": "Actu.fr",
    "url": "https://actu.fr/bretagne/janze_35136/municipales-2026-a-janze-jennifer-maillard-presente-sa-liste-et-ses-priorites_63871682.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-8fb18fd702",
-   "d": "2026-02-15",
-   "cat": "presse",
-   "press": true,
-   "t": "Municipales 2026 à Janzé : découvrez la liste sans étiquette portée par Jennifer Maillard",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/municipales-2026-a-janze-decouvrez-la-liste-sans-etiquette-portee-par-jennifer-maillard-767699f4-09c9-11f1-9018-5ad7ac48f8c6",
    "a": "auto",
    "k": "presse",
    "resolu": true,
