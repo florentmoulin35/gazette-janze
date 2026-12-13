@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-12T22:56+00:00",
+ "maj": "2026-12-13T09:56+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-12T22:56+00:00",
+   "le": "2026-12-13T09:56+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-12T22:56+00:00",
+   "le": "2026-12-13T09:56+00:00",
    "n": 94
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-12T22:56+00:00",
+   "le": "2026-12-13T09:56+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-12T22:56+00:00",
+   "le": "2026-12-13T09:56+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-12T22:56+00:00",
+   "le": "2026-12-13T09:56+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-12T22:56+00:00",
+   "le": "2026-12-13T09:56+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-12T22:56+00:00",
+   "le": "2026-12-13T09:56+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-12T22:56+00:00",
+   "le": "2026-12-13T09:56+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -1168,7 +1168,14 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "presse",
    "resolu": true,
-   "ap": null
+   "ap": null,
+   "aussi": [
+    {
+     "src": "TRM24",
+     "url": "https://www.trm24.fr/diesel-technic-france-change-dechelle-avec-sa-plateforme-logistique-de-janze/",
+     "t": "Diesel Technic France change d’échelle avec sa plateforme logistique de Janzé"
+    }
+   ]
   },
   {
    "id": "presse-6a593e8e7d",
