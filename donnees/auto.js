@@ -1,52 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-13T09:56+00:00",
+ "maj": "2026-12-14T02:21+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-13T09:56+00:00",
+   "le": "2026-12-14T02:21+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-13T09:56+00:00",
-   "n": 94
+   "le": "2026-12-14T02:21+00:00",
+   "n": 92
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-13T09:56+00:00",
+   "le": "2026-12-14T02:21+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-13T09:56+00:00",
+   "le": "2026-12-14T02:21+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-13T09:56+00:00",
+   "le": "2026-12-14T02:21+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-13T09:56+00:00",
+   "le": "2026-12-14T02:21+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-13T09:56+00:00",
+   "le": "2026-12-14T02:21+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-13T09:56+00:00",
+   "le": "2026-12-14T02:21+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-38a082c200",
+   "d": "2026-12-13",
+   "cat": "presse",
+   "press": true,
+   "t": "« L’objectif est d’apprendre à bien s’alimenter » : un petit-déjeuner équilibré pour les jeunes footballeurs du collège Saint-Joseph à Janzé",
+   "p": "Les jeunes de la section football du collège de Janzé (Ille-et-Vilaine) ont participé à un atelier dédié au petit-déjeuner.",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/lobjectif-est-dapprendre-a-bien-salimenter-un-petit-dejeuner-equilibre-pour-les-jeunes-footballeurs-du-college-saint-joseph-a-janze-f25098f4-f640-11f1-aaa2-a0a3a7f8bdc8",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-4ef9657d7b",
    "d": "2026-12-11",
@@ -1168,14 +1182,7 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "presse",
    "resolu": true,
-   "ap": null,
-   "aussi": [
-    {
-     "src": "TRM24",
-     "url": "https://www.trm24.fr/diesel-technic-france-change-dechelle-avec-sa-plateforme-logistique-de-janze/",
-     "t": "Diesel Technic France change d’échelle avec sa plateforme logistique de Janzé"
-    }
-   ]
+   "ap": null
   },
   {
    "id": "presse-6a593e8e7d",
@@ -1704,6 +1711,49 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": null
+  },
+  {
+   "id": "presse-f1ab0baa85",
+   "d": "2026-09-30",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé (35150) - Résultats du 1er tour de la présidentielle 2017",
+   "p": "Résultats du 1er tour de la présidentielle 2017 à Janzé : Emmanuel Macron était en tête avec 28,84 % dans la commune.",
+   "src": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/resultats/presidentielle/2017/bretagne-53/ille-et-vilaine-35/janze-35136/tour-1",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-46791b86ee",
+   "d": "2026-09-30",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé (35150) - Résultats du 1er tour de la présidentielle 2022",
+   "p": "Résultats du 1er tour de la présidentielle 2022 à Janzé : Emmanuel Macron était en tête avec 36,42 % dans la commune.",
+   "src": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/resultats/presidentielle/2022/bretagne-53/ille-et-vilaine-35/janze-35136/tour-1",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-5b9d9fcb0a",
+   "d": "2026-09-30",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé (35150) - Résultats de l'élection présidentielle 2017",
+   "p": "Retrouvez les résultats définitifs de la présidentielle 2017 à Janzé. Scores complets de l'élection de la commune.",
+   "src": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/resultats/presidentielle/2017/bretagne-53/ille-et-vilaine-35/janze-35136",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2,
+   "cat2": "conseil"
   },
   {
    "id": "presse-d729962597",
@@ -2752,59 +2802,6 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/elections/municipales/municipales-a-janze-jonathan-houillot-lemporte-haut-la-main-863c3a26-20b5-11f1-9113-2bccc08cc294",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-abc6794db2",
-   "d": "2026-03-15",
-   "cat": "presse",
-   "press": true,
-   "t": "Municipales 2026 à Janzé : la liste de Jonathan Houillot largement élue",
-   "p": "La liste de Jonathan Houillot a remporté les élections municipales à Janzé (Ille-et-Vilaine), ce dimanche 15 mars 2026. Le candidat est arrivé largement en tête.",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/municipales-2026-a-janze-la-liste-de-jonathan-houillot-largement-elue_63972664.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-4be6a370ad",
-   "d": "2026-03-05",
-   "cat": "presse",
-   "press": true,
-   "t": "« Orange ne respecte pas l’accord signé » : le conseil de Janzé déplore les retards d’enfouissements des réseaux",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/en-pleine-periode-electorale-le-debat-sur-lorientation-budgetaire-irrite-la-minorite-a-janze-e8138656-189e-11f1-82a0-9796cae8a64a",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "rafcom-92fa2a5226",
-   "d": "2026-02-24",
-   "cat": "vie",
-   "t": "Une programmation 2026 structurée pour l’achat public durable",
-   "p": "L’intercommunalité de Roche aux Fées poursuit en 2026 une politique d’achats publics dynamique, en cohérence avec sa stratégie d’achat public durable (performance, impact social et environnemental, soutien à l’économie locale).",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/une-programmation-2026-structuree-pour-lachat-public-durable",
-   "a": "auto",
-   "k": "rafcom"
-  },
-  {
-   "id": "presse-64e02541b2",
-   "d": "2026-02-20",
-   "cat": "presse",
-   "press": true,
-   "t": "Municipales 2026 à Janzé : Jennifer Maillard présente sa liste et ses priorités",
-   "p": "Jennifer Maillard mènera la liste aux élections municipales de Janzé (Ille-et-Vilaine) avec des priorités affichées pour l’avenir de la commune.",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/municipales-2026-a-janze-jennifer-maillard-presente-sa-liste-et-ses-priorites_63871682.html",
    "a": "auto",
    "k": "presse",
    "resolu": true,
