@@ -1,52 +1,80 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-14T02:21+00:00",
+ "maj": "2026-12-15T03:15+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-14T02:21+00:00",
+   "le": "2026-12-15T03:15+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-14T02:21+00:00",
-   "n": 92
+   "le": "2026-12-15T03:15+00:00",
+   "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-14T02:21+00:00",
+   "le": "2026-12-15T03:15+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-14T02:21+00:00",
+   "le": "2026-12-15T03:15+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-14T02:21+00:00",
+   "le": "2026-12-15T03:15+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-14T02:21+00:00",
+   "le": "2026-12-15T03:15+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 25 août 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-14T02:21+00:00",
+   "le": "2026-12-15T03:15+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-14T02:21+00:00",
+   "le": "2026-12-15T03:15+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-3c43108713",
+   "d": "2026-12-14",
+   "cat": "presse",
+   "press": true,
+   "t": "Projet de jumelage : quel pays ont choisi les habitants de Janzé ?",
+   "p": "Les habitants de Janzé (Ille-et-Vilaine) ont été sollicités en vue d’un jumelage. À l’issue d’une enquête publique dans laquelle six pays étaient proposés, c’est l’Italie qui a été plébiscité.",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/projet-de-jumelage-quel-pays-ont-choisi-les-habitants-de-janze-d860d176-f7ac-11f1-aaa2-a0a3a7f8bdc8",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-830cbb3ed8",
+   "d": "2026-12-14",
+   "cat": "presse",
+   "press": true,
+   "t": "Marché de Noël, exposition, concert… Tout le programme des animations prévues ce week-end à Janzé",
+   "p": "Plus de cinquante exposants sont présents samedi 19 et dimanche 20 décembre 2026 au marché de Noël de Janzé (Ille-et-Vilaine), organisé par l’Union des commerçants et artisans. Des animations sont…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/marche-de-noel-exposition-concert-tout-le-programme-des-animations-prevues-ce-week-end-a-janze-446fd972-f706-11f1-aaa2-a0a3a7f8bdc8",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-38a082c200",
    "d": "2026-12-13",
@@ -1969,13 +1997,13 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "velopressecollection",
-     "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
-     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
+     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
+     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
     },
     {
      "src": "velopressecollection",
-     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
-     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
+     "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
+     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
     }
    ]
   },
@@ -2778,34 +2806,6 @@ window.GAZETTE_AUTO = {
    "resolu": true,
    "ap": 2,
    "cat2": "conseil"
-  },
-  {
-   "id": "presse-223ca54f5e",
-   "d": "2026-03-18",
-   "cat": "presse",
-   "press": true,
-   "t": "« C’était devenu une addiction » : à Janzé, il brisait les vitres de voitures pour de maigres butins",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/cetait-devenu-une-addiction-dans-le-bourg-de-janze-il-brisait-la-vitre-de-voitures-pour-de-maigres-butins-8b7173b0-22e7-11f1-bd90-e52e64f8157c",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-6977382e6b",
-   "d": "2026-03-15",
-   "cat": "presse",
-   "press": true,
-   "t": "Municipales à Janzé : Jonathan Houillot l’emporte haut la main",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/municipales/municipales-a-janze-jonathan-houillot-lemporte-haut-la-main-863c3a26-20b5-11f1-9113-2bccc08cc294",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   }
  ],
  "agenda": []
