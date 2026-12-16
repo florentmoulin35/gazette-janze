@@ -1,52 +1,96 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-15T03:15+00:00",
+ "maj": "2026-12-16T02:49+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-15T03:15+00:00",
+   "le": "2026-12-16T02:49+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-15T03:15+00:00",
-   "n": 89
+   "le": "2026-12-16T02:49+00:00",
+   "n": 87
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-15T03:15+00:00",
+   "le": "2026-12-16T02:49+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-15T03:15+00:00",
+   "le": "2026-12-16T02:49+00:00",
    "n": 47
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-15T03:15+00:00",
+   "le": "2026-12-16T02:49+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-15T03:15+00:00",
+   "le": "2026-12-16T02:49+00:00",
    "n": 0,
-   "info": "Dernier prélèvement le 25 août 2026 : conforme"
+   "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-15T03:15+00:00",
+   "le": "2026-12-16T02:49+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-15T03:15+00:00",
+   "le": "2026-12-16T02:49+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-45cb58ad34",
+   "d": "2026-12-15",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé (35150) - Résultats de l'élection présidentielle 2027",
+   "p": "Présidentielle 2027 à Janzé : les électeurs votent les 18 avril et 2 mai 2027. Suivez en direct les résultats de la commune.",
+   "src": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/resultats/presidentielle/bretagne-53/ille-et-vilaine-35/janze-35136",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2,
+   "cat2": "conseil"
+  },
+  {
+   "id": "presse-8d8558602f",
+   "d": "2026-12-15",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Meeting pour les élections du conseil municipal des jeunes",
+   "p": "Vendredi après-midi, deux cent trente élèves des classes de CM1 et CM2 des écoles publique Le Chat Perché et privée Le Sacré-Cœur se sont rendus à la salle du Gentieg pour assister au meeting des…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-meeting-pour-les-elections-du-conseil-municipal-des-jeunes-aed4194d-8da2-4a8d-be5c-fbb9a7408474",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2,
+   "cat2": "conseil"
+  },
+  {
+   "id": "presse-4411c3256d",
+   "d": "2026-12-15",
+   "cat": "vie",
+   "press": false,
+   "t": "BAIN BGNE FOOT US - US Janzé",
+   "p": "Suivez le live de ce match de Football entre BAIN BGNE FOOT US et US Janzé en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-us-bain-de-bretagne-football-loisir-1-us-janze-loisir-1-1sh6n",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-3c43108713",
    "d": "2026-12-14",
@@ -302,6 +346,20 @@ window.GAZETTE_AUTO = {
    "p": "Dimanche, le club de tennis de table – une section de l’association des Volontaires janzéens – organisait la 2e édition du tournoi caritatif au…",
    "src": "maville.com",
    "url": "https://redon.maville.com/actu/actudet_-janze-un-tournoi-caritatif-au-club-de-tennis-de-table_dep-7594303_actu.Htm",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-8d1a82f980",
+   "d": "2026-12-01",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé (35) : Résultats municipales 2026 - 1er tour et 2nd tour",
+   "p": "",
+   "src": "mesinfos",
+   "url": "https://mesinfos.fr/elections/municipales-2026/35150-janze-35136",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -744,20 +802,6 @@ window.GAZETTE_AUTO = {
    "p": "Créée par Pascal Rouault en 2011, à Janzé (Ille-et-Vilaine), l’association Féérie d’images compte une vingtaine d’adhérents. Elle propose des séances pour améliorer ses techniques photographiques…",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/notre-objectif-est-de-partager-notre-savoir-faire-un-nouveau-president-au-club-photo-feerie-dimages-a-janze-e5d8fb8c-dab3-11f1-a04a-6776b5256c5b",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-df930c2909",
-   "d": "2026-11-10",
-   "cat": "vie",
-   "press": false,
-   "t": "BAIN BGNE FOOT US - US Janzé",
-   "p": "",
-   "src": "Score'n'co",
-   "url": "https://scorenco.com/football/match-us-bain-de-bretagne-football-loisir-1-us-janze-loisir-1-1sh6n?e",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2763,49 +2807,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "presse-8fad30c9df",
-   "d": "2026-04-01",
-   "cat": "presse",
-   "press": true,
-   "t": "Dynamiser le centre-ville, déployer la vidéoprotection… Le nouveau maire de Janzé présente ses priorités",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/municipales/dynamiser-le-centre-ville-deployer-la-videoprotection-le-nouveau-maire-de-janze-presente-ses-priorites-1e81159e-2cfb-11f1-85a7-68014f57823e",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-3d0ff94d72",
-   "d": "2026-03-31",
-   "cat": "presse",
-   "press": true,
-   "t": "Un motard blessé et héliporté en urgence absolue, après une collision, près de Janzé",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/societe/faits-divers/un-motard-blesse-et-heliporte-en-urgence-absolue-apres-une-collision-pres-de-janze-2d229f52-2d35-11f1-907e-c89d90e05bfb",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-982160a402",
-   "d": "2026-03-26",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé : Jonathan Houillot est élu maire, voici ses adjoints et ses priorités",
-   "p": "Suite aux élections du 15 mars, le conseil municipal d’installation a eu lieu samedi 21 mars. À cette occasion, Jonathan Houillot a été élu maire de Janzé (Ille-et-Vilaine).",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/janze-jonathan-houillot-est-elu-maire-voici-ses-adjoints-et-ses-priorites_64057064.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2,
-   "cat2": "conseil"
   }
  ],
  "agenda": []
