@@ -1,52 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-17T00:45+00:00",
+ "maj": "2026-12-17T13:59+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-17T00:45+00:00",
+   "le": "2026-12-17T13:59+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-17T00:45+00:00",
+   "le": "2026-12-17T13:59+00:00",
    "n": 90
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-17T00:45+00:00",
+   "le": "2026-12-17T13:59+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-17T00:45+00:00",
+   "le": "2026-12-17T13:59+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-17T00:45+00:00",
+   "le": "2026-12-17T13:59+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-17T00:45+00:00",
+   "le": "2026-12-17T13:59+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-17T00:45+00:00",
+   "le": "2026-12-17T13:59+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-17T00:45+00:00",
+   "le": "2026-12-17T13:59+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-67a0739df1",
+   "d": "2026-12-17",
+   "cat": "vie",
+   "press": false,
+   "t": "HB JANZÉ - US Bain de Bretagne Handball",
+   "p": "Suivez le live de ce match de Handball entre HB JANZÉ et US Bain de Bretagne Handball en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/hand/match-handball-janze-u15-f1-us-bain-de-bretagne-handball-u15-f1-sylw",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-d2d566071d",
    "d": "2026-12-16",
@@ -72,6 +86,20 @@ window.GAZETTE_AUTO = {
    "url": "https://www.rafcom.bzh/actualites/evenements-de-janvier-mars-2027-parlons-ensemble-du-vieillissement",
    "a": "auto",
    "k": "rafcom"
+  },
+  {
+   "id": "presse-b84a16c177",
+   "d": "2026-12-16",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé 3",
+   "p": "Suivez l'équipe US Janzé 3 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U13 M1 du club USJ ainsi que toutes les autres équipes du club.",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u13-1-4jwg",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
   },
   {
    "id": "presse-45cb58ad34",
@@ -154,6 +182,20 @@ window.GAZETTE_AUTO = {
    "p": "Les jeunes de la section football du collège de Janzé (Ille-et-Vilaine) ont participé à un atelier dédié au petit-déjeuner.",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/lobjectif-est-dapprendre-a-bien-salimenter-un-petit-dejeuner-equilibre-pour-les-jeunes-footballeurs-du-college-saint-joseph-a-janze-f25098f4-f640-11f1-aaa2-a0a3a7f8bdc8",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-d9f881d671",
+   "d": "2026-12-13",
+   "cat": "presse",
+   "press": true,
+   "t": "Football - Division 2 poule F : victoire de US JANZE contre AS COMMUNALE ST ERBLON",
+   "p": "Le 6 décembre 2026, US JANZE s'est imposé à domicile face à AS COMMUNALE ST ERBLON sur le score de 2-1. Un résultat qui permet à US JANZE de se classer 4ème du championnat. De son côté, AS COMMUNALE…",
+   "src": "Foot Amateur Bretagne",
+   "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-division-2-poule-f-victoire-de-us-janze-contre-as-communale-st-erblon-7173886.php",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -263,6 +305,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Football entre US Janzé 3 et BOURGBARRE US en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/match-us-bourgbarre-2-us-janze-3-1sja0",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-d9d3aba8ab",
+   "d": "2026-12-06",
+   "cat": "presse",
+   "press": true,
+   "t": "Football - Division 3 poule F : victoire de US JANZE contre ESSE LE THEIL FOOTBALL CLUB",
+   "p": "",
+   "src": "Foot Amateur Bretagne",
+   "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-division-3-poule-f-victoire-de-us-janze-contre-esse-le-theil-football-club-7168918.php",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2052,6 +2108,20 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "presse-224001ddde",
+   "d": "2026-09-21",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Changement de directeur et nouveaux projets à la Maison familiale rurale",
+   "p": "",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-changement-de-directeur-et-nouveaux-projets-a-la-maison-familiale-rurale-50c0dc25-1afb-4ddd-b1f4-185c66a5772d",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
    "id": "presse-719297f0b2",
    "d": "2026-09-18",
    "cat": "presse",
@@ -2081,13 +2151,13 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "velopressecollection",
-     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
-     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
+     "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
+     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
     },
     {
      "src": "velopressecollection",
-     "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
-     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
+     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
+     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
     }
    ]
   },
@@ -2733,74 +2803,6 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-un-nouveau-conseil-dadministration-pour-le-centre-communal-daction-sociale-ee52c29e-4d13-11f1-8c1e-ea82e439204b",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-d7d34d2b05",
-   "d": "2026-05-04",
-   "cat": "presse",
-   "press": true,
-   "t": "RD 173 : travaux du 18 au 26 mai entre Janzé et Brie",
-   "p": "Le Département d'Ille-et-Vilaine réalise des travaux de renouvellement de la chaussée sur le RD 173 entre les communes de Janzé et Brie.",
-   "src": "Département d'Ille-et-Vilaine",
-   "url": "https://www.ille-et-vilaine.fr/rd-173-travaux-du-18-au-26-mai-entre-janze-et-brie",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2,
-   "cat2": "travaux"
-  },
-  {
-   "id": "presse-ecf826e9e1",
-   "d": "2026-04-30",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé : 2 millions d’euros investis pour des aménagements à la mairie et sur un boulevard",
-   "p": "Réunis mercredi 22 avril 2026, les élus de Janzé (Ille-et-Vilaine) ont voté le budget 2026. Les taux d’imposition sont maintenus.",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/janze-2-millions-deuros-investis-pour-des-amenagements-a-la-mairie-et-sur-un-boulevard_64211308.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "rafcom-8b874ac2ee",
-   "d": "2026-04-15",
-   "cat": "conseil",
-   "t": "Roche aux Fées Communauté : une nouvelle équipe pour le mandat 2026-2032",
-   "p": "Le 14 avril 2026, les nouveaux élus communautaires se sont réunis afin d'élire le Président, les Vices-Présidents et les nouveaux membres du Bureau communautaire.",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/roche-aux-fees-communaute-une-nouvelle-equipe-pour-le-mandat-2026-2032",
-   "a": "auto",
-   "k": "rafcom"
-  },
-  {
-   "id": "presse-79d9c09f15",
-   "d": "2026-04-14",
-   "cat": "presse",
-   "press": true,
-   "t": "Diesel Technic France monte en puissance logistique avec sa plateforme de Janzé",
-   "p": "",
-   "src": "Auto Infos",
-   "url": "https://www.auto-infos.fr/article/diesel-technic-france-monte-en-puissance-logistique-avec-sa-plateforme-de-janze.291660",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-4dee9690f5",
-   "d": "2026-04-13",
-   "cat": "vie",
-   "press": false,
-   "t": "\"La Grande Parade\", déambulation familiale à Janzé",
-   "p": "Dans le cadre du festival Fest'Yve, participez avec les enfants à cette grande parade au son de la Nouvelle-Orléans avec Engrenage(s) aux commandes.",
-   "src": "Kidiklik",
-   "url": "https://35.kidiklik.fr/sorties-moment/452163-la-grande-parade-deambulation-familiale-janze.html",
    "a": "auto",
    "k": "presse",
    "resolu": true,
