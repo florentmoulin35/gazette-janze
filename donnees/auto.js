@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-17T13:59+00:00",
+ "maj": "2026-12-17T19:32+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-17T13:59+00:00",
+   "le": "2026-12-17T19:32+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-17T13:59+00:00",
-   "n": 90
+   "le": "2026-12-17T19:32+00:00",
+   "n": 92
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-17T13:59+00:00",
+   "le": "2026-12-17T19:32+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-17T13:59+00:00",
+   "le": "2026-12-17T19:32+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-17T13:59+00:00",
+   "le": "2026-12-17T19:32+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-17T13:59+00:00",
+   "le": "2026-12-17T19:32+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-17T13:59+00:00",
+   "le": "2026-12-17T19:32+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-17T13:59+00:00",
+   "le": "2026-12-17T19:32+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -56,6 +56,27 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Handball entre HB JANZÉ et US Bain de Bretagne Handball en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/hand/match-handball-janze-u15-f1-us-bain-de-bretagne-handball-u15-f1-sylw",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2,
+   "aussi": [
+    {
+     "src": "Score'n'co",
+     "url": "https://scorenco.com/hand/match-asc-maure-de-bretagne-handball-u15-f2-handball-janze-u15-f1-1jxl9",
+     "t": "HB JANZÉ - ASC MAURE DE BRETAGNE HANDBALL 2"
+    }
+   ]
+  },
+  {
+   "id": "presse-79d94593e8",
+   "d": "2026-12-17",
+   "cat": "presse",
+   "press": true,
+   "t": "À Janzé, les policiers municipaux seront équipés de pistolet à impulsion électrique et de caméra-piéton",
+   "p": "Le conseil municipal de Janzé (Ille-et-Vilaine) a voté, mercredi 16 décembre 2026, une délibération pour équiper les deux policiers municipaux de pistolet à impulsion électrique. Une décision qui…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/a-janze-les-policiers-municipaux-seront-equipes-de-pistolet-a-impulsion-electrique-et-de-camera-pieton-f6f70996-fa1f-11f1-bbd0-6bb8f0abefa4",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -673,6 +694,20 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Foot Amateur Bretagne",
    "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-regional-3-poule-l-victoire-de-us-janze-contre-av-du-pays-pourleth-saint-tugdual-7155534.php",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-381531123c",
+   "d": "2026-11-22",
+   "cat": "presse",
+   "press": true,
+   "t": "Football - Division 3 poule F : US JANZE chute à domicile contre US BOURGBARRE",
+   "p": "",
+   "src": "Foot Amateur Bretagne",
+   "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-division-3-poule-f-us-janze-chute-a-domicile-contre-us-bourgbarre-7154957.php",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2136,6 +2171,20 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "presse-9e38e34ffd",
+   "d": "2026-09-14",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Le dispositif Classe dehors sera généralisé à l’école La Marelle",
+   "p": "",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-le-dispositif-classe-dehors-sera-generalise-a-lecole-la-marelle-11ea3e92-0303-41e7-a289-acc2b9468566",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
    "id": "presse-4d30b9e371",
    "d": "2026-09-11",
    "cat": "vie",
@@ -2765,48 +2814,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": null
-  },
-  {
-   "id": "presse-34b7160a12",
-   "d": "2026-05-27",
-   "cat": "presse",
-   "press": true,
-   "t": "La Guinguette A la Bonheur s’installe à Janzé pour l’été",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/la-guinguette-a-la-bonheur-sinstalle-a-janze-pour-lete-1c1f75e4-590f-11f1-85b1-345c98c474fd",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-08bb364a56",
-   "d": "2026-05-19",
-   "cat": "presse",
-   "press": true,
-   "t": "À Janzé près de Rennes, La Palissade ouvre un refuge de création pour reprendre souffle",
-   "p": "Artiste muraliste et art-thérapeute diplômée, Nadine Herbelin ouvre à Janzé La Palissade, un atelier de création, d’expression et d’accompagnement par l’art.…",
-   "src": "Unidivers",
-   "url": "https://unidivers.fr/janze-palissade-nadine-herbelin/",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-9e6bbb3800",
-   "d": "2026-05-14",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Un nouveau conseil d’administration pour le Centre communal d’action sociale",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-un-nouveau-conseil-dadministration-pour-le-centre-communal-daction-sociale-ee52c29e-4d13-11f1-8c1e-ea82e439204b",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   }
  ],
  "agenda": []
