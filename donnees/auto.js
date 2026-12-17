@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-16T17:48+00:00",
+ "maj": "2026-12-17T00:45+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-16T17:48+00:00",
+   "le": "2026-12-17T00:45+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-16T17:48+00:00",
+   "le": "2026-12-17T00:45+00:00",
    "n": 90
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-16T17:48+00:00",
+   "le": "2026-12-17T00:45+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-16T17:48+00:00",
+   "le": "2026-12-17T00:45+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-16T17:48+00:00",
+   "le": "2026-12-17T00:45+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-16T17:48+00:00",
+   "le": "2026-12-17T00:45+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-16T17:48+00:00",
+   "le": "2026-12-17T00:45+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-16T17:48+00:00",
+   "le": "2026-12-17T00:45+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -55,9 +55,11 @@ window.GAZETTE_AUTO = {
    "t": "Ille-et-Vilaine : construction de 15 logements dans l’ancienne teinturerie Maison Civet, à Janzé",
    "p": "En Ille-et-Vilaine, Cap Accession transforme une ancienne teinturerie à Janzé en une résidence de 15 logements collectifs, dont la livraison est prévue en 2028.",
    "src": "Le Moniteur",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYThkZVdLU0VoUEdkdVphRjc4TnlTTU5oaFZyQk0zRHB0NlJKVUpaSTltX2VuQWljRkhyWmVJRXAyVk5UU1UzVG5tbmJFWGNvMDRQUGRKQXJzdThuYnRGYnlxUlE3cWRtUFdMcGxwaExfRnkzQmNPZmtZY3hVQWQ3MjRDMjRxYnJuZjdoRXoxakxMdU9YSjhFdVd6dVBXdVF5bC1icFZuM3lZTzQ2cGZZVEgxVUo3T2tSZ1pLaUdaMDdSX2JVZE1CY2R6OGQ2WS05bDNKd3EzZmVHbl9CNTJ4UGxxNml5OTJfV0duNnkxUV85QV9XbkZZYnh3MElhYjFjUEtQbzRR?oc=5",
+   "url": "https://www.lemoniteur.fr/bretagne/ille-et-vilaine/ille-et-vilaine-construction-de-15-logements-dans-lancienne-teinturerie-maison-civet-a-janze.YLNL2OIWCRA43KEKXI3HEM2HTA.html",
    "a": "auto",
    "k": "presse",
+   "resolu": true,
+   "ap": 2,
    "cat2": "urba"
   },
   {
@@ -431,9 +433,11 @@ window.GAZETTE_AUTO = {
    "t": "Football - Division 2 poule F : victoire de US JANZE contre A CHATILLON EN VENDELAIS",
    "p": "",
    "src": "Foot Amateur Bretagne",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUzh1c2V2SVBTSmtrYXliS2l6WlVNWF9mekE1MFRiLXdQZ2Z3M010alhiZE0yeVdGRmJKQ0pJYnZ5Wkp3NGV3YTFQbU1vaS1aWThIRmNJZHEtSkZ5bVhweGFMX0RTdEU1d19iOGttZUNTdjgySk1GMURJMGhWU1VEYlIwYUFaQVpEZjJXVW93Y290ZGxmdXpNd3U2cmsxbV80MGx0UXkxY1ctZVB2eDN3VHFGUjF3YnpGak1IV1VWTFItLUFiOEdsRmItejJKUWlQQ2pTWE1VNTVvUkU?oc=5",
+   "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-division-2-poule-f-victoire-de-us-janze-contre-a-chatillon-en-vendelais-7167913.php",
    "a": "auto",
-   "k": "presse"
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
   },
   {
    "id": "presse-b9185eb9ff",
@@ -1694,7 +1698,7 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "Foot Amateur Bretagne",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnN6bmJIbE1NY191TVJOazJJVzRDUElEYlk1OEtWZDhDSDZ0NXk2Zk54NndOclNsT3dZcS1BR211MF9pRjJhcmdoVTRGYVhLeEZ5ZGhDMi02T3d6UVdob1pSZTJVNERTU0VlNktxOWI5OWs5cGpQeHRvdE5LNFZvSU52eGh4ZGxORzExdWhsb2JIRFBVOFo2QWNTZTNSc0pxTU40ZmxXSktfek1lRk9CZWVRYTgxcEU?oc=5",
+     "url": "https://footamateur.letelegramme.fr/fil-de-match/coupes/coupe-de-france-messieurs/4e-tour/janze-a-ploermel-a/1817500",
      "t": "Janzé (A) - Ploërmel (A) - Résultats et calendrier"
     }
    ]
@@ -1977,7 +1981,7 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "Actu.fr",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcEw4aV81SE9HSFlySmVPbTlhbnA2MWRSR0NLMHlBaGwxNldRS0wxN1FKYmh6UG5oSGRlVk1lSk50bm1NWm1ib3pGQU0zVEN0MHJ0dDkxX3NGd1dHWWZjUmJ0NTZqdFJpRXNleDNQZ19XVkhPcjFTWXhMOTNiV29tQXdsT1EwTFpPRXkyX3NTbkpvQUJqVzE3VXlSY0szYjRwc1ZvQ3ltWWttbi1IWGZqV0w3end5UTUxN3RybGVTSmktMGFBT1ZsN08xNkdIdHNYZ3BkbFpSQktVTDJKRkJpbDU2RXZVWXNk?oc=5",
+     "url": "https://actu.fr/bretagne/vitre_35360/a-vitre-et-janze-la-gauche-locale-appelle-a-se-rassembler-pour-le-climat-la-paix-et-la-justice-sociale_64840982.html",
      "t": "À Vitré et Janzé, la gauche locale appelle à se rassembler pour le climat, la paix et la justice sociale"
     }
    ]
@@ -2077,12 +2081,12 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "velopressecollection",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaXJJOUhDRzFQNXg4c0tEelJHZnFROEFNYTN2T2tjQkUtZDhxUFBNOHJkU1NwcDNTLWx1cTFKcTdwY21QWmZWczE3N2R4WWpRX1FkV0cxTkozdDQzUjNzYmdybEk1LUJnWXR0VjU2YXFkSjJaOVpuTzc3d0RJZ3UyNmVWTTdKWHZmMEJVZmtuYWNhS0FwUUljSGpaVnFyNDZVUzBPVDF3MWxYZXgzQ041aXFHckNtNFZOVHJJMjN2LTI1WWtuZkQxZnJhUDZ2QzdkMUNUaEFpZzI0aWlPZlRuYw?oc=5",
+     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
     },
     {
      "src": "velopressecollection",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNVFpU1VHUnZ3MTZGY1AyNGNYd24tWTEzY1hFclU0ZmtpM3NyYzZOMWxocHRoVGFpWVREbklLR3ZyVDBfamhCamZ5SVJvUUowMW1ubjl0S0pzR1RVcTl3cFZYWFk3QnRfTV9HTHEwMUFPOEZQOUx4V0cwTGJxU19NM21ncUw2QVhXNmxLZlZoRXlkV0VyT0RtMkZIOWt6X3N2MzFVU1NwWUtLWVNrcEdOa1dETFFUa3ZrLTRneE43LXFBU3h3aXB5MlhTNDFVdldDX2dfTmpkRQ?oc=5",
+     "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
     }
    ]
@@ -2509,7 +2513,7 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "velopressecollection",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaV9zUnFDdU5NSDhMdjVtV3F6MU84cjJFZWllYVpOcHRfamd6aWNMS01xeWMtUzZlNHdpSmRYMGlGSWZJX1U2aS1GaTdOVmIyYjlTTjdVVERDcERlWlJNdk9CSmJnX01TRXFNeHlMMGgyTE44ckdXYUVJSVQyVU9EYzdxSFNWcWRqU2dTVzFVWTdGYzFaajRvNnFpN3pWbEphOHcwNm1CMlBacEZNOElKcWV0MnNGWEd5QkJJZWpYdkhqVm1QVzJpSjFjbEY4Zw?oc=5",
+     "url": "https://velopressecollection.ouest-france.fr/actualites/37515-janze-grand-prix-cycliste-13-juillet-2026-infos-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 13 juillet 2026 infos de course cycliste"
     }
    ]
@@ -2637,7 +2641,7 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "velopressecollection",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbkZVSXNyWC1RTnpFQ29uNVYtWlBRUnAwcFBLcXA2eEZzOHNaOXBKTE9fRXZtYVVSaFd1Z0V4NUU1R1RuRlZvelRzbm02ampBSEFPdGd1VGx2UklDMVFCZzZvMTVKcy1pUDk2SmJubFpub3c0eF9hdlhaNjU3NjEtZzlwM1VCZEwwYkhRUmtJUmZrbzE2U1E3VzhyT01MYUJfTDY3SGRVZHZpcXZoLXVWN1NIbWxhamZtaG8xY3FPZC0ydmd6ZDRYS25FY1REUWxiQUxybHFfa1oyLW9IZlVEUjhR?oc=5",
+     "url": "https://velopressecollection.ouest-france.fr/route/engages/37279-janze-grand-prix-de-la-roche-aux-fees-et-course-d-attente-21-juin-2026-engages.html",
      "t": "Janzé Grand Prix de la Roche aux Fées et course d'attente 21 juin 2026 engagés"
     }
    ]
