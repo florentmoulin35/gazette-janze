@@ -1,52 +1,77 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-18T01:57+00:00",
+ "maj": "2026-12-18T13:40+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-18T01:57+00:00",
+   "le": "2026-12-18T13:40+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-18T01:57+00:00",
+   "le": "2026-12-18T13:40+00:00",
    "n": 90
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-18T01:57+00:00",
+   "le": "2026-12-18T13:40+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-18T01:57+00:00",
+   "le": "2026-12-18T13:40+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-18T01:57+00:00",
+   "le": "2026-12-18T13:40+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-18T01:57+00:00",
+   "le": "2026-12-18T13:40+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-18T01:57+00:00",
+   "le": "2026-12-18T13:40+00:00",
    "n": 0,
-   "info": "Vigilance aujourd'hui verte, demain verte"
+   "info": "Vigilance aujourd'hui verte, demain jaune"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-18T01:57+00:00",
+   "le": "2026-12-18T13:40+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "janze-27d163e4ca",
+   "d": "2026-12-18",
+   "cat": "vie",
+   "t": "[Résultats de l'enquête] Quelle destination pour notre futur jumelage ?",
+   "p": "Courant novembre, la Ville a diffusé une enquête pour recueillir les avis des Janzéens et Janzéennes dans le choix d'une future commune partenaire dans le cadre de la mise en place d'un jumelage. 123 participants ont répondu au questionnaire permettant de poursuivre la…",
+   "src": "janze.fr",
+   "url": "https://www.janze.fr/actualites/resultats-de-lenquete-quelle-destination-pour-notre-futur-jumelage",
+   "a": "auto",
+   "k": "janze"
+  },
+  {
+   "id": "presse-0f4901becc",
+   "d": "2026-12-18",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé 1 - football",
+   "p": "Suivez l'équipe US Janzé 1 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U11 M2 du club USJ ainsi que toutes les autres équipes du club.",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u11-2-4mn8",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-67a0739df1",
    "d": "2026-12-17",
@@ -91,6 +116,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Handball entre HB JANZÉ et ELAN SPORTIF REDON HANDBALL 2 en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/hand/match-es-redon-handball-u15-2-handball-janze-u15-1-1t8tl",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-17544a4aa8",
+   "d": "2026-12-17",
+   "cat": "vie",
+   "press": false,
+   "t": "AS Chantepie U16 - US Janzé 2",
+   "p": "Suivez le live de ce match de Football entre AS Chantepie U16 et US Janzé 2 en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-as-chantepie-u16-1-us-janze-u16-2-1tnzs?e",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -203,6 +242,20 @@ window.GAZETTE_AUTO = {
    "p": "Plus de cinquante exposants sont présents samedi 19 et dimanche 20 décembre 2026 au marché de Noël de Janzé (Ille-et-Vilaine), organisé par l’Union des commerçants et artisans. Des animations sont…",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/marche-de-noel-exposition-concert-tout-le-programme-des-animations-prevues-ce-week-end-a-janze-446fd972-f706-11f1-aaa2-a0a3a7f8bdc8",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-6b735765c1",
+   "d": "2026-12-14",
+   "cat": "presse",
+   "press": true,
+   "t": "Football - Division 3 poule F : victoire de US JANZE contre US CHANTELOUP",
+   "p": "",
+   "src": "Foot Amateur Bretagne",
+   "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-division-3-poule-f-victoire-de-us-janze-contre-us-chanteloup-7173894.php",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -402,6 +455,20 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "presse-f72afae5c2",
+   "d": "2026-12-05",
+   "cat": "presse",
+   "press": true,
+   "t": "Résultats course des poulets de Janzé 2026",
+   "p": "Résultats et classement complet de la course des poulets de Janzé 2026, course sur route disputée le samedi 5 décembre 2026 à Janzé (Ille-et-Vilaine).",
+   "src": "Conseils Course à Pied",
+   "url": "https://www.conseils-courseapied.com/actu/resultats/32496-resultats-course-des-poulets-de-janze-2026.html",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
    "id": "presse-717d21b017",
    "d": "2026-12-04",
    "cat": "presse",
@@ -410,20 +477,6 @@ window.GAZETTE_AUTO = {
    "p": "L’association Vents de cirque donnera, dimanche, son traditionnel spectacle de Noël intitulé « Winter Circus ». Plus d’une centaine de jeunes, âgés de 10 à 22 ans, de cette association montreront…",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-vents-de-cirque-en-spectacle-dimanche-b0e6d40e-ed8b-11f1-a537-0ce2713191ee",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-f72afae5c2",
-   "d": "2026-12-04",
-   "cat": "presse",
-   "press": true,
-   "t": "Résultats course des poulets de Janzé 2026",
-   "p": "Résultats et classement complet de la course des poulets de Janzé 2026, course sur route disputée le samedi 5 décembre 2026 à Janzé (Ille-et-Vilaine).",
-   "src": "Conseils Course à Pied",
-   "url": "https://www.conseils-courseapied.com/actu/resultats/32496-resultats-course-des-poulets-de-janze-2026.html",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2757,63 +2810,6 @@ window.GAZETTE_AUTO = {
    "resolu": true,
    "ap": 2,
    "cat2": "urba"
-  },
-  {
-   "id": "presse-3192201bab",
-   "d": "2026-06-21",
-   "cat": "vie",
-   "press": false,
-   "t": "Janzé Grand Prix de la Roche aux Fées 21 juin 2026 guide technique",
-   "p": "Guide technique de la 38ème édition du Grand Prix De La Roche Aux Fées organisée par l’Association Cycliste du Pays de la Roche Aux Fées et contrôlé par le VC Rennais à Janzé le 21 juin 2026 pour les élites, open 1.2.3 et U19. En ouverture, il y aura une course pour les access…",
-   "src": "velopressecollection",
-   "url": "https://velopressecollection.ouest-france.fr/actualites/37024-janze-grand-prix-de-la-roche-aux-fees-21-juin-2026-guide-technique.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": null,
-   "aussi": [
-    {
-     "src": "velopressecollection",
-     "url": "https://velopressecollection.ouest-france.fr/route/engages/37279-janze-grand-prix-de-la-roche-aux-fees-et-course-d-attente-21-juin-2026-engages.html",
-     "t": "Janzé Grand Prix de la Roche aux Fées et course d'attente 21 juin 2026 engagés"
-    }
-   ]
-  },
-  {
-   "id": "presse-c321fe73da",
-   "d": "2026-06-19",
-   "cat": "presse",
-   "press": true,
-   "t": "La Fête de la musique investit le centre de Janzé ce samedi 20 juin",
-   "p": "La Fête de la musique revient à Janzé (Ille-et-Vilaine). Plusieurs ambiances et animations sont au programme pour ravir tout le monde.",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/la-fete-de-la-musique-investit-le-centre-de-janze-ce-samedi-20-juin_64428097.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "rafcom-0ee42d5db3",
-   "d": "2026-06-17",
-   "cat": "vie",
-   "t": "En voiture Nina et Simon.e.s",
-   "p": "« En voiture Nina et Simon.e.s » : Un van jaune pour faire rouler l’égalité sur notre territoire Depuis le début de l’année, un curieux véhicule jaune vif sillonne les communes de Roche aux Fées Communauté. Son nom ? « En voiture Nina et Simon.e.s ». Porté par le CIDFF 35…",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/en-voiture-nina-et-simones",
-   "a": "auto",
-   "k": "rafcom"
-  },
-  {
-   "id": "rafcom-8f8a1733d5",
-   "d": "2026-06-12",
-   "cat": "vie",
-   "t": "Les incontournables du moment",
-   "p": "Les beaux jours approchent à grands pas, profitez des activités sur le territoire de Roche a ux Fées Communauté...",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/",
-   "a": "auto",
-   "k": "rafcom"
   }
  ],
  "agenda": []
