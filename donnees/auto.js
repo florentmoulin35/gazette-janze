@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-18T13:40+00:00",
+ "maj": "2026-12-18T19:31+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-18T13:40+00:00",
+   "le": "2026-12-18T19:31+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-18T13:40+00:00",
-   "n": 90
+   "le": "2026-12-18T19:31+00:00",
+   "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-18T13:40+00:00",
+   "le": "2026-12-18T19:31+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-18T13:40+00:00",
+   "le": "2026-12-18T19:31+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-18T13:40+00:00",
+   "le": "2026-12-18T19:31+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-18T13:40+00:00",
+   "le": "2026-12-18T19:31+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-18T13:40+00:00",
+   "le": "2026-12-18T19:31+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain jaune"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-18T13:40+00:00",
+   "le": "2026-12-18T19:31+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -67,6 +67,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez l'équipe US Janzé 1 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U11 M2 du club USJ ainsi que toutes les autres équipes du club.",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u11-2-4mn8",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-e856646b79",
+   "d": "2026-12-18",
+   "cat": "presse",
+   "press": true,
+   "t": "À Janzé, Marine Garnier crée son entreprise MG Communication",
+   "p": "",
+   "src": "maville.com",
+   "url": "https://rennes.maville.com/actu/actudet_-a-janze-marine-garnier-cree-son-entreprise-mg-communication_7-7605089_actu.Htm",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -253,13 +267,20 @@ window.GAZETTE_AUTO = {
    "cat": "presse",
    "press": true,
    "t": "Football - Division 3 poule F : victoire de US JANZE contre US CHANTELOUP",
-   "p": "",
+   "p": "Le 6 décembre 2026, US JANZE s'est imposé à domicile face à US CHANTELOUP sur le score de 10-0. Un résultat qui permet à US JANZE de se classer 5ème du championnat. De son côté, US CHANTELOUP pointe…",
    "src": "Foot Amateur Bretagne",
    "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-division-3-poule-f-victoire-de-us-janze-contre-us-chanteloup-7173894.php",
    "a": "auto",
    "k": "presse",
    "resolu": true,
-   "ap": 2
+   "ap": 2,
+   "aussi": [
+    {
+     "src": "Foot Amateur Bretagne",
+     "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-regional-3-poule-l-victoire-de-us-janze-contre-fc-bruz-7169388.php",
+     "t": "Football - Régional 3 poule L : victoire de US JANZE contre FC BRUZ"
+    }
+   ]
   },
   {
    "id": "presse-38a082c200",
@@ -2795,21 +2816,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "presse-e176cbc28c",
-   "d": "2026-06-25",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Plan local d’urbanisme : ils ont planché sur la ville qu’ils imaginent pour demain",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-plan-local-durbanisme-ils-ont-planche-sur-la-ville-quils-imaginent-pour-demain-0b6617db-cb84-49bb-9b55-22cafe543e6d",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2,
-   "cat2": "urba"
   }
  ],
  "agenda": []
