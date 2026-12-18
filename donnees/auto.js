@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-17T19:32+00:00",
+ "maj": "2026-12-18T01:57+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-17T19:32+00:00",
+   "le": "2026-12-18T01:57+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-17T19:32+00:00",
-   "n": 92
+   "le": "2026-12-18T01:57+00:00",
+   "n": 90
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-17T19:32+00:00",
+   "le": "2026-12-18T01:57+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-17T19:32+00:00",
+   "le": "2026-12-18T01:57+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-17T19:32+00:00",
+   "le": "2026-12-18T01:57+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-17T19:32+00:00",
+   "le": "2026-12-18T01:57+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-17T19:32+00:00",
+   "le": "2026-12-18T01:57+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-17T19:32+00:00",
+   "le": "2026-12-18T01:57+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -77,6 +77,20 @@ window.GAZETTE_AUTO = {
    "p": "Le conseil municipal de Janzé (Ille-et-Vilaine) a voté, mercredi 16 décembre 2026, une délibération pour équiper les deux policiers municipaux de pistolet à impulsion électrique. Une décision qui…",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/a-janze-les-policiers-municipaux-seront-equipes-de-pistolet-a-impulsion-electrique-et-de-camera-pieton-f6f70996-fa1f-11f1-bbd0-6bb8f0abefa4",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-2f87eee341",
+   "d": "2026-12-17",
+   "cat": "vie",
+   "press": false,
+   "t": "HB JANZÉ - ELAN SPORTIF REDON HANDBALL 2",
+   "p": "Suivez le live de ce match de Handball entre HB JANZÉ et ELAN SPORTIF REDON HANDBALL 2 en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/hand/match-es-redon-handball-u15-2-handball-janze-u15-1-1t8tl",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2800,20 +2814,6 @@ window.GAZETTE_AUTO = {
    "url": "https://www.rafcom.bzh/",
    "a": "auto",
    "k": "rafcom"
-  },
-  {
-   "id": "presse-509e327254",
-   "d": "2026-06-02",
-   "cat": "presse",
-   "press": true,
-   "t": "L’adjudant-chef David Bernadet a pris le commandement du centre d’incendie et de secours de Janzé",
-   "p": "Mardi 2 mai, s’est tenue au centre d’incendie et de secours de Janzé, la cérémonie de prise de commandement de l’adjudant-chef David Bernadet. La cérémonie de la prise de commandement du centre d’incendie et de secours de Janzé s’est déroulée en présence de Gilles Traimond,…",
-   "src": "SDIS 35",
-   "url": "https://www.sapeurs-pompiers35.fr/ladjudant-chef-david-bernadet-a-pris-le-commandement-du-centre-dincendie-et-de-secours-de-janze/",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": null
   }
  ],
  "agenda": []
