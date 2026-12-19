@@ -1,52 +1,105 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-19T01:55+00:00",
+ "maj": "2026-12-19T12:58+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-19T01:55+00:00",
+   "le": "2026-12-19T12:58+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-19T01:55+00:00",
-   "n": 89
+   "le": "2026-12-19T12:58+00:00",
+   "n": 88
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-19T01:55+00:00",
+   "le": "2026-12-19T12:58+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-19T01:55+00:00",
+   "le": "2026-12-19T12:58+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-19T01:55+00:00",
+   "le": "2026-12-19T12:58+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-19T01:55+00:00",
+   "le": "2026-12-19T12:58+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-19T01:55+00:00",
+   "le": "2026-12-19T12:58+00:00",
    "n": 0,
-   "info": "Vigilance aujourd'hui verte, demain jaune"
+   "info": "Vigilance aujourd'hui jaune, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-19T01:55+00:00",
+   "le": "2026-12-19T12:58+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "janze-6f82a92fd4",
+   "d": "2026-12-19",
+   "cat": "alerte",
+   "t": "🎄 Information - Annulation du Marché de Noël de Janzé 🎄",
+   "p": "En raison des conditions météorologiques et du risque de tempête annoncé pour ce jour, et afin de garantir la sécurité de tous, l’UCAJ Janzé a pris la décision, à regret, d’annuler son marché de Noël. 🎅 Mais l’esprit de Noël reste bien présent à Janzé !",
+   "src": "janze.fr",
+   "url": "https://www.janze.fr/actualites/information-annulation-du-marche-de-noel-de-janze",
+   "a": "auto",
+   "k": "janze"
+  },
+  {
+   "id": "presse-1daf364191",
+   "d": "2026-12-19",
+   "cat": "presse",
+   "press": true,
+   "t": "Don du sang — Salle du Chene Jaune, Janze, Salle du Chene Jaune, Janze – 12 mars 2027",
+   "p": "À Janze, l’événement « Don du sang — Salle du Chene Jaune, Janze, Salle du Chene Jaune, Janze » est annoncé le vendredi 12 mars 2027, de 8 h 45 à 13 h 30. Lieu annoncé…",
+   "src": "Unidivers",
+   "url": "https://unidivers.fr/event/don-du-sang-salle-du-chene-jaune-janze-salle-du-chene-jaune-janze-2027-03-12t0845000100/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-17a8c0cd12",
+   "d": "2026-12-19",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. La chorale Saint-Martin donne son traditionnel concert de Noël",
+   "p": "La chorale Saint-Martin donnera son traditionnel concert de Noël en l’église du Sacré-Cœur, dimanche, à 14 h 30. Les soixante-dix choristes interpréteront des chants de Noël et des œuvres ayant pour…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-la-chorale-saint-martin-donne-son-traditionnel-concert-de-noel-3ab44ad6-15cd-4278-a922-5f53bcfb0d36",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-e81c9570c5",
+   "d": "2026-12-19",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Un don de 4 583 € pour l’association Tous pour la Vie",
+   "p": "Vendredi 11 décembre, Éric Pineau, président de l’association Tous pour la Vie contre le cancer, accompagné de plusieurs membres de son bureau, se sont retrouvés à l’agence bancaire du Crédit…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-un-don-de-4-583-pour-lassociation-tous-pour-la-vie-c1f9f8c5-cf9e-4ed2-87a1-a608479ca685",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "janze-27d163e4ca",
    "d": "2026-12-18",
@@ -362,20 +415,6 @@ window.GAZETTE_AUTO = {
    "url": "https://www.janze.fr/actualites/qualite-de-lalimentation-electrique",
    "a": "auto",
    "k": "janze"
-  },
-  {
-   "id": "presse-7b0dd8ef9e",
-   "d": "2026-12-09",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Marie Garnier crée MG Communication",
-   "p": "Trois questions à… Marie Garnier, qui vient de créer son entreprise MG Communication. Quel est votre parcours ? Je suis mariée, janzéenne depuis sept ans et mère de trois enfants. J’ai suivi des…",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-marie-garnier-cree-mg-communication-79e8ef3a-f247-11f1-8acf-855600396791",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   },
   {
    "id": "presse-a4d3ea578c",
@@ -2777,45 +2816,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "rafcom-44a9aec09e",
-   "d": "2026-07-02",
-   "cat": "vie",
-   "t": "Roche aux Fées Communauté lance le « Parcours Achat » : 3 rendez-vous pour les acteurs du territoire.",
-   "p": "Roche aux Fées Communauté se mobilise pour accompagner les acteurs économiques de son territoire. À travers un parcours en trois temps, « Parcours Achat », la Communauté de communes souhaite donner toutes les clés aux petites et moyennes entreprises locales pour sauter le pas…",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/roche-aux-fees-communaute-lance-le-parcours-achat-3-rendez-vous-pour-les-acteurs-du",
-   "a": "auto",
-   "k": "rafcom"
-  },
-  {
-   "id": "presse-e23c77cecb",
-   "d": "2026-06-30",
-   "cat": "presse",
-   "press": true,
-   "t": "TotalEnergies inaugure la centrale solaire de Janzé, avec à la clé un investissement de 2,9 M",
-   "p": "Avec 3,5 MWc de puissance installée et 2,9 M€ investis, la centrale solaire de Janzé est un projet emblématique de transition énergétique .",
-   "src": "Bretagne Économique",
-   "url": "https://www.bretagne-economique.com/actualites/totalenergies-inaugure-la-centrale-solaire-de-janze-avec-a-la-cle-un-investissement-de-29-me/",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-0d79ea41a1",
-   "d": "2026-06-26",
-   "cat": "vie",
-   "press": false,
-   "t": "Spectacle-débat « Souffler sur les braises » Janzé",
-   "p": "Le Comité Action Sociale Agirc-Arrco Bretagne, en partenariat avec le CLIC de la Roche aux Fées et le CCAS de Janzé, a le plaisir de vous inviter à un spect ...",
-   "src": "Agirc-Arrco",
-   "url": "https://www.agirc-arrco.fr/mes-services-particuliers/evenements/je-participe-a-un-evenement/spectacle-debat-souffler-sur-les-braises-janze/",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": null
   }
  ],
  "agenda": []
