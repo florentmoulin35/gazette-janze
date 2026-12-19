@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-19T12:58+00:00",
+ "maj": "2026-12-19T19:00+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-19T12:58+00:00",
+   "le": "2026-12-19T19:00+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-19T12:58+00:00",
-   "n": 88
+   "le": "2026-12-19T19:00+00:00",
+   "n": 85
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-19T12:58+00:00",
+   "le": "2026-12-19T19:00+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-19T12:58+00:00",
+   "le": "2026-12-19T19:00+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-19T12:58+00:00",
+   "le": "2026-12-19T19:00+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-19T12:58+00:00",
+   "le": "2026-12-19T19:00+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-19T12:58+00:00",
+   "le": "2026-12-19T19:00+00:00",
    "n": 0,
-   "info": "Vigilance aujourd'hui jaune, demain verte"
+   "info": "Vigilance aujourd'hui jaune, demain jaune"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-19T12:58+00:00",
+   "le": "2026-12-19T19:00+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -101,6 +101,20 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "presse-1340ed5669",
+   "d": "2026-12-19",
+   "cat": "vie",
+   "press": false,
+   "t": "REN CHEMINOTS ASCR - US Janzé 3",
+   "p": "Suivez le live de ce match de Football entre REN CHEMINOTS ASCR et US Janzé 3 en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-as-cheminots-rennais-u11-1-us-janze-u11-1-1ycnh",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
    "id": "janze-27d163e4ca",
    "d": "2026-12-18",
    "cat": "vie",
@@ -145,7 +159,7 @@ window.GAZETTE_AUTO = {
    "cat": "presse",
    "press": true,
    "t": "À Janzé, Marine Garnier crée son entreprise MG Communication",
-   "p": "",
+   "p": "Fort de son expérience, elle propose des prestations pour améliorer la communication des entreprises, artisans, associations et des formations à la…",
    "src": "maville.com",
    "url": "https://rennes.maville.com/actu/actudet_-a-janze-marine-garnier-cree-son-entreprise-mg-communication_7-7605089_actu.Htm",
    "a": "auto",
@@ -2802,20 +2816,6 @@ window.GAZETTE_AUTO = {
    "url": "https://www.rafcom.bzh/actualites/retour-sur-le-forum-des-elus-cohesion-et-projets-au-coeur-de-la-journee",
    "a": "auto",
    "k": "rafcom"
-  },
-  {
-   "id": "presse-f0c5f8d527",
-   "d": "2026-07-02",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Un festival de musique metal aura lieu ce week-end",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-un-festival-de-musique-metal-aura-lieu-ce-week-end-90191e14-73bd-11f1-9aa0-1190a8d96b7a",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   }
  ],
  "agenda": []
