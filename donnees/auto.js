@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-19T19:00+00:00",
+ "maj": "2026-12-19T22:00+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-19T19:00+00:00",
+   "le": "2026-12-19T22:00+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-19T19:00+00:00",
+   "le": "2026-12-19T22:00+00:00",
    "n": 85
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-19T19:00+00:00",
+   "le": "2026-12-19T22:00+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-19T19:00+00:00",
+   "le": "2026-12-19T22:00+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-19T19:00+00:00",
+   "le": "2026-12-19T22:00+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-19T19:00+00:00",
+   "le": "2026-12-19T22:00+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-19T19:00+00:00",
+   "le": "2026-12-19T22:00+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui jaune, demain jaune"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-19T19:00+00:00",
+   "le": "2026-12-19T22:00+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -115,6 +115,48 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "presse-20dee640a7",
+   "d": "2026-12-19",
+   "cat": "vie",
+   "press": false,
+   "t": "U18F TER RENNES MH - CHATEAUBOURG vs HB Janzé",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u18-feminine-territoriale-30543/poule-192921/rencontre-2682308/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-03e8bd103b",
+   "d": "2026-12-19",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé 1 - football",
+   "p": "Suivez l'équipe US Janzé 1 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U13 M3 du club USJ ainsi que toutes les autres équipes du club.",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u13-3-4ldb",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-817470619a",
+   "d": "2026-12-19",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé - PAYS ANAST FC",
+   "p": "Suivez le live de ce match de Football entre US Janzé et PAYS ANAST FC en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-fc-pays-d-anast-maure-de-bretagne-us-janze-1rfkz?e",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
    "id": "janze-27d163e4ca",
    "d": "2026-12-18",
    "cat": "vie",
@@ -124,20 +166,6 @@ window.GAZETTE_AUTO = {
    "url": "https://www.janze.fr/actualites/resultats-de-lenquete-quelle-destination-pour-notre-futur-jumelage",
    "a": "auto",
    "k": "janze"
-  },
-  {
-   "id": "presse-0f4901becc",
-   "d": "2026-12-18",
-   "cat": "vie",
-   "press": false,
-   "t": "US Janzé 1 - football",
-   "p": "Suivez l'équipe US Janzé 1 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U11 M2 du club USJ ainsi que toutes les autres équipes du club.",
-   "src": "Score'n'co",
-   "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u11-2-4mn8",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   },
   {
    "id": "presse-b77bcfea08",
@@ -2791,31 +2819,6 @@ window.GAZETTE_AUTO = {
      "t": "Janzé Grand Prix Cycliste 13 juillet 2026 infos de course cycliste"
     }
    ]
-  },
-  {
-   "id": "presse-e9214efdc2",
-   "d": "2026-07-09",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Le club d’athlétisme organise un meeting régional",
-   "p": "",
-   "src": "maville.com",
-   "url": "https://rennes.maville.com/actu/actudet_-janze-le-club-d-athletisme-organise-un-meeting-regional_-7398241_actu.Htm",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "rafcom-9c04434898",
-   "d": "2026-07-07",
-   "cat": "conseil",
-   "t": "Retour sur le Forum des Élus : cohésion et projets au cœur de la journée",
-   "p": "Samedi 4 juillet, la commune de Brie a accueilli le Forum des élus de Roche aux Fées Communauté. Une journée d'échange, de travail et de convivialité qui a rassemblé près de 100 élus du territoire autour d'un objectif commun : renforcer l'interconnaissance et la cohésion autour…",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/retour-sur-le-forum-des-elus-cohesion-et-projets-au-coeur-de-la-journee",
-   "a": "auto",
-   "k": "rafcom"
   }
  ],
  "agenda": []
