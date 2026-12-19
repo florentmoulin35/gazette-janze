@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-18T19:31+00:00",
+ "maj": "2026-12-19T01:55+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-18T19:31+00:00",
+   "le": "2026-12-19T01:55+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-18T19:31+00:00",
+   "le": "2026-12-19T01:55+00:00",
    "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-18T19:31+00:00",
+   "le": "2026-12-19T01:55+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-18T19:31+00:00",
+   "le": "2026-12-19T01:55+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-18T19:31+00:00",
+   "le": "2026-12-19T01:55+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-18T19:31+00:00",
+   "le": "2026-12-19T01:55+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-18T19:31+00:00",
+   "le": "2026-12-19T01:55+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain jaune"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-18T19:31+00:00",
+   "le": "2026-12-19T01:55+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -67,6 +67,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez l'équipe US Janzé 1 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U11 M2 du club USJ ainsi que toutes les autres équipes du club.",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u11-2-4mn8",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-b77bcfea08",
+   "d": "2026-12-18",
+   "cat": "vie",
+   "press": false,
+   "t": "VITREENNE FC - US Janzé 1",
+   "p": "Suivez le live de ce match de Football entre VITREENNE FC et US Janzé 1 en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-la-vitreenne-football-club-u11-1-us-janze-u11-2-1yo7y",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2802,20 +2816,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": null
-  },
-  {
-   "id": "presse-d1d28750bc",
-   "d": "2026-06-26",
-   "cat": "presse",
-   "press": true,
-   "t": "VIDÉO. À Janzé, une centrale photovoltaïque de 6 000 panneaux s’installe dans cette ancienne carrière",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/rennes-35000/video-a-janze-une-centrale-photovoltaique-de-6-000-panneaux-sinstalle-dans-cette-ancienne-carriere-92c81d76-d95c-4805-847e-6737c4170965",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   }
  ],
  "agenda": []
