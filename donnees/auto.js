@@ -1,48 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-20T01:42+00:00",
+ "maj": "2026-12-20T13:04+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-20T01:42+00:00",
+   "le": "2026-12-20T13:04+00:00",
    "n": 11
   },
   "presse": {
-   "etat": "erreur",
-   "le": "2026-12-20T01:42+00:00",
-   "msg": "HTTP Error 503: Service Unavailable",
-   "dernier_ok": "2026-12-19T22:00+00:00"
+   "etat": "ok",
+   "le": "2026-12-20T13:04+00:00",
+   "n": 86
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-20T01:42+00:00",
+   "le": "2026-12-20T13:04+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-20T01:42+00:00",
+   "le": "2026-12-20T13:04+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-20T01:42+00:00",
+   "le": "2026-12-20T13:04+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-20T01:42+00:00",
+   "le": "2026-12-20T13:04+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-20T01:42+00:00",
+   "le": "2026-12-20T13:04+00:00",
    "n": 0,
-   "info": "Vigilance aujourd'hui jaune, demain jaune"
+   "info": "Vigilance aujourd'hui jaune, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-20T01:42+00:00",
+   "le": "2026-12-20T13:04+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -158,6 +157,32 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "presse-67a0739df1",
+   "d": "2026-12-17",
+   "cat": "vie",
+   "press": false,
+   "t": "HB JANZÉ - US Bain de Bretagne Handball",
+   "p": "Suivez le live de ce match de Handball entre HB JANZÉ et US Bain de Bretagne Handball en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/hand/match-handball-janze-u15-f1-us-bain-de-bretagne-handball-u15-f1-sylw",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2,
+   "aussi": [
+    {
+     "src": "Fédération Française de Handball",
+     "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-199651/rencontre-2776709/",
+     "t": "HB JANZÉ vs ESPERANCE CHARTRES DE BRETAGNE HANDBALL"
+    },
+    {
+     "src": "Score'n'co",
+     "url": "https://scorenco.com/hand/match-asc-maure-de-bretagne-handball-u15-f2-handball-janze-u15-f1-1jxl9",
+     "t": "HB JANZÉ - ASC MAURE DE BRETAGNE HANDBALL 2"
+    }
+   ]
+  },
+  {
    "id": "janze-27d163e4ca",
    "d": "2026-12-18",
    "cat": "vie",
@@ -195,27 +220,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "presse-67a0739df1",
-   "d": "2026-12-17",
-   "cat": "vie",
-   "press": false,
-   "t": "HB JANZÉ - US Bain de Bretagne Handball",
-   "p": "Suivez le live de ce match de Handball entre HB JANZÉ et US Bain de Bretagne Handball en direct sur Score'n'co 🔵🟢",
-   "src": "Score'n'co",
-   "url": "https://scorenco.com/hand/match-handball-janze-u15-f1-us-bain-de-bretagne-handball-u15-f1-sylw",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2,
-   "aussi": [
-    {
-     "src": "Score'n'co",
-     "url": "https://scorenco.com/hand/match-asc-maure-de-bretagne-handball-u15-f2-handball-janze-u15-f1-1jxl9",
-     "t": "HB JANZÉ - ASC MAURE DE BRETAGNE HANDBALL 2"
-    }
-   ]
   },
   {
    "id": "presse-79d94593e8",
@@ -990,6 +994,20 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-194052/rencontre-2696398/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-2f4677e5fa",
+   "d": "2026-11-14",
+   "cat": "vie",
+   "press": false,
+   "t": "RETIERS HANDBALL vs HB JANZÉ",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13f-coupe-bzh-territoriale-32873/poule-198772/rencontre-2747839/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2056,20 +2074,6 @@ window.GAZETTE_AUTO = {
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVGEzcFh1OFBZN3NoMnFjbXpvYWNHUk1ncjhvZnFRZEtQZ0pQRVVkSFN1ZkdXUmxaTktCNmtuVEZEYlUzQ1JrTDNLTVJ6T3Q4LWNtUWh0TlhSeTQ1b3NaVDBrd0h1ZzZDd3dQdnU3bGFxNk5PUV9pdTNWaW13ZDBWaGlkNW1iUWJ6ZGRvSGdIWjF0UXpyRnA4T25kZDdhdGhQdjBmcVBvUlE1SGpITVV3WW1SZ1BIM1dpdG1jWklRMTV6dTFHb2NWN29sSVZCcGZma1k5bk9WM3NZU295dG5J?oc=5",
    "a": "auto",
    "k": "presse"
-  },
-  {
-   "id": "presse-358b13802e",
-   "d": "2026-10-03",
-   "cat": "vie",
-   "press": false,
-   "t": "RETIERS HANDBALL vs HB Janzé",
-   "p": "",
-   "src": "Fédération Française de Handball",
-   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-feminine-territoriale-30545/poule-194502/rencontre-2697433/",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   },
   {
    "id": "presse-886325fa95",
