@@ -1,47 +1,48 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-19T22:00+00:00",
+ "maj": "2026-12-20T01:42+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-19T22:00+00:00",
+   "le": "2026-12-20T01:42+00:00",
    "n": 11
   },
   "presse": {
-   "etat": "ok",
-   "le": "2026-12-19T22:00+00:00",
-   "n": 85
+   "etat": "erreur",
+   "le": "2026-12-20T01:42+00:00",
+   "msg": "HTTP Error 503: Service Unavailable",
+   "dernier_ok": "2026-12-19T22:00+00:00"
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-19T22:00+00:00",
+   "le": "2026-12-20T01:42+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-19T22:00+00:00",
+   "le": "2026-12-20T01:42+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-19T22:00+00:00",
+   "le": "2026-12-20T01:42+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-19T22:00+00:00",
+   "le": "2026-12-20T01:42+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-19T22:00+00:00",
+   "le": "2026-12-20T01:42+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui jaune, demain jaune"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-19T22:00+00:00",
+   "le": "2026-12-20T01:42+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
