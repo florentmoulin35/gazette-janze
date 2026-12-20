@@ -1,52 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-20T13:04+00:00",
+ "maj": "2026-12-20T19:05+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-20T13:04+00:00",
+   "le": "2026-12-20T19:05+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-20T13:04+00:00",
+   "le": "2026-12-20T19:05+00:00",
    "n": 86
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-20T13:04+00:00",
+   "le": "2026-12-20T19:05+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-20T13:04+00:00",
+   "le": "2026-12-20T19:05+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-20T13:04+00:00",
+   "le": "2026-12-20T19:05+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-20T13:04+00:00",
+   "le": "2026-12-20T19:05+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-20T13:04+00:00",
+   "le": "2026-12-20T19:05+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui jaune, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-20T13:04+00:00",
+   "le": "2026-12-20T19:05+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-323f444d75",
+   "d": "2026-12-20",
+   "cat": "vie",
+   "press": false,
+   "t": "AGL HB FOUGERES vs HB JANZÉ",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-200079/rencontre-2775205/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "janze-6f82a92fd4",
    "d": "2026-12-19",
@@ -157,32 +171,6 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
-   "id": "presse-67a0739df1",
-   "d": "2026-12-17",
-   "cat": "vie",
-   "press": false,
-   "t": "HB JANZÉ - US Bain de Bretagne Handball",
-   "p": "Suivez le live de ce match de Handball entre HB JANZÉ et US Bain de Bretagne Handball en direct sur Score'n'co 🔵🟢",
-   "src": "Score'n'co",
-   "url": "https://scorenco.com/hand/match-handball-janze-u15-f1-us-bain-de-bretagne-handball-u15-f1-sylw",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2,
-   "aussi": [
-    {
-     "src": "Fédération Française de Handball",
-     "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-199651/rencontre-2776709/",
-     "t": "HB JANZÉ vs ESPERANCE CHARTRES DE BRETAGNE HANDBALL"
-    },
-    {
-     "src": "Score'n'co",
-     "url": "https://scorenco.com/hand/match-asc-maure-de-bretagne-handball-u15-f2-handball-janze-u15-f1-1jxl9",
-     "t": "HB JANZÉ - ASC MAURE DE BRETAGNE HANDBALL 2"
-    }
-   ]
-  },
-  {
    "id": "janze-27d163e4ca",
    "d": "2026-12-18",
    "cat": "vie",
@@ -220,6 +208,27 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
+  },
+  {
+   "id": "presse-67a0739df1",
+   "d": "2026-12-17",
+   "cat": "vie",
+   "press": false,
+   "t": "HB JANZÉ - US Bain de Bretagne Handball",
+   "p": "Suivez le live de ce match de Handball entre HB JANZÉ et US Bain de Bretagne Handball en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/hand/match-handball-janze-u15-f1-us-bain-de-bretagne-handball-u15-f1-sylw",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2,
+   "aussi": [
+    {
+     "src": "Score'n'co",
+     "url": "https://scorenco.com/hand/match-asc-maure-de-bretagne-handball-u15-f2-handball-janze-u15-f1-1jxl9",
+     "t": "HB JANZÉ - ASC MAURE DE BRETAGNE HANDBALL 2"
+    }
+   ]
   },
   {
    "id": "presse-79d94593e8",
@@ -342,6 +351,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Football entre BAIN BGNE FOOT US et US Janzé en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/match-us-bain-de-bretagne-football-loisir-1-us-janze-loisir-1-1sh6n",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-8d1a82f980",
+   "d": "2026-12-15",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé (35) : Résultats municipales 2026 - 1er tour et 2nd tour",
+   "p": "",
+   "src": "mesinfos",
+   "url": "https://mesinfos.fr/elections/municipales-2026/35150-janze-35136",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -637,20 +660,6 @@ window.GAZETTE_AUTO = {
    "p": "Dimanche, le club de tennis de table – une section de l’association des Volontaires janzéens – organisait la 2e édition du tournoi caritatif au…",
    "src": "maville.com",
    "url": "https://redon.maville.com/actu/actudet_-janze-un-tournoi-caritatif-au-club-de-tennis-de-table_dep-7594303_actu.Htm",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-8d1a82f980",
-   "d": "2026-12-01",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé (35) : Résultats municipales 2026 - 1er tour et 2nd tour",
-   "p": "",
-   "src": "mesinfos",
-   "url": "https://mesinfos.fr/elections/municipales-2026/35150-janze-35136",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2803,27 +2812,6 @@ window.GAZETTE_AUTO = {
    "resolu": true,
    "ap": 2,
    "cat2": "alerte"
-  },
-  {
-   "id": "presse-a5db5e47fd",
-   "d": "2026-07-13",
-   "cat": "vie",
-   "press": false,
-   "t": "Janzé Grand Prix Cycliste 13 juillet 2026 course annulée",
-   "p": "Par arrêté préfectoral, la 21ème édition du Grand Prix Cycliste de Janzé, Trophée Yves Samson, course en semi-nocturne organisée par le Team Podiocom Janzé et contrôlée par le VC Rennais qui devait avoir lieu le 13 juillet 2026 pour les open 2.3 et access 1.2 est annulée en…",
-   "src": "velopressecollection",
-   "url": "https://velopressecollection.ouest-france.fr/actualites/37689-janze-grand-prix-cycliste-13-juillet-2026-course-annulee.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": null,
-   "aussi": [
-    {
-     "src": "velopressecollection",
-     "url": "https://velopressecollection.ouest-france.fr/actualites/37515-janze-grand-prix-cycliste-13-juillet-2026-infos-de-course-cycliste.html",
-     "t": "Janzé Grand Prix Cycliste 13 juillet 2026 infos de course cycliste"
-    }
-   ]
   }
  ],
  "agenda": []
