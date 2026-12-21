@@ -1,52 +1,95 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-21T01:52+00:00",
+ "maj": "2026-12-21T16:40+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-21T01:52+00:00",
+   "le": "2026-12-21T16:40+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-21T01:52+00:00",
-   "n": 90
+   "le": "2026-12-21T16:40+00:00",
+   "n": 87
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-21T01:52+00:00",
+   "le": "2026-12-21T16:40+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-21T01:52+00:00",
+   "le": "2026-12-21T16:40+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-21T01:52+00:00",
+   "le": "2026-12-21T16:40+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-21T01:52+00:00",
+   "le": "2026-12-21T16:40+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-21T01:52+00:00",
+   "le": "2026-12-21T16:40+00:00",
    "n": 0,
-   "info": "Vigilance aujourd'hui jaune, demain verte"
+   "info": "Vigilance aujourd'hui jaune, demain jaune"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-21T01:52+00:00",
+   "le": "2026-12-21T16:40+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-8f63534b04",
+   "d": "2026-12-21",
+   "cat": "presse",
+   "press": true,
+   "t": "« C’est une obligation légale tous les cinq ans » : La ville de Janzé recrute des agents recenseurs",
+   "p": "La ville de Janzé (Ille-et-Vilaine), recrute douze agents recenseurs pour la campagne de recensement prévue du 21 janvier au 20 février 2027 avec près de 5 000 foyers à enquêter.",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/cest-une-obligation-legale-tous-les-cinq-ans-la-ville-de-janze-recrute-des-agents-recenseurs-c9c09c30-f96b-11f1-bbd0-6bb8f0abefa4",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-bb8dcd0534",
+   "d": "2026-12-21",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé (35) : élection présidentielle 2027 - mesinfos",
+   "p": "",
+   "src": "mesinfos",
+   "url": "https://mesinfos.fr/elections/presidentielle-2027/35150-janze-35136",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2,
+   "cat2": "conseil"
+  },
+  {
+   "id": "presse-65dd16aec6",
+   "d": "2026-12-21",
+   "cat": "vie",
+   "press": false,
+   "t": "AS CHANTEPIE 1 vs HB Janzé 1",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200030/rencontre-2773082/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-323f444d75",
    "d": "2026-12-20",
@@ -84,6 +127,20 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199640/rencontre-2774090/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-cd486d86d9",
+   "d": "2026-12-20",
+   "cat": "vie",
+   "press": false,
+   "t": "REN ESPERANCE - US Janzé",
+   "p": "Suivez le live de ce match de Football entre REN ESPERANCE et US Janzé en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-esperance-de-rennes-fc-u16-1-us-janze-u16-1-117u0",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2761,56 +2818,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "presse-20c213d445",
-   "d": "2026-08-02",
-   "cat": "presse",
-   "press": true,
-   "t": "Une enfant de deux ans disparait à Janzé avant d'être retrouvée dans un champ avec des vaches",
-   "p": "D'importants moyens ont été déployés par la gendarmerie à Janzé (Ille-et-Vilaine) ce samedi 1ᵉʳ août pour retrouver une petite fille de deux ans et demi. Après plusieurs heures de recherches, elle a finalement été retrouvée dans un champ.",
-   "src": "ici.fr",
-   "url": "https://www.ici.fr/bretagne/ille-et-vilaine-35/janze/une-enfant-de-deux-ans-disparait-a-janze-avant-d-etre-retrouvee-dans-un-champs-avec-des-vaches-7161644",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-9841be74c4",
-   "d": "2026-08-01",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé : une fillette de deux ans retrouvée saine et sauve –...",
-   "p": "Les actualités des derniers jours à Rennes…",
-   "src": "Rennes Info Autrement",
-   "url": "https://www.rennes-infos-autrement.fr/janze-une-fillette-de-deux-ans-retrouvee-saine-et-sauve/",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "rafcom-d848694248",
-   "d": "2026-07-30",
-   "cat": "vie",
-   "t": "Transport collectif : avec Mobilifées, c'est GRATUIT et régulier !",
-   "p": "Roche aux Fées Communauté s’engage pour une mobilité plus durable et solidaire. Le Plan de Mobilité Simplifié est un document qui planifie les actions en faveur des mobilités sur le territoire jusqu’en 2033. C’est dans ce cadre que Roche aux Fées Communauté met en place d’un…",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/transport-collectif-avec-mobilifees-cest-gratuit-et-regulier",
-   "a": "auto",
-   "k": "rafcom"
-  },
-  {
-   "id": "rafcom-c452c57d88",
-   "d": "2026-07-27",
-   "cat": "vie",
-   "t": "Semaine de la mobilité 2026",
-   "p": "Roche aux Fées Communauté dévoile le programme de sa Semaine de la Mobilité 2026 Roche aux Fées Communauté présente la nouvelle édition de la Semaine de la Mobilité, qui se déroulera sur le territoire du 15 au 20 septembre 2026. Cet événement propose une programmation riche,…",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/semaine-de-la-mobilite-2026",
-   "a": "auto",
-   "k": "rafcom"
   }
  ],
  "agenda": []
