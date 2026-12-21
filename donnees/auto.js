@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-20T19:05+00:00",
+ "maj": "2026-12-21T01:52+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-20T19:05+00:00",
+   "le": "2026-12-21T01:52+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-20T19:05+00:00",
-   "n": 86
+   "le": "2026-12-21T01:52+00:00",
+   "n": 90
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-20T19:05+00:00",
+   "le": "2026-12-21T01:52+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-20T19:05+00:00",
+   "le": "2026-12-21T01:52+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-20T19:05+00:00",
+   "le": "2026-12-21T01:52+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-20T19:05+00:00",
+   "le": "2026-12-21T01:52+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-20T19:05+00:00",
+   "le": "2026-12-21T01:52+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui jaune, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-20T19:05+00:00",
+   "le": "2026-12-21T01:52+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -56,6 +56,34 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-200079/rencontre-2775205/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-4d87b4945c",
+   "d": "2026-12-20",
+   "cat": "presse",
+   "press": true,
+   "t": "Coupe de Bretagne. L’US Janzé réalise un nouvel exploit face à l’US Fougères au terme d’un match complètement fou",
+   "p": "Malgré deux divisions d’écart, les joueurs d’Antoine Guiziou ont trouvé les ressources pour remonter deux buts de retard face à Fougères en Coupe de Bretagne, avant de s’imposer aux tirs au but, ce…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/coupe-de-bretagne-lus-janze-realise-un-nouvel-exploit-face-a-lus-fougeres-au-terme-dun-match-completement-fou-e4e8b714-fca3-11f1-9174-017bc1fb2c8f",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-687c398065",
+   "d": "2026-12-20",
+   "cat": "vie",
+   "press": false,
+   "t": "HB JANZÉ vs HB DETENTE",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199640/rencontre-2774090/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2783,35 +2811,6 @@ window.GAZETTE_AUTO = {
    "url": "https://www.rafcom.bzh/actualites/semaine-de-la-mobilite-2026",
    "a": "auto",
    "k": "rafcom"
-  },
-  {
-   "id": "presse-c44cae6cc6",
-   "d": "2026-07-19",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé : Aurore Grimaud-Lecadre quitte la direction de l’hôpital et reçoit la médaille de la ville",
-   "p": "Depuis huit ans à la tête du centre hospitalier de la Roche-aux-Fées à Janzé, Aurore Grimaud-Lecadre cède sa place. Retour sur son passage et ses actions.",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/janze-aurore-grimaud-lecadre-quitte-la-direction-de-lhopital-et-recoit-la-medaille-de-la-ville_64555806.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-46c85121b5",
-   "d": "2026-07-16",
-   "cat": "presse",
-   "press": true,
-   "t": "« Une véritable tempête » : un violent orage frappe Janzé, les dégâts sont nombreux",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/meteo/orage/une-veritable-tempete-un-violent-orage-frappe-janze-les-degats-sont-nombreux-a2ef3bc2-8132-11f1-9d8e-98fb5a42b8f3",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2,
-   "cat2": "alerte"
   }
  ],
  "agenda": []
