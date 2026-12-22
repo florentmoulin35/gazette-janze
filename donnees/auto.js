@@ -1,52 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-22T01:12+00:00",
+ "maj": "2026-12-22T14:49+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-22T01:12+00:00",
+   "le": "2026-12-22T14:49+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-22T01:12+00:00",
-   "n": 86
+   "le": "2026-12-22T14:49+00:00",
+   "n": 87
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-22T01:12+00:00",
+   "le": "2026-12-22T14:49+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-22T01:12+00:00",
+   "le": "2026-12-22T14:49+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-22T01:12+00:00",
+   "le": "2026-12-22T14:49+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-22T01:12+00:00",
+   "le": "2026-12-22T14:49+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-22T01:12+00:00",
+   "le": "2026-12-22T14:49+00:00",
    "n": 0,
-   "info": "Vigilance aujourd'hui jaune, demain jaune"
+   "info": "Vigilance aujourd'hui jaune, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-22T01:12+00:00",
+   "le": "2026-12-22T14:49+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-f4b9150b3c",
+   "d": "2026-12-22",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Une journée sciences pour les filles",
+   "p": "Dernièrement, 28 filles, élèves de quatre classes de 3e du collège Jean-Monnet, se sont rendues à Paris pour une découverte des sciences dans le cadre du Plan filles et maths du ministère de…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-une-journee-sciences-pour-les-filles-e015b80e-b142-4d65-b7c0-e2d44fee19b8",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-8f63534b04",
    "d": "2026-12-21",
@@ -2804,20 +2818,6 @@ window.GAZETTE_AUTO = {
    "resolu": true,
    "ap": 2,
    "cat2": "travaux"
-  },
-  {
-   "id": "presse-8fa801b05f",
-   "d": "2026-08-09",
-   "cat": "presse",
-   "press": true,
-   "t": "À Janzé, le père Joseph Hoang Dinh quitte la paroisse Sainte-Anne après trois années de service",
-   "p": "Le père Joseph Hoang Dinh quitte la paroisse Sainte-Anne à Janzé (Ille-et-Vilaine) en septembre prochain et va poursuivre sa mission auprès des jeunes de Redon.",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/a-janze-le-pere-joseph-hoang-dinh-quitte-la-paroisse-sainte-anne-apres-trois-annees-de-service_64643514.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   }
  ],
  "agenda": []
