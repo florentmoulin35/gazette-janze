@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-22T14:49+00:00",
+ "maj": "2026-12-22T20:42+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-22T14:49+00:00",
+   "le": "2026-12-22T20:42+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-22T14:49+00:00",
-   "n": 87
+   "le": "2026-12-22T20:42+00:00",
+   "n": 86
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-22T14:49+00:00",
+   "le": "2026-12-22T20:42+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-22T14:49+00:00",
+   "le": "2026-12-22T20:42+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-22T14:49+00:00",
+   "le": "2026-12-22T20:42+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-22T14:49+00:00",
+   "le": "2026-12-22T20:42+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-22T14:49+00:00",
+   "le": "2026-12-22T20:42+00:00",
    "n": 0,
-   "info": "Vigilance aujourd'hui jaune, demain verte"
+   "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-22T14:49+00:00",
+   "le": "2026-12-22T20:42+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -366,6 +366,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Football entre AS Chantepie U16 et US Janzé 2 en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/match-as-chantepie-u16-1-us-janze-u16-2-1tnzs?e",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-2ce039aad1",
+   "d": "2026-12-17",
+   "cat": "presse",
+   "press": true,
+   "t": "Population de Janzé : nombre d'habitants, carte, tous les chiffres de démographie",
+   "p": "",
+   "src": "Le Télégramme",
+   "url": "https://www.letelegramme.fr/france/population-ville/population-de-janze-nombre-dhabitants-carte-tous-les-chiffres-de-demographie-6727732.php",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2803,21 +2817,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "presse-be0a2873e3",
-   "d": "2026-08-09",
-   "cat": "presse",
-   "press": true,
-   "t": "À Janzé, les travaux de la mairie réorganisés en deux phases",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/a-janze-les-travaux-de-la-mairie-reorganises-en-deux-phases-fa55cc58-9273-11f1-836e-318a0522cae2",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2,
-   "cat2": "travaux"
   }
  ],
  "agenda": []
