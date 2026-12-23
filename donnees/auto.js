@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-22T20:42+00:00",
+ "maj": "2026-12-23T03:07+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-22T20:42+00:00",
+   "le": "2026-12-23T03:07+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-22T20:42+00:00",
+   "le": "2026-12-23T03:07+00:00",
    "n": 86
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-22T20:42+00:00",
+   "le": "2026-12-23T03:07+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-22T20:42+00:00",
+   "le": "2026-12-23T03:07+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-22T20:42+00:00",
+   "le": "2026-12-23T03:07+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-22T20:42+00:00",
+   "le": "2026-12-23T03:07+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-22T20:42+00:00",
+   "le": "2026-12-23T03:07+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-22T20:42+00:00",
+   "le": "2026-12-23T03:07+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -380,6 +380,20 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Le Télégramme",
    "url": "https://www.letelegramme.fr/france/population-ville/population-de-janze-nombre-dhabitants-carte-tous-les-chiffres-de-demographie-6727732.php",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-96f7a74704",
+   "d": "2026-12-17",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé - GJ des Estuaires Romagné U14",
+   "p": "Suivez le live de ce match de Football entre US Janzé et GJ des Estuaires Romagné U14 en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-gj-des-estuaires-romagne-u14-1-us-janze-u14-1-1xy9f",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2803,20 +2817,6 @@ window.GAZETTE_AUTO = {
    "url": "https://www.janze.fr/actualites/alerte-secheresse-des-restrictions-sur-les-usages-de-leau",
    "a": "auto",
    "k": "janze"
-  },
-  {
-   "id": "presse-b9717825ca",
-   "d": "2026-08-12",
-   "cat": "presse",
-   "press": true,
-   "t": "À 18 ans, il crée son entreprise de nettoyage à Janzé, Clean-Auto35",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/a-18-ans-il-cree-son-entreprise-de-nettoyage-a-c-clean-auto35-0e810c64-958b-11f1-8bf7-39f7788220e2",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   }
  ],
  "agenda": []
