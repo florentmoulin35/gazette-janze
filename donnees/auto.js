@@ -1,53 +1,80 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-23T14:40+00:00",
+ "maj": "2026-12-23T20:27+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-23T14:40+00:00",
+   "le": "2026-12-23T20:27+00:00",
    "n": 11
   },
   "presse": {
-   "etat": "erreur",
-   "le": "2026-12-23T14:40+00:00",
-   "msg": "HTTP Error 503: Service Unavailable",
-   "dernier_ok": "2026-12-23T03:07+00:00"
+   "etat": "ok",
+   "le": "2026-12-23T20:27+00:00",
+   "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-23T14:40+00:00",
+   "le": "2026-12-23T20:27+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-23T14:40+00:00",
+   "le": "2026-12-23T20:27+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-23T14:40+00:00",
+   "le": "2026-12-23T20:27+00:00",
    "n": 5
   },
   "eau": {
-   "etat": "erreur",
-   "le": "2026-12-23T14:40+00:00",
-   "msg": "Expecting value: line 1 column 1 (char 0)",
-   "dernier_ok": "2026-12-23T03:07+00:00"
+   "etat": "ok",
+   "le": "2026-12-23T20:27+00:00",
+   "n": 0,
+   "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-23T14:40+00:00",
+   "le": "2026-12-23T20:27+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-23T14:40+00:00",
+   "le": "2026-12-23T20:27+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-e157decea5",
+   "d": "2026-12-23",
+   "cat": "presse",
+   "press": true,
+   "t": "Marché immobilier à Janzé en décembre 2026 : les prix cèdent 1,8 % en trois mois",
+   "p": "Découvrez les prix, les loyers et les tendances du marché immobilier à Janzé en décembre 2026, à l’achat comme à la location.",
+   "src": "SeLoger",
+   "url": "https://edito.seloger.com/actualites/france/marche-immobilier-janze-decembre-2026-prix-cedent-18-trois-mois-article-24267",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-8516015985",
+   "d": "2026-12-23",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Des ateliers sur la médiation numérique",
+   "p": "Roche-aux-Fées communauté s’appuie sur le FabLab pour lutter contre la fracture numérique et réappoprier les technologies. C’est l’ambition du projet la médiation numérique par le Faire , relate Sam…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-des-ateliers-sur-la-mediation-numerique-bd62c31a-eb5b-45b5-9dba-98688d11a4b5",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-f4b9150b3c",
    "d": "2026-12-22",
@@ -321,14 +348,7 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "presse",
    "resolu": true,
-   "ap": 2,
-   "aussi": [
-    {
-     "src": "Score'n'co",
-     "url": "https://scorenco.com/hand/match-asc-maure-de-bretagne-handball-u15-f2-handball-janze-u15-f1-1jxl9",
-     "t": "HB JANZÉ - ASC MAURE DE BRETAGNE HANDBALL 2"
-    }
-   ]
+   "ap": 2
   },
   {
    "id": "presse-79d94593e8",
@@ -2043,14 +2063,14 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
-   "id": "presse-324fc94588",
+   "id": "presse-5e110aa02b",
    "d": "2026-10-13",
    "cat": "presse",
    "press": true,
    "t": "Janzé. Chef cuisinier, il propose des menus sur-mesure à domicile",
    "p": "",
-   "src": "maville.com",
-   "url": "https://rennes.maville.com/actu/actudet_-janze-chef-cuisinier-il-propose-des-menus-sur-mesure-a-domicile_-7525813_actu.Htm",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-chef-cuisinier-il-propose-des-menus-sur-mesure-a-domicile-5ae4f7ca-c63f-11f1-b3a8-1120a69ac78a",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2793,31 +2813,6 @@ window.GAZETTE_AUTO = {
    "url": "https://www.rafcom.bzh/actualites/transport-collectif-mobilifees-de-nouveaux-horaires-pour-ce-service-gratuit",
    "a": "auto",
    "k": "rafcom"
-  },
-  {
-   "id": "presse-020e8c5c06",
-   "d": "2026-08-21",
-   "cat": "presse",
-   "press": true,
-   "t": "Le club d’aquariophilie de Janzé change d’espace",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/le-club-daquariophilie-de-janze-change-despace-56fa5d08-9d5e-11f1-bf88-45bc2c7dc934",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "janze-93743c9bab",
-   "d": "2026-08-18",
-   "cat": "alerte",
-   "t": "Alerte sécheresse : des restrictions sur les usages de l'eau",
-   "p": "Depuis le 14 août, le département d’Ille-et-Vilaine est passé en niveau de CRISE SÉCHERESSE, le cadre le plus élevé prévu par la réglementation. Dans cette situation, la mobilisation de chacun est indispensable pour préserver les milieux aquatiques et garantir les usages…",
-   "src": "janze.fr",
-   "url": "https://www.janze.fr/actualites/alerte-secheresse-des-restrictions-sur-les-usages-de-leau",
-   "a": "auto",
-   "k": "janze"
   }
  ],
  "agenda": []
