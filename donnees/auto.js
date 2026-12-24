@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-24T03:01+00:00",
+ "maj": "2026-12-24T14:40+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-24T03:01+00:00",
+   "le": "2026-12-24T14:40+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-24T03:01+00:00",
-   "n": 89
+   "le": "2026-12-24T14:40+00:00",
+   "n": 88
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-24T03:01+00:00",
+   "le": "2026-12-24T14:40+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-24T03:01+00:00",
+   "le": "2026-12-24T14:40+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-24T03:01+00:00",
+   "le": "2026-12-24T14:40+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-24T03:01+00:00",
+   "le": "2026-12-24T14:40+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-24T03:01+00:00",
+   "le": "2026-12-24T14:40+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-24T03:01+00:00",
+   "le": "2026-12-24T14:40+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -133,6 +133,34 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "presse-66a95cd3ae",
+   "d": "2026-12-21",
+   "cat": "vie",
+   "press": false,
+   "t": "RETIERS PRAFPG HANDBALL vs HB JANZÉ 2",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/loisirs-bretagne-2026-2027-33265/poule-197979/rencontre-2741975/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-fb385e81cf",
+   "d": "2026-12-21",
+   "cat": "presse",
+   "press": true,
+   "t": "Coupe de Bretagne. L’US Janzé réalise un nouvel exploit face à l’US Fougères au terme d’un match complètement fou",
+   "p": "Malgré deux divisions d’écart, les joueurs d’Antoine Guiziou ont trouvé les ressources pour remonter deux buts de retard face à Fougères en Coupe de Bretagne, avant de s’imposer aux tirs au but, ce…",
+   "src": "maville.com",
+   "url": "https://trouville-deauville.maville.com/sport/detail_-coupe-de-bretagne-l-us-janze-realise-un-nouvel-exploit-face-a-l-us-fougeres-au-terme-d-un-match-completement-fou_region-7621348_actu.Htm",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
    "id": "presse-323f444d75",
    "d": "2026-12-20",
    "cat": "vie",
@@ -141,20 +169,6 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-200079/rencontre-2775205/",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-4d87b4945c",
-   "d": "2026-12-20",
-   "cat": "presse",
-   "press": true,
-   "t": "Coupe de Bretagne. L’US Janzé réalise un nouvel exploit face à l’US Fougères au terme d’un match complètement fou",
-   "p": "Malgré deux divisions d’écart, les joueurs d’Antoine Guiziou ont trouvé les ressources pour remonter deux buts de retard face à Fougères en Coupe de Bretagne, avant de s’imposer aux tirs au but, ce…",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/coupe-de-bretagne-lus-janze-realise-un-nouvel-exploit-face-a-lus-fougeres-au-terme-dun-match-completement-fou-e4e8b714-fca3-11f1-9174-017bc1fb2c8f",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -524,7 +538,7 @@ window.GAZETTE_AUTO = {
    "cat": "presse",
    "press": true,
    "t": "Janzé (35) : Résultats municipales 2026 - 1er tour et 2nd tour",
-   "p": "",
+   "p": "Qui a remporté les élections municipales 2026 à Janzé ? La liste de M. Jonathan HOUILLOT a remporté les élections municipales 2026 dès le 1er tour à Janzé avec 75,69 % des suffrages exprimés.…",
    "src": "mesinfos",
    "url": "https://mesinfos.fr/elections/municipales-2026/35150-janze-35136",
    "a": "auto",
@@ -1978,6 +1992,20 @@ window.GAZETTE_AUTO = {
    "ap": 2
   },
   {
+   "id": "presse-3c9be8ef8f",
+   "d": "2026-10-16",
+   "cat": "presse",
+   "press": true,
+   "t": "« J’aime discuter avec les clients » : elle vend des huîtres et des fruits de mer chaque samedi place des Halles à Janzé",
+   "p": "",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/jaime-discuter-avec-les-clients-elle-vend-des-huitres-et-des-fruits-de-mer-chaque-samedi-place-des-halles-a-janze-9dd31fb2-c7cf-11f1-a1ba-1367ef44effb",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
    "id": "presse-0132556806",
    "d": "2026-10-16",
    "cat": "presse",
@@ -2784,34 +2812,6 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/a-janze-les-enseignants-et-le-personnel-ont-fait-leur-rentree-au-college-saint-joseph-024496da-a514-11f1-9a23-2458a7833d0a",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-7c1b71e5f1",
-   "d": "2026-08-31",
-   "cat": "presse",
-   "press": true,
-   "t": "PHOTOS. Janzé sort Châteaugiron de la Coupe de France de football au terme d’une rencontre serrée",
-   "p": "Chaque semaine, Le Journal de Vitré pose son objectif sur un match. Dimanche 30 août 2026, direction la Coupe de France pour un match entre Janzé et Châteaugiron.",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/photos-janze-sort-chateaugiron-de-la-coupe-de-france-de-football-au-terme-dune-rencontre-serree_64726092.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-c711559c47",
-   "d": "2026-08-28",
-   "cat": "presse",
-   "press": true,
-   "t": "À Janzé, ces deux jeunes femmes de 19 et 23 ans luttent contre l’isolement des personnes âgées",
-   "p": "Deux nouvelles recrues ont rejoint le Centre communal d’action sociale (CCAS) de Janzé (Ille-et-Vilaine) pour renforcer les actions menées contre l’isolement des personnes âgées.",
-   "src": "Actu.fr",
-   "url": "https://actu.fr/bretagne/janze_35136/a-janze-ces-deux-jeunes-femmes-de-19-et-23-ans-luttent-contre-lisolement-des-personnes-agees_64716018.html",
    "a": "auto",
    "k": "presse",
    "resolu": true,
