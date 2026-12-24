@@ -1,47 +1,48 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-24T14:40+00:00",
+ "maj": "2026-12-24T20:28+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-24T14:40+00:00",
+   "le": "2026-12-24T20:28+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-24T14:40+00:00",
-   "n": 88
+   "le": "2026-12-24T20:28+00:00",
+   "n": 90
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-24T14:40+00:00",
+   "le": "2026-12-24T20:28+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-24T14:40+00:00",
+   "le": "2026-12-24T20:28+00:00",
    "n": 48
   },
   "catnat": {
-   "etat": "ok",
-   "le": "2026-12-24T14:40+00:00",
-   "n": 5
+   "etat": "erreur",
+   "le": "2026-12-24T20:28+00:00",
+   "msg": "Expecting value: line 1 column 1 (char 0)",
+   "dernier_ok": "2026-12-24T14:40+00:00"
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-24T14:40+00:00",
+   "le": "2026-12-24T20:28+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-24T14:40+00:00",
+   "le": "2026-12-24T20:28+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-24T14:40+00:00",
+   "le": "2026-12-24T20:28+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -2186,14 +2187,7 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "presse",
    "resolu": true,
-   "ap": 2,
-   "aussi": [
-    {
-     "src": "Foot Amateur Bretagne",
-     "url": "https://footamateur.letelegramme.fr/fil-de-match/coupes/coupe-de-france-messieurs/4e-tour/janze-a-ploermel-a/1817500",
-     "t": "Janzé (A) - Ploërmel (A) - Résultats et calendrier"
-    }
-   ]
+   "ap": 2
   },
   {
    "id": "janze-22d41045be",
