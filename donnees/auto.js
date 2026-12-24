@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-23T20:27+00:00",
+ "maj": "2026-12-24T03:01+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-23T20:27+00:00",
+   "le": "2026-12-24T03:01+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-23T20:27+00:00",
+   "le": "2026-12-24T03:01+00:00",
    "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-23T20:27+00:00",
+   "le": "2026-12-24T03:01+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-23T20:27+00:00",
+   "le": "2026-12-24T03:01+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-23T20:27+00:00",
+   "le": "2026-12-24T03:01+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-23T20:27+00:00",
+   "le": "2026-12-24T03:01+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-23T20:27+00:00",
+   "le": "2026-12-24T03:01+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-23T20:27+00:00",
+   "le": "2026-12-24T03:01+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -415,6 +415,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Football entre US Janzé et GJ des Estuaires Romagné U14 en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/match-gj-des-estuaires-romagne-u14-1-us-janze-u14-1-1xy9f",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-5d374ee9fe",
+   "d": "2026-12-17",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé 4 - football",
+   "p": "Suivez l'équipe US Janzé 4 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U11 M4 du club USJ ainsi que toutes les autres équipes du club.",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u11-4-4mo2",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2802,17 +2816,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "rafcom-7e0e674eff",
-   "d": "2026-08-26",
-   "cat": "vie",
-   "t": "Transport collectif Mobilifées : De nouveaux horaires pour ce service gratuit !",
-   "p": "Lancé en septembre 2025 par Roche aux Fées Communauté pour faciliter les déplacements quotidiens sur les 16 communes du territoire, le réseau de transport collectif Mobilifées dresse un bilan encourageant : 4 433 trajets ont été comptabilisés sur ses 9 premiers mois…",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/transport-collectif-mobilifees-de-nouveaux-horaires-pour-ce-service-gratuit",
-   "a": "auto",
-   "k": "rafcom"
   }
  ],
  "agenda": []
