@@ -1,53 +1,67 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-25T02:54+00:00",
+ "maj": "2026-12-25T14:33+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-25T02:54+00:00",
+   "le": "2026-12-25T14:33+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-25T02:54+00:00",
-   "n": 89
+   "le": "2026-12-25T14:33+00:00",
+   "n": 88
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-25T02:54+00:00",
+   "le": "2026-12-25T14:33+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-25T02:54+00:00",
+   "le": "2026-12-25T14:33+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "erreur",
-   "le": "2026-12-25T02:54+00:00",
+   "le": "2026-12-25T14:33+00:00",
    "msg": "Expecting value: line 1 column 1 (char 0)",
    "dernier_ok": "2026-12-24T14:40+00:00"
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-25T02:54+00:00",
+   "le": "2026-12-25T14:33+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-25T02:54+00:00",
+   "le": "2026-12-25T14:33+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-25T02:54+00:00",
+   "le": "2026-12-25T14:33+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-914d84d9df",
+   "d": "2026-12-24",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé - PAYS ANAST FC",
+   "p": "Suivez le live de ce match de Football entre US Janzé et PAYS ANAST FC en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-fc-pays-d-anast-maure-de-bretagne-us-janze-1rfkz",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-e157decea5",
    "d": "2026-12-23",
@@ -293,20 +307,6 @@ window.GAZETTE_AUTO = {
    "p": "Suivez l'équipe US Janzé 1 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U13 M3 du club USJ ainsi que toutes les autres équipes du club.",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u13-3-4ldb",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-817470619a",
-   "d": "2026-12-19",
-   "cat": "vie",
-   "press": false,
-   "t": "US Janzé - PAYS ANAST FC",
-   "p": "Suivez le live de ce match de Football entre US Janzé et PAYS ANAST FC en direct sur Score'n'co 🔵🟢",
-   "src": "Score'n'co",
-   "url": "https://scorenco.com/football/match-fc-pays-d-anast-maure-de-bretagne-us-janze-1rfkz?e",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2187,14 +2187,7 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "presse",
    "resolu": true,
-   "ap": 2,
-   "aussi": [
-    {
-     "src": "Foot Amateur Bretagne",
-     "url": "https://footamateur.letelegramme.fr/fil-de-match/coupes/coupe-de-france-messieurs/4e-tour/janze-a-ploermel-a/1817500",
-     "t": "Janzé (A) - Ploërmel (A) - Résultats et calendrier"
-    }
-   ]
+   "ap": 2
   },
   {
    "id": "janze-22d41045be",
