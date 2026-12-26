@@ -1,48 +1,48 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-25T20:25+00:00",
+ "maj": "2026-12-26T02:47+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-25T20:25+00:00",
+   "le": "2026-12-26T02:47+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-25T20:25+00:00",
+   "le": "2026-12-26T02:47+00:00",
    "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-25T20:25+00:00",
+   "le": "2026-12-26T02:47+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-25T20:25+00:00",
+   "le": "2026-12-26T02:47+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "erreur",
-   "le": "2026-12-25T20:25+00:00",
+   "le": "2026-12-26T02:47+00:00",
    "msg": "Expecting value: line 1 column 1 (char 0)",
    "dernier_ok": "2026-12-24T14:40+00:00"
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-25T20:25+00:00",
+   "le": "2026-12-26T02:47+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-25T20:25+00:00",
+   "le": "2026-12-26T02:47+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-25T20:25+00:00",
+   "le": "2026-12-26T02:47+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -156,6 +156,20 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/loisirs-bretagne-2026-2027-33265/poule-197979/rencontre-2741975/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-20dee640a7",
+   "d": "2026-12-21",
+   "cat": "vie",
+   "press": false,
+   "t": "U18F TER RENNES MH - CHATEAUBOURG vs HB Janzé",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u18-feminine-territoriale-30543/poule-192921/rencontre-2682308/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -279,20 +293,6 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Football entre REN CHEMINOTS ASCR et US Janzé 3 en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/match-as-cheminots-rennais-u11-1-us-janze-u11-1-1ycnh",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-20dee640a7",
-   "d": "2026-12-19",
-   "cat": "vie",
-   "press": false,
-   "t": "U18F TER RENNES MH - CHATEAUBOURG vs HB Janzé",
-   "p": "",
-   "src": "Fédération Française de Handball",
-   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u18-feminine-territoriale-30543/poule-192921/rencontre-2682308/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
