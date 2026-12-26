@@ -1,53 +1,67 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-26T02:47+00:00",
+ "maj": "2026-12-26T13:59+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-26T02:47+00:00",
+   "le": "2026-12-26T13:59+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-26T02:47+00:00",
+   "le": "2026-12-26T13:59+00:00",
    "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-26T02:47+00:00",
+   "le": "2026-12-26T13:59+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-26T02:47+00:00",
+   "le": "2026-12-26T13:59+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "erreur",
-   "le": "2026-12-26T02:47+00:00",
+   "le": "2026-12-26T13:59+00:00",
    "msg": "Expecting value: line 1 column 1 (char 0)",
    "dernier_ok": "2026-12-24T14:40+00:00"
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-26T02:47+00:00",
+   "le": "2026-12-26T13:59+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-26T02:47+00:00",
+   "le": "2026-12-26T13:59+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-26T02:47+00:00",
+   "le": "2026-12-26T13:59+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-a94cfddde8",
+   "d": "2026-12-26",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé. Laura Boucault, nouvelle professeure au Dojo",
+   "p": "Trois questions à… Laura Boucault, professeure de judo. Quel a été votre parcours ? J’ai 21 ans et suis native de Fougères. Depuis ma plus tendre enfance, je suis passionnée par le judo que j’exerce…",
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-laura-boucault-nouvelle-professeure-au-dojo-1906053a-6f1b-47cb-bd65-00169e6793c5",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-914d84d9df",
    "d": "2026-12-24",
@@ -226,6 +240,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Football entre REN ESPERANCE et US Janzé en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/match-esperance-de-rennes-fc-u16-1-us-janze-u16-1-117u0",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-8925b87ec4",
+   "d": "2026-12-20",
+   "cat": "vie",
+   "press": false,
+   "t": "HB Janzé 1 vs CADETS DE BRETAGNE 1",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200030/rencontre-2773076/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2781,31 +2809,6 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Le Moniteur",
    "url": "https://www.lemoniteur.fr/bretagne/ille-et-vilaine/ille-et-vilaine-poursuite-de-la-renovation-de-lhotel-de-ville-de-janze.KR2YD73K6BH6RDTTOKMC2MHPEU.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "janze-a0f1c2972d",
-   "d": "2026-08-31",
-   "cat": "vie",
-   "t": "Retrouvez-nous sur l'application mobile Mon Village",
-   "p": "Engagement des nouveaux élus, la Ville se dote d’un nouvel outil numérique pour faciliter l’accès à l’information locale : l’application mobile Mon Village. Actualités, événements, informations pratiques ou encore signalements sont désormais accessibles directement depuis votre…",
-   "src": "janze.fr",
-   "url": "https://www.janze.fr/actualites/retrouvez-nous-sur-lapplication-mobile-mon-village",
-   "a": "auto",
-   "k": "janze"
-  },
-  {
-   "id": "presse-b19d68631c",
-   "d": "2026-08-31",
-   "cat": "presse",
-   "press": true,
-   "t": "À Janzé, les enseignants et le personnel ont fait leur rentrée au collège Saint-Joseph",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/a-janze-les-enseignants-et-le-personnel-ont-fait-leur-rentree-au-college-saint-joseph-024496da-a514-11f1-9a23-2458a7833d0a",
    "a": "auto",
    "k": "presse",
    "resolu": true,
