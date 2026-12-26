@@ -1,48 +1,48 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-26T13:59+00:00",
+ "maj": "2026-12-26T19:18+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-26T13:59+00:00",
+   "le": "2026-12-26T19:18+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-26T13:59+00:00",
-   "n": 89
+   "le": "2026-12-26T19:18+00:00",
+   "n": 88
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-26T13:59+00:00",
+   "le": "2026-12-26T19:18+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-26T13:59+00:00",
+   "le": "2026-12-26T19:18+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "erreur",
-   "le": "2026-12-26T13:59+00:00",
+   "le": "2026-12-26T19:18+00:00",
    "msg": "Expecting value: line 1 column 1 (char 0)",
    "dernier_ok": "2026-12-24T14:40+00:00"
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-26T13:59+00:00",
+   "le": "2026-12-26T19:18+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-26T13:59+00:00",
+   "le": "2026-12-26T19:18+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-26T13:59+00:00",
+   "le": "2026-12-26T19:18+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -71,6 +71,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Football entre US Janzé et PAYS ANAST FC en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/match-fc-pays-d-anast-maure-de-bretagne-us-janze-1rfkz",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-8d1a82f980",
+   "d": "2026-12-24",
+   "cat": "presse",
+   "press": true,
+   "t": "Janzé (35) : Résultats municipales 2026 - 1er tour et 2nd tour",
+   "p": "Qui a remporté les élections municipales 2026 à Janzé ? La liste de M. Jonathan HOUILLOT a remporté les élections municipales 2026 dès le 1er tour à Janzé avec 75,69 % des suffrages exprimés.…",
+   "src": "mesinfos",
+   "url": "https://mesinfos.fr/elections/municipales-2026/35150-janze-35136",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -556,20 +570,6 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Football entre BAIN BGNE FOOT US et US Janzé en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/match-us-bain-de-bretagne-football-loisir-1-us-janze-loisir-1-1sh6n",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-8d1a82f980",
-   "d": "2026-12-15",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé (35) : Résultats municipales 2026 - 1er tour et 2nd tour",
-   "p": "Qui a remporté les élections municipales 2026 à Janzé ? La liste de M. Jonathan HOUILLOT a remporté les élections municipales 2026 dès le 1er tour à Janzé avec 75,69 % des suffrages exprimés.…",
-   "src": "mesinfos",
-   "url": "https://mesinfos.fr/elections/municipales-2026/35150-janze-35136",
    "a": "auto",
    "k": "presse",
    "resolu": true,
