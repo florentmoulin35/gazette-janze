@@ -1,48 +1,48 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-27T02:17+00:00",
+ "maj": "2026-12-27T14:15+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-27T02:17+00:00",
+   "le": "2026-12-27T14:15+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-27T02:17+00:00",
+   "le": "2026-12-27T14:15+00:00",
    "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-27T02:17+00:00",
+   "le": "2026-12-27T14:15+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-27T02:17+00:00",
+   "le": "2026-12-27T14:15+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "erreur",
-   "le": "2026-12-27T02:17+00:00",
+   "le": "2026-12-27T14:15+00:00",
    "msg": "Expecting value: line 1 column 1 (char 0)",
    "dernier_ok": "2026-12-24T14:40+00:00"
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-27T02:17+00:00",
+   "le": "2026-12-27T14:15+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-27T02:17+00:00",
+   "le": "2026-12-27T14:15+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-27T02:17+00:00",
+   "le": "2026-12-27T14:15+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -268,6 +268,20 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200030/rencontre-2773076/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-bc3f982f2d",
+   "d": "2026-12-20",
+   "cat": "vie",
+   "press": false,
+   "t": "HB Janzé vs ENT ALLIANCE ERDRE ET GESVRES",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/coupe-de-france/coupe-de-france-caisse-d-epargne-departementale-masculine-2026-2027-33244/poule-196380/rencontre-2733881/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2795,20 +2809,6 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-une-nouvelle-directrice-a-lecole-du-chat-perche-210fb32a-2450-45ff-a738-91630e5c1227",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-469ee9cfc2",
-   "d": "2026-09-01",
-   "cat": "presse",
-   "press": true,
-   "t": "Ille-et-Vilaine : poursuite de la rénovation de l’hôtel de ville de Janzé",
-   "p": "",
-   "src": "Le Moniteur",
-   "url": "https://www.lemoniteur.fr/bretagne/ille-et-vilaine/ille-et-vilaine-poursuite-de-la-renovation-de-lhotel-de-ville-de-janze.KR2YD73K6BH6RDTTOKMC2MHPEU.html",
    "a": "auto",
    "k": "presse",
    "resolu": true,
