@@ -1,48 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-28T02:41+00:00",
+ "maj": "2026-12-28T17:31+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-28T02:41+00:00",
+   "le": "2026-12-28T17:31+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-28T02:41+00:00",
-   "n": 88
+   "le": "2026-12-28T17:31+00:00",
+   "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-28T02:41+00:00",
+   "le": "2026-12-28T17:31+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-28T02:41+00:00",
+   "le": "2026-12-28T17:31+00:00",
    "n": 48
   },
   "catnat": {
-   "etat": "erreur",
-   "le": "2026-12-28T02:41+00:00",
-   "msg": "Expecting value: line 1 column 1 (char 0)",
-   "dernier_ok": "2026-12-24T14:40+00:00"
+   "etat": "ok",
+   "le": "2026-12-28T17:31+00:00",
+   "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-28T02:41+00:00",
+   "le": "2026-12-28T17:31+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-28T02:41+00:00",
+   "le": "2026-12-28T17:31+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-28T02:41+00:00",
+   "le": "2026-12-28T17:31+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -2025,7 +2024,7 @@ window.GAZETTE_AUTO = {
    "d": "2026-10-17",
    "cat": "vie",
    "press": false,
-   "t": "GUICHEN HB 1 vs HB JANZÉ",
+   "t": "Guichen Hb 1 Vs Hb JanzÉ - U15 Masculin Territoriale",
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-193009/rencontre-2683674/",
