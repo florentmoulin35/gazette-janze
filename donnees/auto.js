@@ -1,47 +1,47 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-28T17:31+00:00",
+ "maj": "2026-12-29T02:12+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-28T17:31+00:00",
+   "le": "2026-12-29T02:12+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-28T17:31+00:00",
+   "le": "2026-12-29T02:12+00:00",
    "n": 89
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-28T17:31+00:00",
+   "le": "2026-12-29T02:12+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-28T17:31+00:00",
+   "le": "2026-12-29T02:12+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-28T17:31+00:00",
+   "le": "2026-12-29T02:12+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-28T17:31+00:00",
+   "le": "2026-12-29T02:12+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-28T17:31+00:00",
+   "le": "2026-12-29T02:12+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-28T17:31+00:00",
+   "le": "2026-12-29T02:12+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -186,7 +186,14 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "presse",
    "resolu": true,
-   "ap": 2
+   "ap": 2,
+   "aussi": [
+    {
+     "src": "Fédération Française de Handball",
+     "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-feminine-territoriale-30545/poule-200012/rencontre-2774428/",
+     "t": "HB JANZÉ vs RETIERS HANDBALL"
+    }
+   ]
   },
   {
    "id": "presse-20dee640a7",
