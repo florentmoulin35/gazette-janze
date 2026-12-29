@@ -1,52 +1,66 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-29T02:12+00:00",
+ "maj": "2026-12-29T15:38+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-29T02:12+00:00",
+   "le": "2026-12-29T15:38+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-29T02:12+00:00",
-   "n": 89
+   "le": "2026-12-29T15:38+00:00",
+   "n": 91
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-29T02:12+00:00",
+   "le": "2026-12-29T15:38+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-29T02:12+00:00",
+   "le": "2026-12-29T15:38+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-29T02:12+00:00",
+   "le": "2026-12-29T15:38+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-29T02:12+00:00",
+   "le": "2026-12-29T15:38+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-29T02:12+00:00",
+   "le": "2026-12-29T15:38+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-29T02:12+00:00",
+   "le": "2026-12-29T15:38+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-306b2f473f",
+   "d": "2026-12-28",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé U17 - CHARTRES ESPERANCE",
+   "p": "Suivez le live de ce match de Football entre US Janzé U17 et CHARTRES ESPERANCE en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-esperance-chartres-de-bretagne-u17-1-us-janze-u17-1-p52p",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-a94cfddde8",
    "d": "2026-12-26",
@@ -186,14 +200,7 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "presse",
    "resolu": true,
-   "ap": 2,
-   "aussi": [
-    {
-     "src": "Fédération Française de Handball",
-     "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-feminine-territoriale-30545/poule-200012/rencontre-2774428/",
-     "t": "HB JANZÉ vs RETIERS HANDBALL"
-    }
-   ]
+   "ap": 2
   },
   {
    "id": "presse-20dee640a7",
@@ -506,6 +513,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez l'équipe US Janzé 4 sur Score'n'co 🔵🟢. Ne ratez aucun résultat de l'équipe U11 M4 du club USJ ainsi que toutes les autres équipes du club.",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/clubs/us-janze-2hi0/u11-4-4mo2",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-cf410d6fae",
+   "d": "2026-12-17",
+   "cat": "vie",
+   "press": false,
+   "t": "GJ SUD EST BRETILIEN - US Janzé",
+   "p": "Suivez le live de ce match de Football entre GJ SUD EST BRETILIEN et US Janzé en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-gj-sud-est-bretillien-u14-1-us-janze-u14-1-1z2q8",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2787,34 +2808,6 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Ouest-France",
    "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-etre-plus-reactif-la-ville-se-dote-dune-machine-de-marquage-au-sol-ac991c62-4f59-4452-ac61-8f96a85e8cba",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-a8f9b1ddd1",
-   "d": "2026-09-03",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Avec 50 élèves en moins, le collège public perd deux classes",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-avec-50-eleves-en-moins-le-college-public-perd-deux-classes-161a0784-4bbf-4659-8906-1c82729a7751",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-f10ce17556",
-   "d": "2026-09-03",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Une nouvelle directrice à l’école du Chat Perché",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-une-nouvelle-directrice-a-lecole-du-chat-perche-210fb32a-2450-45ff-a738-91630e5c1227",
    "a": "auto",
    "k": "presse",
    "resolu": true,
