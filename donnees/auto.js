@@ -1,52 +1,80 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-30T00:09+00:00",
+ "maj": "2026-12-30T14:54+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-30T00:09+00:00",
+   "le": "2026-12-30T14:54+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-30T00:09+00:00",
+   "le": "2026-12-30T14:54+00:00",
    "n": 93
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-30T00:09+00:00",
+   "le": "2026-12-30T14:54+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-30T00:09+00:00",
+   "le": "2026-12-30T14:54+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-30T00:09+00:00",
+   "le": "2026-12-30T14:54+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-30T00:09+00:00",
+   "le": "2026-12-30T14:54+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-30T00:09+00:00",
+   "le": "2026-12-30T14:54+00:00",
    "n": 0,
-   "info": "Vigilance aujourd'hui verte, demain verte"
+   "info": "Vigilance aujourd'hui verte, demain jaune"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-30T00:09+00:00",
+   "le": "2026-12-30T14:54+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-10c27324f6",
+   "d": "2026-12-30",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé - TA RENNES",
+   "p": "Suivez le live de ce match de Football entre US Janzé et TA RENNES en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-ta-rennes-football-u15-2-us-janze-u15-1-1teze",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-474888a0be",
+   "d": "2026-12-30",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé 1 - REN CHEMINOTS ASCR",
+   "p": "Suivez le live de ce match de Football entre US Janzé 1 et REN CHEMINOTS ASCR en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-as-cheminots-rennais-u13-2-us-janze-u13-3-1yqbs?e",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-df08bae52a",
    "d": "2026-12-29",
@@ -84,6 +112,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Football entre GUICHEN FC et US Janzé en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/match-fc-guichen-u13-f1-us-janze-u13-f1-wqir",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-fe1d2c0d93",
+   "d": "2026-12-29",
+   "cat": "vie",
+   "press": false,
+   "t": "VITRE AS - US Janzé 1",
+   "p": "Suivez le live de ce match de Football entre VITRE AS et US Janzé 1 en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-as-vitre-u13-3-us-janze-u13-3-1l6kh",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -999,7 +1041,7 @@ window.GAZETTE_AUTO = {
    "url": "https://regleau.s3.gra.perf.cloud.ovh.net/arrete-restriction/38595/c0641781-c711-41d2-ac65-e399b3a21f82/20261130_AP_secheresse-35_crise-nord_AR-sud.pdf",
    "a": "auto",
    "k": "vigieau",
-   "fin": "2027-01-16"
+   "fin": "2026-12-30"
   },
   {
    "id": "presse-aa9cb0bc37",
@@ -2774,42 +2816,6 @@ window.GAZETTE_AUTO = {
    "p": "Pour rejoindre leur arrêt de car, certains élèves doivent marcher à proximité d’axes routiers. Avec une luminosité parfois faible le matin et en fin de journée, il est important qu’ils puissent être facilement vus par les automobilistes.",
    "src": "janze.fr",
    "url": "https://www.janze.fr/actualites/des-gilets-retro-reflechissants-gratuits-pour-securiser-les-trajets-scolaires",
-   "a": "auto",
-   "k": "janze"
-  },
-  {
-   "id": "presse-6fdffbe42c",
-   "d": "2026-09-09",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Samedi, le hand s’ouvre au sport adapté",
-   "p": "",
-   "src": "maville.com",
-   "url": "https://saint-malo.maville.com/actu/actudet_-janze-samedi-le-hand-s-ouvre-au-sport-adapte_dep-7470548_actu.Htm",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "janze-26514ab892",
-   "d": "2026-09-08",
-   "cat": "vie",
-   "t": "Familles avec ados : votre avis nous intéresse !",
-   "p": "Vous êtes parents, beaux-parents, grands-parents, tutrices ou tuteurs ou vous accompagnez au quotidien un ou plusieurs adolescents dans un cadre familial ? Nous souhaitons mieux connaître vos préoccupations, vos besoins, vos envies et vos attentes afin de pouvoir proposer des…",
-   "src": "janze.fr",
-   "url": "https://www.janze.fr/actualites/familles-avec-ados-votre-avis-nous-interesse-0",
-   "a": "auto",
-   "k": "janze"
-  },
-  {
-   "id": "janze-84d8b22b07",
-   "d": "2026-09-08",
-   "cat": "vie",
-   "t": "Le dispositif « Argent de poche » revient pour les 16-17 ans",
-   "p": "Après une édition estivale qui a permis à 27 jeunes Janzéens de réaliser 118 missions au sein des services municipaux, le dispositif « Argent de poche » revient pendant les vacances de la Toussaint ! Destiné aux Janzéens âgés de 16 à 17 ans, il leur permet de découvrir…",
-   "src": "janze.fr",
-   "url": "https://www.janze.fr/actualites/le-dispositif-argent-de-poche-revient-pour-les-16-17-ans",
    "a": "auto",
    "k": "janze"
   }
