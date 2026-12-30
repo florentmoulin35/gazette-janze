@@ -1,52 +1,94 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-29T15:38+00:00",
+ "maj": "2026-12-30T00:09+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-29T15:38+00:00",
+   "le": "2026-12-30T00:09+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-29T15:38+00:00",
-   "n": 91
+   "le": "2026-12-30T00:09+00:00",
+   "n": 93
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-29T15:38+00:00",
+   "le": "2026-12-30T00:09+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-29T15:38+00:00",
+   "le": "2026-12-30T00:09+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-29T15:38+00:00",
+   "le": "2026-12-30T00:09+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-29T15:38+00:00",
+   "le": "2026-12-30T00:09+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-29T15:38+00:00",
+   "le": "2026-12-30T00:09+00:00",
    "n": 0,
    "info": "Vigilance aujourd'hui verte, demain verte"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-29T15:38+00:00",
+   "le": "2026-12-30T00:09+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-df08bae52a",
+   "d": "2026-12-29",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé - STDE CASTELBOURGEOIS",
+   "p": "Suivez le live de ce match de Football entre US Janzé et STDE CASTELBOURGEOIS en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-stade-castelbourgeois-fc-u13-f1-us-janze-u13-f1-ijf5",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-309c8a9db5",
+   "d": "2026-12-29",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé - CHATILLON NOYAL US",
+   "p": "Suivez le live de ce match de Football entre US Janzé et CHATILLON NOYAL US en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-us-janze-loisir-1-us-noyal-chatillon-football-loisir-1-1sh6r",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-1c03746b1e",
+   "d": "2026-12-29",
+   "cat": "vie",
+   "press": false,
+   "t": "GUICHEN FC - US Janzé",
+   "p": "Suivez le live de ce match de Football entre GUICHEN FC et US Janzé en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-fc-guichen-u13-f1-us-janze-u13-f1-wqir",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
   {
    "id": "presse-306b2f473f",
    "d": "2026-12-28",
@@ -56,6 +98,20 @@ window.GAZETTE_AUTO = {
    "p": "Suivez le live de ce match de Football entre US Janzé U17 et CHARTRES ESPERANCE en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
    "url": "https://scorenco.com/football/match-esperance-chartres-de-bretagne-u17-1-us-janze-u17-1-p52p",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-31a84b56dd",
+   "d": "2026-12-28",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé - FOUGERES US",
+   "p": "Suivez le live de ce match de Football entre US Janzé et FOUGERES US en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-union-sportive-fougeres-us-janze-1yzel",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -664,6 +720,20 @@ window.GAZETTE_AUTO = {
      "t": "Football - Régional 3 poule L : victoire de US JANZE contre FC BRUZ"
     }
    ]
+  },
+  {
+   "id": "presse-6ecf557e06",
+   "d": "2026-12-14",
+   "cat": "presse",
+   "press": true,
+   "t": "Football - Régional 3 poule L : US JANZE chute à domicile contre USSM RIEUX THEHILLAC",
+   "p": "",
+   "src": "Foot Amateur Bretagne",
+   "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-regional-3-poule-l-us-janze-chute-a-domicile-contre-ussm-rieux-thehillac-7179430.php",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
   },
   {
    "id": "presse-38a082c200",
@@ -1404,20 +1474,6 @@ window.GAZETTE_AUTO = {
    "p": "Chaque semaine, nous posons notre objectif sur un match. Samedi 7 novembre, place au volley féminin avec une rencontre opposant Saint-Grégoire à Janzé-Corps-Nuds (Ille-et-Vilaine).",
    "src": "Actu.fr",
    "url": "https://actu.fr/bretagne/corps-nuds_35088/en-images-les-volleyeuses-de-janze-corps-nuds-sinclinent-face-a-saint-gregoire-dans-un-match-a-haute-intensite_65033454.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-c0e81242e2",
-   "d": "2026-11-09",
-   "cat": "vie",
-   "press": false,
-   "t": "US Janzé - STDE CASTELBOURGEOIS",
-   "p": "",
-   "src": "Score'n'co",
-   "url": "https://scorenco.com/football/match-stade-castelbourgeois-fc-u15-1-us-janze-u15-1-1w0mu",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2756,62 +2812,6 @@ window.GAZETTE_AUTO = {
    "url": "https://www.janze.fr/actualites/le-dispositif-argent-de-poche-revient-pour-les-16-17-ans",
    "a": "auto",
    "k": "janze"
-  },
-  {
-   "id": "presse-97cd12d21d",
-   "d": "2026-09-07",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Un nouveau président à l’association Janzé Histoire et Patrimoine",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-un-nouveau-president-a-lassociation-janze-histoire-et-patrimoine-56453eed-f353-4cc1-b837-a4e03959ab6f",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-5470bf9fc9",
-   "d": "2026-09-06",
-   "cat": "presse",
-   "press": true,
-   "t": "Football - Régional 3 poule L : égalité entre US JANZE et Allaire",
-   "p": "",
-   "src": "Foot Amateur Bretagne",
-   "url": "https://footamateur.letelegramme.fr/clubs/us-janze/football-regional-3-poule-l-egalite-entre-us-janze-et-allaire-7112417.php",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-e7b6f421d1",
-   "d": "2026-09-04",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Bientôt une végétalisation des cours à l’école Sacré-Cœur",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-bientot-une-vegetalisation-des-cours-a-lecole-sacre-cur-b0efb120-6efd-45ec-b97f-203d5c9f03b7",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-4401093843",
-   "d": "2026-09-04",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. « Être plus réactif » : la Ville se dote d’une machine de marquage au sol",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-etre-plus-reactif-la-ville-se-dote-dune-machine-de-marquage-au-sol-ac991c62-4f59-4452-ac61-8f96a85e8cba",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   }
  ],
  "agenda": []
