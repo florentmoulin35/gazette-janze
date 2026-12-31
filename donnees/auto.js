@@ -1,53 +1,64 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-31T03:27+00:00",
+ "maj": "2026-12-31T15:06+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-31T03:27+00:00",
+   "le": "2026-12-31T15:06+00:00",
    "n": 11
   },
   "presse": {
-   "etat": "erreur",
-   "le": "2026-12-31T03:27+00:00",
-   "msg": "HTTP Error 503: Service Unavailable",
-   "dernier_ok": "2026-12-30T21:05+00:00"
+   "etat": "ok",
+   "le": "2026-12-31T15:06+00:00",
+   "n": 90
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-31T03:27+00:00",
+   "le": "2026-12-31T15:06+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-31T03:27+00:00",
+   "le": "2026-12-31T15:06+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "ok",
-   "le": "2026-12-31T03:27+00:00",
+   "le": "2026-12-31T15:06+00:00",
    "n": 5
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-31T03:27+00:00",
+   "le": "2026-12-31T15:06+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-31T03:27+00:00",
-   "n": 0,
-   "info": "Vigilance aujourd'hui verte, demain jaune"
+   "le": "2026-12-31T15:06+00:00",
+   "n": 1,
+   "info": "Vigilance aujourd'hui jaune, demain orange"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-31T03:27+00:00",
+   "le": "2026-12-31T15:06+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "vigilance-2027-01-01-orange",
+   "d": "2027-01-01",
+   "cat": "alerte",
+   "t": "Vigilance orange vent violent en Ille-et-Vilaine",
+   "p": "Météo-France place l'Ille-et-Vilaine en vigilance orange (vent violent) le 1er janvier 2027. Les consignes de sécurité sont sur le site de la vigilance.",
+   "src": "Météo-France",
+   "url": "https://vigilance.meteofrance.fr/fr/ille-et-vilaine",
+   "a": "auto",
+   "k": "vigilance",
+   "fin": "2027-01-01"
+  },
   {
    "id": "vigieau-38665-alerte",
    "d": "2026-12-31",
@@ -102,21 +113,23 @@ window.GAZETTE_AUTO = {
    "cat": "vie",
    "press": false,
    "t": "AS Chantepie U16 - US Janzé 2",
-   "p": "",
+   "p": "Suivez le live de ce match de Football entre AS Chantepie U16 et US Janzé 2 en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeTRKaUNOVUx4dGxLVFB6VHdsYXoyMkRyN2dleVZ2MENGai1ROU1ydTlTSWVvWVZBbHBFNHJPSWFTbjNTMG5jUUl0MW4wVzlVc0ZYaHVENkJNNEVhMlhVQjBRTk5zV1k3Qm9Ha081T2FMaWx0Q0RfNEFnUkViNENYUA?oc=5",
+   "url": "https://scorenco.com/football/match-as-chantepie-u16-1-us-janze-u16-2-1tnzs",
    "a": "auto",
-   "k": "presse"
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
   },
   {
-   "id": "presse-1c03746b1e",
-   "d": "2026-12-29",
+   "id": "presse-c48afb251d",
+   "d": "2026-12-30",
    "cat": "vie",
    "press": false,
-   "t": "GUICHEN FC - US Janzé",
-   "p": "Suivez le live de ce match de Football entre GUICHEN FC et US Janzé en direct sur Score'n'co 🔵🟢",
+   "t": "US Janzé - GUICHEN FC",
+   "p": "Suivez le live de ce match de Football entre US Janzé et GUICHEN FC en direct sur Score'n'co 🔵🟢",
    "src": "Score'n'co",
-   "url": "https://scorenco.com/football/match-fc-guichen-u13-f1-us-janze-u13-f1-wqir",
+   "url": "https://scorenco.com/football/match-fc-guichen-u16-1-us-janze-u16-1-1tf4t",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -124,8 +137,8 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "Score'n'co",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CQ19CN181ZDBNU0tMMlhoQkxvbkhlLVFuOVNVZjRDOEdtVTRBZUNEazE0SmRRMTVRNkVoeTdQeWNVVkItZHZkQnhUX2U2bnJocGxwT0dGcEFoUTBGN0ZEUXV4R01yNUFQeWh1QmJNZm9wd2c5OUV4QlRYcmFSdw?oc=5",
-     "t": "US Janzé - GUICHEN FC"
+     "url": "https://scorenco.com/football/match-fc-guichen-u13-f1-us-janze-u13-f1-wqir",
+     "t": "GUICHEN FC - US Janzé"
     }
    ]
   },
@@ -2631,7 +2644,7 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "Actu.fr",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcEw4aV81SE9HSFlySmVPbTlhbnA2MWRSR0NLMHlBaGwxNldRS0wxN1FKYmh6UG5oSGRlVk1lSk50bm1NWm1ib3pGQU0zVEN0MHJ0dDkxX3NGd1dHWWZjUmJ0NTZqdFJpRXNleDNQZ19XVkhPcjFTWXhMOTNiV29tQXdsT1EwTFpPRXkyX3NTbkpvQUJqVzE3VXlSY0szYjRwc1ZvQ3ltWWttbi1IWGZqV0w3end5UTUxN3RybGVTSmktMGFBT1ZsN08xNkdIdHNYZ3BkbFpSQktVTDJKRkJpbDU2RXZVWXNk?oc=5",
+     "url": "https://actu.fr/bretagne/vitre_35360/a-vitre-et-janze-la-gauche-locale-appelle-a-se-rassembler-pour-le-climat-la-paix-et-la-justice-sociale_64840982.html",
      "t": "À Vitré et Janzé, la gauche locale appelle à se rassembler pour le climat, la paix et la justice sociale"
     }
    ]
@@ -2759,12 +2772,12 @@ window.GAZETTE_AUTO = {
    "aussi": [
     {
      "src": "velopressecollection",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNVFpU1VHUnZ3MTZGY1AyNGNYd24tWTEzY1hFclU0ZmtpM3NyYzZOMWxocHRoVGFpWVREbklLR3ZyVDBfamhCamZ5SVJvUUowMW1ubjl0S0pzR1RVcTl3cFZYWFk3QnRfTV9HTHEwMUFPOEZQOUx4V0cwTGJxU19NM21ncUw2QVhXNmxLZlZoRXlkV0VyT0RtMkZIOWt6X3N2MzFVU1NwWUtLWVNrcEdOa1dETFFUa3ZrLTRneE43LXFBU3h3aXB5MlhTNDFVdldDX2dfTmpkRQ?oc=5",
+     "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
     },
     {
      "src": "velopressecollection",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaXJJOUhDRzFQNXg4c0tEelJHZnFROEFNYTN2T2tjQkUtZDhxUFBNOHJkU1NwcDNTLWx1cTFKcTdwY21QWmZWczE3N2R4WWpRX1FkV0cxTkozdDQzUjNzYmdybEk1LUJnWXR0VjU2YXFkSjJaOVpuTzc3d0RJZ3UyNmVWTTdKWHZmMEJVZmtuYWNhS0FwUUljSGpaVnFyNDZVUzBPVDF3MWxYZXgzQ041aXFHckNtNFZOVHJJMjN2LTI1WWtuZkQxZnJhUDZ2QzdkMUNUaEFpZzI0aWlPZlRuYw?oc=5",
+     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
     }
    ]
@@ -2818,17 +2831,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "janze-925baf1b71",
-   "d": "2026-09-09",
-   "cat": "vie",
-   "t": "Des gilets rétro-réfléchissants gratuits pour sécuriser les trajets scolaires",
-   "p": "Pour rejoindre leur arrêt de car, certains élèves doivent marcher à proximité d’axes routiers. Avec une luminosité parfois faible le matin et en fin de journée, il est important qu’ils puissent être facilement vus par les automobilistes.",
-   "src": "janze.fr",
-   "url": "https://www.janze.fr/actualites/des-gilets-retro-reflechissants-gratuits-pour-securiser-les-trajets-scolaires",
-   "a": "auto",
-   "k": "janze"
   }
  ],
  "agenda": []
