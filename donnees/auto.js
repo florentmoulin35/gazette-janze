@@ -1,53 +1,68 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2027-01-01T00:01+00:00",
+ "maj": "2027-01-01T15:38+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2027-01-01T00:01+00:00",
+   "le": "2027-01-01T15:38+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2027-01-01T00:01+00:00",
-   "n": 91
+   "le": "2027-01-01T15:38+00:00",
+   "n": 90
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2027-01-01T00:01+00:00",
+   "le": "2027-01-01T15:38+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2027-01-01T00:01+00:00",
+   "le": "2027-01-01T15:38+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "erreur",
-   "le": "2027-01-01T00:01+00:00",
+   "le": "2027-01-01T15:38+00:00",
    "msg": "Expecting value: line 1 column 1 (char 0)",
    "dernier_ok": "2026-12-31T15:06+00:00"
   },
   "eau": {
    "etat": "ok",
-   "le": "2027-01-01T00:01+00:00",
+   "le": "2027-01-01T15:38+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2027-01-01T00:01+00:00",
+   "le": "2027-01-01T15:38+00:00",
    "n": 1,
-   "info": "Vigilance aujourd'hui jaune, demain orange"
+   "info": "Vigilance aujourd'hui orange, demain jaune"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2027-01-01T00:01+00:00",
+   "le": "2027-01-01T15:38+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
  },
  "items": [
+  {
+   "id": "presse-7a2b455867",
+   "d": "2027-01-01",
+   "cat": "presse",
+   "press": true,
+   "t": "Inondations, hôpital, parc de loisirs XXL… Ces infos qui ont marqué Janzé et ses environs en 2026",
+   "p": "Les élections municipales, des orages, un appel pour sauver une boulangerie… On fait le point sur les sujets qui ont marqué les environs de Janzé (Ille-et-Vilaine) en 2026.",
+   "src": "Actu.fr",
+   "url": "https://actu.fr/bretagne/janze_35136/inondations-hopital-parc-de-loisirs-xxl-ces-infos-qui-ont-marque-janze-et-ses-environs-en-2026_65236301.html",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2,
+   "cat2": "alerte"
+  },
   {
    "id": "vigilance-2027-01-01-orange",
    "d": "2027-01-01",
@@ -59,6 +74,34 @@ window.GAZETTE_AUTO = {
    "a": "auto",
    "k": "vigilance",
    "fin": "2027-01-01"
+  },
+  {
+   "id": "presse-6f87290f32",
+   "d": "2026-12-31",
+   "cat": "vie",
+   "press": false,
+   "t": "TINTENIAC COMBOURG HBC vs HB JANZÉ",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u18-feminine-territoriale-30543/poule-199794/rencontre-2770892/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-dee07b1560",
+   "d": "2026-12-31",
+   "cat": "vie",
+   "press": false,
+   "t": "US Janzé U17 - BRUZ FC",
+   "p": "Suivez le live de ce match de Football entre US Janzé U17 et BRUZ FC en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/football/match-fc-bruz-u17-2-us-janze-u17-1-p53r",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
   },
   {
    "id": "vigieau-38665-alerte",
@@ -447,6 +490,20 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/coupe-de-france/coupe-de-france-caisse-d-epargne-departementale-masculine-2026-2027-33244/poule-196380/rencontre-2733881/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-4a3221b004",
+   "d": "2026-12-20",
+   "cat": "vie",
+   "press": false,
+   "t": "JEANNE D ARC BRUZ vs HB JANZÉ",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-199651/rencontre-2776706/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2782,56 +2839,6 @@ window.GAZETTE_AUTO = {
      "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
     }
    ]
-  },
-  {
-   "id": "janze-9f8e64a178",
-   "d": "2026-09-10",
-   "cat": "vie",
-   "t": "Semaine d’Information sur la Santé Mentale",
-   "p": "Le collectif SISM (Semaines d’Information sur la Santé Mentale) de Roche-aux-Fées propose, du 10 au 16 octobre, de nombreuses animations pour sensibiliser, échanger et porter un autre regard sur la santé mentale. Cette année, les SISM ont pour thème : « Pour notre santé…",
-   "src": "janze.fr",
-   "url": "https://www.janze.fr/actualites/semaine-dinformation-sur-la-sante-mentale",
-   "a": "auto",
-   "k": "janze"
-  },
-  {
-   "id": "rafcom-74e91ffdf0",
-   "d": "2026-09-10",
-   "cat": "travaux",
-   "t": "Perturbations sur le réseau Mobilifées — Vendredi 11 septembre",
-   "p": "🚧 Perturbations sur le réseau Mobilifées — Vendredi 11 septembre En raison de travaux, plusieurs arrêts ne seront pas desservis. Voici les reports à prévoir : Arrêt Gare (non desservi de 8h à 20h) ➡️ Report à l'arrêt Route de Bain Arrêt Place des Halles (non desservi dès 17h)…",
-   "src": "Roche aux Fées Communauté",
-   "url": "https://www.rafcom.bzh/actualites/perturbations-sur-le-reseau-mobilifees-vendredi-11-septembre",
-   "a": "auto",
-   "k": "rafcom"
-  },
-  {
-   "id": "presse-82da0014b9",
-   "d": "2026-09-10",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Les festivités du 13 juillet auront lieu demain",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-les-festivites-du-13-juillet-auront-lieu-demain-6b7c6b8a-aac0-11f1-9556-770e8387e7e9",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-2417186eb3",
-   "d": "2026-09-10",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. L’association des Créatifs janzéens propose des cours de couture",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-lassociation-des-creatifs-janzeens-propose-des-cours-de-couture-0de3138a-9e42-42b3-ac4b-3ea7bbcdd5af",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
   }
  ],
  "agenda": []
