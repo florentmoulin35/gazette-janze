@@ -1,47 +1,48 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2026-12-31T15:06+00:00",
+ "maj": "2027-01-01T00:01+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2026-12-31T15:06+00:00",
+   "le": "2027-01-01T00:01+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2026-12-31T15:06+00:00",
-   "n": 90
+   "le": "2027-01-01T00:01+00:00",
+   "n": 91
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2026-12-31T15:06+00:00",
+   "le": "2027-01-01T00:01+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2026-12-31T15:06+00:00",
+   "le": "2027-01-01T00:01+00:00",
    "n": 48
   },
   "catnat": {
-   "etat": "ok",
-   "le": "2026-12-31T15:06+00:00",
-   "n": 5
+   "etat": "erreur",
+   "le": "2027-01-01T00:01+00:00",
+   "msg": "Expecting value: line 1 column 1 (char 0)",
+   "dernier_ok": "2026-12-31T15:06+00:00"
   },
   "eau": {
    "etat": "ok",
-   "le": "2026-12-31T15:06+00:00",
+   "le": "2027-01-01T00:01+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2026-12-31T15:06+00:00",
+   "le": "2027-01-01T00:01+00:00",
    "n": 1,
    "info": "Vigilance aujourd'hui jaune, demain orange"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2026-12-31T15:06+00:00",
+   "le": "2027-01-01T00:01+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -315,7 +316,7 @@ window.GAZETTE_AUTO = {
    "d": "2026-12-21",
    "cat": "presse",
    "press": true,
-   "t": "Janzé (35) : élection présidentielle 2027 - mesinfos",
+   "t": "Janzé (35) : élection présidentielle 2027",
    "p": "",
    "src": "mesinfos",
    "url": "https://mesinfos.fr/elections/presidentielle-2027/35150-janze-35136",
