@@ -1,48 +1,48 @@
 // Fichier écrit à chaque collecte par scripts/collecter.py : ne pas modifier à la main.
 window.GAZETTE_AUTO = {
- "maj": "2027-01-01T15:38+00:00",
+ "maj": "2027-01-02T00:29+00:00",
  "sources": {
   "janze": {
    "etat": "ok",
-   "le": "2027-01-01T15:38+00:00",
+   "le": "2027-01-02T00:29+00:00",
    "n": 11
   },
   "presse": {
    "etat": "ok",
-   "le": "2027-01-01T15:38+00:00",
-   "n": 90
+   "le": "2027-01-02T00:29+00:00",
+   "n": 91
   },
   "vigieau": {
    "etat": "ok",
-   "le": "2027-01-01T15:38+00:00",
+   "le": "2027-01-02T00:29+00:00",
    "n": 1
   },
   "rafcom": {
    "etat": "ok",
-   "le": "2027-01-01T15:38+00:00",
+   "le": "2027-01-02T00:29+00:00",
    "n": 48
   },
   "catnat": {
    "etat": "erreur",
-   "le": "2027-01-01T15:38+00:00",
+   "le": "2027-01-02T00:29+00:00",
    "msg": "Expecting value: line 1 column 1 (char 0)",
    "dernier_ok": "2026-12-31T15:06+00:00"
   },
   "eau": {
    "etat": "ok",
-   "le": "2027-01-01T15:38+00:00",
+   "le": "2027-01-02T00:29+00:00",
    "n": 0,
    "info": "Dernier prélèvement le 5 octobre 2026 : conforme"
   },
   "vigilance": {
    "etat": "ok",
-   "le": "2027-01-01T15:38+00:00",
-   "n": 1,
-   "info": "Vigilance aujourd'hui orange, demain jaune"
+   "le": "2027-01-02T00:29+00:00",
+   "n": 0,
+   "info": "Vigilance aujourd'hui jaune"
   },
   "agenda": {
    "etat": "ok",
-   "le": "2027-01-01T15:38+00:00",
+   "le": "2027-01-02T00:29+00:00",
    "n": 0,
    "info": "0 rendez-vous à venir à Janzé"
   }
@@ -64,16 +64,58 @@ window.GAZETTE_AUTO = {
    "cat2": "alerte"
   },
   {
-   "id": "vigilance-2027-01-01-orange",
+   "id": "janze-607ab9579a",
    "d": "2027-01-01",
    "cat": "alerte",
-   "t": "Vigilance orange vent violent en Ille-et-Vilaine",
-   "p": "Météo-France place l'Ille-et-Vilaine en vigilance orange (vent violent) le 1er janvier 2027. Les consignes de sécurité sont sur le site de la vigilance.",
-   "src": "Météo-France",
-   "url": "https://vigilance.meteofrance.fr/fr/ille-et-vilaine",
+   "t": "- Coupures d'électricité - Point sur la situation",
+   "p": "À la suite du passage de la tempête Éric, plusieurs foyers de Janzé sont actuellement privés d’électricité. Les équipes d’intervention sont mobilisées et font leur possible pour rétablir progressivement l’alimentation électrique.",
+   "src": "janze.fr",
+   "url": "https://www.janze.fr/actualites/coupures-delectricite-point-sur-la-situation",
    "a": "auto",
-   "k": "vigilance",
-   "fin": "2027-01-01"
+   "k": "janze"
+  },
+  {
+   "id": "presse-afea4cd227",
+   "d": "2027-01-01",
+   "cat": "presse",
+   "press": true,
+   "t": "Tempête Eric : les violentes rafales de vents entraînent des dégâts autour de Janzé",
+   "p": "La tempête Eric, qui s’abat sur la France ce vendredi 1er janvier 2027, a causé des dégâts autour de Janzé (Ille-et-Vilaine). On fait le point.",
+   "src": "Actu.fr",
+   "url": "https://actu.fr/bretagne/janze_35136/tempete-eric-les-violentes-rafales-de-vents-entrainent-des-degats-autour-de-janze_65240120.html",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2,
+   "cat2": "alerte"
+  },
+  {
+   "id": "presse-78b1d41989",
+   "d": "2027-01-01",
+   "cat": "vie",
+   "press": false,
+   "t": "HB Janzé 1 vs US LIFFRE 1",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200030/rencontre-2773085/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-5fca438fda",
+   "d": "2027-01-01",
+   "cat": "vie",
+   "press": false,
+   "t": "MAYENNE HB - HB JANZÉ",
+   "p": "Suivez le live de ce match de Handball entre MAYENNE HB et HB JANZÉ en direct sur Score'n'co 🔵🟢",
+   "src": "Score'n'co",
+   "url": "https://scorenco.com/hand/match-handball-janze-mayenne-handball-sfk2?e",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
   },
   {
    "id": "presse-6f87290f32",
@@ -406,6 +448,20 @@ window.GAZETTE_AUTO = {
    "p": "",
    "src": "Fédération Française de Handball",
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u18-feminine-territoriale-30543/poule-192921/rencontre-2682308/",
+   "a": "auto",
+   "k": "presse",
+   "resolu": true,
+   "ap": 2
+  },
+  {
+   "id": "presse-c02afbf1e5",
+   "d": "2026-12-21",
+   "cat": "vie",
+   "press": false,
+   "t": "RETIERS HANDBALL 1 vs HB JANZÉ",
+   "p": "",
+   "src": "Fédération Française de Handball",
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-199651/rencontre-2776699/",
    "a": "auto",
    "k": "presse",
    "resolu": true,
@@ -2771,74 +2827,6 @@ window.GAZETTE_AUTO = {
    "k": "presse",
    "resolu": true,
    "ap": 2
-  },
-  {
-   "id": "presse-224001ddde",
-   "d": "2026-09-21",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Changement de directeur et nouveaux projets à la Maison familiale rurale",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-changement-de-directeur-et-nouveaux-projets-a-la-maison-familiale-rurale-50c0dc25-1afb-4ddd-b1f4-185c66a5772d",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-719297f0b2",
-   "d": "2026-09-18",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. L’association Accueil de jour a soufflé ses vingt bougies",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-lassociation-accueil-de-jour-a-souffle-ses-vingt-bougies-067a499e-b1de-11f1-978f-b3ea995ed274",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-9e38e34ffd",
-   "d": "2026-09-14",
-   "cat": "presse",
-   "press": true,
-   "t": "Janzé. Le dispositif Classe dehors sera généralisé à l’école La Marelle",
-   "p": "",
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/janze-35150/janze-le-dispositif-classe-dehors-sera-generalise-a-lecole-la-marelle-11ea3e92-0303-41e7-a289-acc2b9468566",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": 2
-  },
-  {
-   "id": "presse-4d30b9e371",
-   "d": "2026-09-11",
-   "cat": "vie",
-   "press": false,
-   "t": "Janzé Grand Prix Cycliste 11 septembre 2026 infos de course cycliste",
-   "p": "Affiche et distance de la 21ème édition du Grand Prix Cycliste de Janzé, Trophée Yves Samson, course en semi-nocturne organisée par le Team Podiocom Janzé et contrôlée par le VC Rennais le 11 septembre 2026 pour les open 2.3 et access 1.2. Cette épreuve est le report de celle…",
-   "src": "velopressecollection",
-   "url": "https://velopressecollection.ouest-france.fr/actualites/38129-janze-grand-prix-cycliste-11-septembre-2026-infos-de-course-cycliste.html",
-   "a": "auto",
-   "k": "presse",
-   "resolu": true,
-   "ap": null,
-   "aussi": [
-    {
-     "src": "velopressecollection",
-     "url": "https://velopressecollection.ouest-france.fr/route/engages/38500-janze-grand-prix-cycliste-11-septembre-2026-engages-de-course-cycliste.html",
-     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 engagés de course cycliste"
-    },
-    {
-     "src": "velopressecollection",
-     "url": "https://velopressecollection.ouest-france.fr/route/classements/38545-janze-grand-prix-cycliste-11-septembre-2026-classement-de-course-cycliste.html",
-     "t": "Janzé Grand Prix Cycliste 11 septembre 2026 classement de course cycliste"
-    }
-   ]
   }
  ],
  "agenda": []
